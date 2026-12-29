@@ -1,15 +1,18 @@
-# Start here • create the user's presentation
+# Make the presentation
 
-This ZIP is a reusable presentation creation brief. When the user supplies it to make a presentation, treat the topic in their message as the assignment. For example, a message containing just “Supply chain bullwhip effect” is a complete starting brief. Follow their explicit requirements first. Do not summarize the ZIP or ask them to choose a file, prompt, programming language, framework or animation technique.
+Read Master-Prompt.txt and use the user's topic. If no topic was provided, ask for it. No setup is required. The user can attach sources, delegate decisions or request a checkpoint. Build the final HTML. Do not summarize the kit.
 
-1. For V6, use resources/Cover.md to plan the resting poster and the first transition. Use resources/Production.md throughout planning, building and review. Study examples/Rush.html for a complete worked case. Read Master-Prompt.txt in full and apply it. SKILL.md is a portable alternative containing the same core prompt. Reading both is unnecessary. If no topic is present, ask for it. If a topic is present, use it immediately. Never use sample topics as user facts.
-2. Read the other user attachments relevant to this task. Distinguish assignment instructions, actual data, app screenshots and optional style inspiration. If the user has already provided the audience, timing or rubric, carry them forward. Mention any essential unreadable attachment by name. If two sources disagree on a material claim, flag it.
-3. Ask only questions that will materially improve the result, in one short message when possible. Offer a recommended art direction and let “you decide” resolve preferences. No question is compulsory when you can proceed. Continue automatically once the user replies. The audience should get a complete talk, even if the only initial input was a topic.
-4. Build the best original, offline, self-contained HTML presentation for this topic. Create images when available and useful. Put the actual spoken script in notes. Use shared elements and camera movement deliberately. Verify output and give the finished .html as a downloadable file whenever your tools permit. Do not end after a story outline, slide descriptions, an image prompt list or an empty template.
-5. Build custom HTML by default. Never select Studio because Studio.html or its schema is present. Use Studio only if the user explicitly asks. If you cannot attach a file, supply complete custom HTML code. When files are supported, deliver a self-contained .html.
-6. Read resources/Direction-Playbook.md to develop a distinct story. In custom HTML, implement the movie intro in the master prompt and lead directly into the first live scene. Build a connected three-shot sequence before you expand it. The audience should recognise the subject from the imagery even with the headings hidden. Test the motion itself. Carrying a header between unrelated screens does not count.
-7. The optional examples/One-Trade.html demonstrates a persistent chart camera and a signal becoming a receipt marker. The other examples demonstrate optional Studio features only. Do not treat them as the default appearance or as factual evidence for the new topic.
+Use the smallest set of relevant materials below. SKILL.md is an alternative entry point. Guide.html is for human readers. Neither needs to be read in addition to the master prompt.
 
-Open Guide.html for help. The original ZIP can be uploaded intact.
+| Need | Use |
+|---|---|
+| Translate an example, brand, existing deck or data source into a new design | resources/Source-to-Scene.md |
+| Narrative or style choices | resources/Direction-Playbook.md |
+| Cover composition and transition | resources/Cover.md |
+| Shot planning, assets, presenter timing or implementation | resources/Production.md |
+| Quantitative exhibits | resources/Chart-Direction.md |
+| A reversible animation clock | Inline resources/Motion.js |
+| Review or revision | resources/Review.py for trusted compatible HTML, resources/Revision-Prompts.txt for creative revisions |
+| Explicit Studio request only | resources/Studio-Schema.md and Studio.html |
 
-Plan transitions across the entire deck using HOW TO THINK ABOUT MORPH in the master prompt. For charts read resources/Chart-Direction.md and inspect examples/Chart-Morph.html. Preserve the identity and meaning of the data. Chapter-Upgrade.html is an optional retrofit for compatible older decks only.
+Choose at most one worked example to start. Shelf-Shift compares visual directions for the same evidence. Rush demonstrates a complete café sequence. Price-War demonstrates a poster. Chart-Morph demonstrates ranking. One-Trade demonstrates a chart camera. All are in examples/. When reading HTML programmatically, skip long base64 payloads in the working context while retaining them in the files. Use more examples only if useful. Do not apply Chapter-Upgrade.html to unrelated decks.

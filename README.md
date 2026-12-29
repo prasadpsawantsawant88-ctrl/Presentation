@@ -2,9 +2,19 @@
 
 Turn a topic, business case or application walkthrough into an offline HTML presentation. The assistant plans the story, writes speaker notes and designs Morph-style transitions around the subject.
 
-**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v6.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v7.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
 
-## V6 · Open with a film poster
+## V7 · One case, three visual directions
+
+[![Shelf Shift in poster, blueprint and editorial treatments](examples/Shelf-Shift.jpg)](examples/Shelf-Shift.html)
+
+Extract the ZIP and open **examples/Shelf-Shift.html**. Switch between Poster, Blueprint and Editorial at any point. Follow three groups of buyers as they change flavours, then decide whether a fictional launch pays for itself.
+
+The shorter [entry guide](00-START-HERE.md) points the assistant to the relevant resources for each task. The [source guide](resources/Source-to-Scene.md) covers documents, spreadsheets, applications, references and narrow revisions. Send a topic for a direct build or request an outline checkpoint for guided review.
+
+The workflow draws inspiration from [Hugo He’s PPT Master](https://github.com/hugohe3/ppt-master), especially selective guidance, editable SVG composition and rendered checks. This independent kit produces offline HTML and does not include the native PowerPoint exporter.
+
+## Open with a film poster
 
 [![Price War · a cracked marble chess king divides the headline](examples/Price-War.webp)](examples/Price-War.html)
 
@@ -69,4 +79,7 @@ Review generated code and check the claims before presenting. Embedded speaker n
 
 ## Playback checks
 
-[Offline presentation playback](https://github.com/prasadpsawantsawant88-ctrl/Presentation/actions/workflows/playback.yml) runs the two SVG examples in Chrome at 1440 × 810 and 844 × 390 when their files or the browser test change on main. The workflow can also run manually. The test covers visible text bounds, navigation, interrupted transitions, notes and reduced motion. It does not assess the quality of the design or a particular projector. Opening the HTML examples requires no test setup.
+[Offline presentation playback](https://github.com/prasadpsawantsawant88-ctrl/Presentation/actions/workflows/playback.yml) runs the three SVG examples in Chrome at 1440 × 810 and 844 × 390 when their files or the browser test change on main. The workflow can also run manually. The test covers visible text bounds, navigation, interrupted transitions, notes and reduced motion. It does not assess the quality of the design or a particular projector. Opening the HTML examples requires no test setup.
+
+
+For a local contact sheet of a trusted deck with the review hook, run `python resources/Review.py examples/Shelf-Shift.html review-output` with Python Playwright and Chrome or Playwright Chromium installed. Open **review-output/index.html**. Inspect final frames, quarter steps and reverse order at both sizes. The interactive examples themselves require only a modern browser.
