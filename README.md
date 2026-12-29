@@ -2,9 +2,15 @@
 
 Turn a topic, business case or application walkthrough into an offline HTML presentation. The assistant plans the story, writes speaker notes and designs Morph-style transitions around the subject.
 
-**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v5.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v6.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
 
-## V5 · A complete presentation from the opening shot to the decision
+## V6 · Open with a film poster
+
+[![Price War · a cracked marble chess king divides the headline](examples/Price-War.jpg)](examples/Price-War.html)
+
+Extract the ZIP and open **examples/Price-War.html**. Click or press the right arrow twice to go from a film poster to a pricing decision and its calculation. Use the left arrow to reverse. The [cover guide](resources/Cover.md) explains how to adapt the composition to another topic, a longer title or a formal assignment.
+
+## A complete presentation from the opening shot to the decision
 
 Extract the ZIP and open **[The 8:10 Rush](examples/Rush.html)** locally. Press **R** for the opening and use the arrows to follow six tickets from a rainy café counter into two service schedules. Press **N** for notes. The case is fictional and plays offline.
 
