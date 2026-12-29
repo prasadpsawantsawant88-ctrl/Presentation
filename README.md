@@ -2,7 +2,13 @@
 
 Turn a topic, business case or application walkthrough into an offline HTML presentation. The assistant plans the story, writes speaker notes and designs Morph-style transitions around the subject.
 
-**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v2.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v3.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+
+## V3 · Movie openings
+
+Open **examples/One-Trade.html** after extracting the ZIP. Choose **Play** for original synthesized sound or **Silent** for visuals alone. Press **Esc** to skip and **R** to replay. The opening settles on a question and waits for you. Reduced motion starts there automatically.
+
+The default custom HTML prompt now directs a short film around your subject. It plans the shots, reveals the title in the scene and carries an object into the talk. The optional Studio player retains its existing controls.
 
 ## Start with a topic
 
