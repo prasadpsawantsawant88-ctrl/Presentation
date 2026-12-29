@@ -1,0 +1,386 @@
+{
+  "title": "The next order",
+  "slides": [
+    {
+      "name": "The opening question",
+      "notes": "Imagine opening a café on a rainy morning. Twelve customers an hour sounds like one every five minutes. Would you worry if nobody walked in for fifteen?",
+      "layers": [
+        {
+          "id": "cup",
+          "image": "cafe.jpg",
+          "alt": "A cup beside a rainy café window",
+          "x": 0,
+          "y": 0,
+          "w": 1600,
+          "h": 900,
+          "opacity": 1
+        },
+        {
+          "id": "shade",
+          "x": 0,
+          "y": 0,
+          "w": 1600,
+          "h": 900,
+          "fill": "#06191e",
+          "opacity": 0.29
+        },
+        {
+          "id": "tag",
+          "text": "PROBABILITY AT THE CAFÉ",
+          "x": 85,
+          "y": 74,
+          "w": 1350,
+          "size": 25,
+          "color": "#ffb15d",
+          "weight": 700,
+          "spacing": 3
+        },
+        {
+          "id": "question",
+          "text": "How long until\nthe next order?",
+          "x": 85,
+          "y": 266,
+          "w": 1110,
+          "size": 110,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "sub",
+          "text": "The café serves 12 customers an hour on average.",
+          "x": 90,
+          "y": 606,
+          "w": 720,
+          "size": 39,
+          "color": "#fff5da",
+          "weight": 400
+        }
+      ],
+      "bg": "#09262a",
+      "seconds": 11
+    },
+    {
+      "name": "An average is not a timetable",
+      "notes": "We will model independent arrivals at a constant rate. In an actual café, a lunch rush or a bus arriving outside would challenge those assumptions.",
+      "layers": [
+        {
+          "id": "cup",
+          "image": "cafe.jpg",
+          "alt": "A cup beside a rainy café window",
+          "x": 850,
+          "y": 0,
+          "w": 750,
+          "h": 900,
+          "opacity": 1,
+          "focus": "78% 50%"
+        },
+        {
+          "id": "tag",
+          "text": "THE MODEL",
+          "x": 85,
+          "y": 74,
+          "w": 1350,
+          "size": 25,
+          "color": "#ffb15d",
+          "weight": 700,
+          "spacing": 3
+        },
+        {
+          "id": "rate",
+          "text": "12 per hour",
+          "x": 85,
+          "y": 205,
+          "w": 775,
+          "size": 122,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "time",
+          "text": "60 ÷ 12 = 5 minutes",
+          "x": 90,
+          "y": 401,
+          "w": 730,
+          "size": 56,
+          "color": "#ffb15d",
+          "weight": 700
+        },
+        {
+          "id": "rule",
+          "text": "Five minutes is the average gap. Customers can arrive seconds apart or leave the café empty for much longer.",
+          "x": 90,
+          "y": 531,
+          "w": 688,
+          "size": 39,
+          "color": "#fff5da",
+          "weight": 400
+        },
+        {
+          "id": "assume",
+          "text": "Assume independent arrivals at a steady rate.",
+          "x": 90,
+          "y": 805,
+          "w": 745,
+          "size": 27,
+          "color": "#fff5da",
+          "weight": 400
+        }
+      ],
+      "bg": "#09262a",
+      "seconds": 13
+    },
+    {
+      "name": "Waiting 5 minutes",
+      "notes": "The count in five minutes follows a Poisson distribution with mean one. A wait beyond five minutes means zero arrivals during those five minutes. Ask for a prediction before advancing.",
+      "layers": [
+        {
+          "id": "cup",
+          "image": "cafe.jpg",
+          "alt": "A cup beside a rainy café window",
+          "x": 1150,
+          "y": 0,
+          "w": 450,
+          "h": 900,
+          "opacity": 0.45,
+          "focus": "74% 50%"
+        },
+        {
+          "id": "tag",
+          "text": "WAITING FOR THE NEXT ARRIVAL",
+          "x": 85,
+          "y": 74,
+          "w": 1350,
+          "size": 25,
+          "color": "#ffb15d",
+          "weight": 700,
+          "spacing": 3
+        },
+        {
+          "id": "rate",
+          "text": "12 per hour",
+          "x": 85,
+          "y": 146,
+          "w": 700,
+          "size": 53,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "interval",
+          "text": "5 minutes without a customer",
+          "x": 85,
+          "y": 272,
+          "w": 1055,
+          "size": 56,
+          "color": "#fff5da",
+          "weight": 700
+        },
+        {
+          "id": "track",
+          "x": 90,
+          "y": 605,
+          "w": 955,
+          "h": 22,
+          "fill": "#476061"
+        },
+        {
+          "id": "chance",
+          "x": 90,
+          "y": 605,
+          "w": 955,
+          "h": 22,
+          "fill": "#ffb15d",
+          "scale": 1
+        },
+        {
+          "id": "mask",
+          "x": 441.324445,
+          "y": 605,
+          "w": 603.6755549999999,
+          "h": 22,
+          "fill": "#476061"
+        },
+        {
+          "id": "result0",
+          "text": "36.8%",
+          "x": 80,
+          "y": 355,
+          "w": 900,
+          "size": 185,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "math0",
+          "text": "P(no arrivals) = exp(−12 × 5/60) ≈ 0.368",
+          "x": 90,
+          "y": 698,
+          "w": 1015,
+          "size": 39,
+          "color": "#fff5da",
+          "weight": 400
+        }
+      ],
+      "bg": "#09262a",
+      "seconds": 13
+    },
+    {
+      "name": "Waiting 15 minutes",
+      "notes": "A fifteen-minute window contains three expected arrivals. Zero arrivals still happens in about one in twenty such windows. This probability describes a window chosen in advance.",
+      "layers": [
+        {
+          "id": "cup",
+          "image": "cafe.jpg",
+          "alt": "A cup beside a rainy café window",
+          "x": 1150,
+          "y": 0,
+          "w": 450,
+          "h": 900,
+          "opacity": 0.45,
+          "focus": "74% 50%"
+        },
+        {
+          "id": "tag",
+          "text": "WAITING FOR THE NEXT ARRIVAL",
+          "x": 85,
+          "y": 74,
+          "w": 1350,
+          "size": 25,
+          "color": "#ffb15d",
+          "weight": 700,
+          "spacing": 3
+        },
+        {
+          "id": "rate",
+          "text": "12 per hour",
+          "x": 85,
+          "y": 146,
+          "w": 700,
+          "size": 53,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "interval",
+          "text": "15 minutes without a customer",
+          "x": 85,
+          "y": 272,
+          "w": 1055,
+          "size": 56,
+          "color": "#fff5da",
+          "weight": 700
+        },
+        {
+          "id": "track",
+          "x": 90,
+          "y": 605,
+          "w": 955,
+          "h": 22,
+          "fill": "#476061"
+        },
+        {
+          "id": "chance",
+          "x": 90,
+          "y": 605,
+          "w": 955,
+          "h": 22,
+          "fill": "#ffb15d",
+          "scale": 1
+        },
+        {
+          "id": "mask",
+          "x": 137.546585,
+          "y": 605,
+          "w": 907.453415,
+          "h": 22,
+          "fill": "#476061"
+        },
+        {
+          "id": "result1",
+          "text": "5.0%",
+          "x": 80,
+          "y": 355,
+          "w": 900,
+          "size": 185,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "math1",
+          "text": "P(no arrivals) = exp(−12 × 15/60) ≈ 0.050",
+          "x": 90,
+          "y": 698,
+          "w": 1015,
+          "size": 39,
+          "color": "#fff5da",
+          "weight": 400
+        }
+      ],
+      "bg": "#09262a",
+      "seconds": 13
+    },
+    {
+      "name": "A decision",
+      "notes": "Ask the class what evidence would distinguish bad luck from a change in foot traffic. Comparing many similar periods is more useful than reacting to one quiet interval.",
+      "layers": [
+        {
+          "id": "cup",
+          "image": "cafe.jpg",
+          "alt": "A cup beside a rainy café window",
+          "x": 0,
+          "y": 0,
+          "w": 1600,
+          "h": 900,
+          "opacity": 0.48
+        },
+        {
+          "id": "tag",
+          "text": "DISCUSSION",
+          "x": 85,
+          "y": 74,
+          "w": 1350,
+          "size": 25,
+          "color": "#ffb15d",
+          "weight": 700,
+          "spacing": 3
+        },
+        {
+          "id": "end",
+          "text": "Would you change\nthe staffing plan?",
+          "x": 85,
+          "y": 226,
+          "w": 1250,
+          "size": 109,
+          "color": "#fff5da",
+          "weight": 700,
+          "font": "serif",
+          "line": 1.01
+        },
+        {
+          "id": "debrief",
+          "text": "Before acting on one quiet spell, compare it with the same time on other rainy mornings.",
+          "x": 90,
+          "y": 570,
+          "w": 900,
+          "size": 45,
+          "color": "#fff5da",
+          "weight": 400
+        }
+      ],
+      "bg": "#09262a",
+      "seconds": 13
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Use these after a first draft. Attach the latest editable HTML or JSON and any new material. Ask for a complete updated file each time.
+
+MORE CINEMATIC
+Review the deck as a continuous camera sequence. Identify which edits currently look like unrelated fades. Carry a meaningful object across those breaks, add one overview-to-detail move and let the conclusion visually recall the opening. Keep the evidence readable, preserve the approved facts and respect reduced motion. Return the working revision.
+
+APP DEMO
+Use my redacted screens in workflow order. Introduce the user’s task, then follow one input through the visible steps. Show the complete screen before the first close-up. Highlight the relevant control, keep surrounding context, show the result and explain what decision changes. Use only verified features. Add spoken click cues and a fallback for a failed live demo. Return the working revision.
+
+MBA DISCUSSION
+Turn the recommendation into a genuine discussion. Reveal the dilemma, show the evidence, ask for a vote and pause. Put the recommendation and break-even calculation on the next advance. Add the strongest objection, a reply and a condition that would reverse the decision. Keep unsupported assumptions labelled.
+
+SHORTEN
+Fit the talk into [minutes] minutes including pauses. Preserve the central argument, one worked example and the conclusion. Cut redundant scenes first. Update notes, handoffs and timing. Tell me what you removed.
+
+GROUP PRESENTATION
+Distribute the speaking time across [names]. Assign complete sections with a natural handoff sentence and no repeated introductions. Target [minutes] minutes total. Show a timing summary outside the deck and include the actual speaking script in notes.
+
+VERIFY AND REPAIR
+Inspect the latest complete file. Test navigation, saved/reopened state, animation continuity, long text and image crops. Check every number, citation and app claim against my provided material. Preserve the approved design. Return a fully corrected HTML file and name anything you could not test.
+
+STUDIO RECOVERY
+My local player returned this error [paste exact message]. Use the attached Studio-Schema.md and the JSON I supplied. Fix the root cause and any similar issue on other slides. Return only the complete corrected JSON without markdown or commentary. Keep the same image filenames.
+
+PUBLIC COPY
+Create a second, audience-safe copy without private notes, hidden answers, confidential source data, unused assets or editing tools. Preserve essential public citations and visible disclosures. Report any sensitive content that still requires my judgment. Keep the presenter copy unchanged.

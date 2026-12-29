@@ -1,0 +1,311 @@
+{
+  "title": "Cherry Cola decision",
+  "slides": [
+    {
+      "name": "Should we keep Cherry Cola?",
+      "notes": "The category manager sees 400 cans of the new flavour sold this week. Ask the room what else they need to know before calling that a success.",
+      "layers": [
+        {
+          "id": "case",
+          "text": "ASSORTMENT DECISION     /     FICTIONAL CASE",
+          "x": 78,
+          "y": 59,
+          "w": 1400,
+          "size": 24,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "h0",
+          "text": "Should we keep Cherry Cola?",
+          "x": 76,
+          "y": 140,
+          "w": 1470,
+          "size": 76,
+          "color": "#14253b",
+          "weight": 700
+        },
+        {
+          "id": "big",
+          "text": "400",
+          "x": 60,
+          "y": 248,
+          "w": 870,
+          "size": 290,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "units",
+          "text": "cans sold in week one",
+          "x": 85,
+          "y": 602,
+          "w": 1000,
+          "size": 62,
+          "color": "#14253b",
+          "weight": 500
+        },
+        {
+          "id": "ask",
+          "text": "How many sales would the company have made without the launch?",
+          "x": 864,
+          "y": 340,
+          "w": 620,
+          "size": 53,
+          "color": "#14253b",
+          "weight": 500
+        }
+      ],
+      "bg": "#f6f1e5",
+      "seconds": 20
+    },
+    {
+      "name": "Where did those 400 sales come from?",
+      "notes": "Assume the comparison reflects the true no-launch scenario. Without a valid comparison, a drop in existing sales alone cannot establish substitution.",
+      "layers": [
+        {
+          "id": "case",
+          "text": "ASSORTMENT DECISION     /     FICTIONAL CASE",
+          "x": 78,
+          "y": 59,
+          "w": 1400,
+          "size": 24,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "h1",
+          "text": "Where did those 400 sales come from?",
+          "x": 76,
+          "y": 140,
+          "w": 1470,
+          "size": 76,
+          "color": "#14253b",
+          "weight": 700
+        },
+        {
+          "id": "big",
+          "text": "400",
+          "x": 80,
+          "y": 300,
+          "w": 450,
+          "size": 143,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "split",
+          "text": "Cherry Cola sales",
+          "x": 85,
+          "y": 485,
+          "w": 465,
+          "size": 38,
+          "color": "#14253b",
+          "weight": 500
+        },
+        {
+          "id": "old",
+          "x": 560,
+          "y": 335,
+          "w": 690,
+          "h": 115,
+          "fill": "#14253b"
+        },
+        {
+          "id": "new",
+          "x": 1250,
+          "y": 335,
+          "w": 230,
+          "h": 115,
+          "fill": "#b43b28"
+        },
+        {
+          "id": "oldN",
+          "text": "300 switched flavours",
+          "x": 588,
+          "y": 369,
+          "w": 650,
+          "size": 40,
+          "color": "#ffffff",
+          "weight": 700
+        },
+        {
+          "id": "newN",
+          "text": "100 extra",
+          "x": 1274,
+          "y": 370,
+          "w": 201,
+          "size": 36,
+          "color": "#ffffff",
+          "weight": 700
+        },
+        {
+          "id": "take",
+          "text": "75% of the new flavour’s sales replaced existing sales.",
+          "x": 80,
+          "y": 657,
+          "w": 1450,
+          "size": 50,
+          "color": "#b43b28",
+          "weight": 700
+        }
+      ],
+      "bg": "#f6f1e5",
+      "seconds": 20
+    },
+    {
+      "name": "Does the extra volume cover the cost?",
+      "notes": "Pause before giving the answer. Each can earns ₹10 contribution, regardless of flavour. The new SKU adds ₹1,500 in weekly fixed costs. There are no other changes in this example.",
+      "layers": [
+        {
+          "id": "case",
+          "text": "ASSORTMENT DECISION     /     FICTIONAL CASE",
+          "x": 78,
+          "y": 59,
+          "w": 1400,
+          "size": 24,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "h2",
+          "text": "Does the extra volume cover the cost?",
+          "x": 76,
+          "y": 140,
+          "w": 1470,
+          "size": 76,
+          "color": "#14253b",
+          "weight": 700
+        },
+        {
+          "id": "q1",
+          "text": "Additional weekly contribution",
+          "x": 83,
+          "y": 303,
+          "w": 1010,
+          "size": 43,
+          "color": "#14253b",
+          "weight": 500
+        },
+        {
+          "id": "v1",
+          "text": "100 × ₹10 = ₹1,000",
+          "x": 1010,
+          "y": 303,
+          "w": 540,
+          "size": 43,
+          "color": "#14253b",
+          "weight": 700
+        },
+        {
+          "id": "q2",
+          "text": "Extra weekly cost",
+          "x": 83,
+          "y": 418,
+          "w": 900,
+          "size": 43,
+          "color": "#14253b",
+          "weight": 500
+        },
+        {
+          "id": "v2",
+          "text": "₹1,500",
+          "x": 1010,
+          "y": 418,
+          "w": 460,
+          "size": 43,
+          "color": "#14253b",
+          "weight": 700
+        },
+        {
+          "id": "old",
+          "x": 85,
+          "y": 540,
+          "w": 1390,
+          "h": 4,
+          "fill": "#14253b"
+        },
+        {
+          "id": "loss",
+          "text": "Weekly profit falls by ₹500.",
+          "x": 80,
+          "y": 592,
+          "w": 1430,
+          "size": 84,
+          "color": "#b43b28",
+          "weight": 700
+        }
+      ],
+      "bg": "#f6f1e5",
+      "seconds": 20
+    },
+    {
+      "name": "What would change your decision?",
+      "notes": "At 150 additional cans, the launch breaks even. At 400 units, that allows 250 substitutions, or 62.5%. A defensible next step is to hold expansion and compare matched stores over several weeks.",
+      "layers": [
+        {
+          "id": "case",
+          "text": "ASSORTMENT DECISION     /     FICTIONAL CASE",
+          "x": 78,
+          "y": 59,
+          "w": 1400,
+          "size": 24,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "h3",
+          "text": "What would change your decision?",
+          "x": 76,
+          "y": 140,
+          "w": 1470,
+          "size": 76,
+          "color": "#14253b",
+          "weight": 700
+        },
+        {
+          "id": "threshold",
+          "text": "150",
+          "x": 60,
+          "y": 248,
+          "w": 800,
+          "size": 263,
+          "color": "#b43b28",
+          "weight": 700
+        },
+        {
+          "id": "cond",
+          "text": "extra cans a week to break even",
+          "x": 81,
+          "y": 579,
+          "w": 720,
+          "size": 48,
+          "color": "#14253b",
+          "weight": 500
+        },
+        {
+          "id": "pilot",
+          "text": "Hold the rollout. Compare total category sales in similar stores with and without Cherry Cola.",
+          "x": 829,
+          "y": 340,
+          "w": 645,
+          "size": 50,
+          "color": "#14253b",
+          "weight": 500
+        },
+        {
+          "id": "sensitivity",
+          "text": "What if Cherry Cola earns more per can?",
+          "x": 83,
+          "y": 780,
+          "w": 1400,
+          "size": 38,
+          "color": "#b43b28",
+          "weight": 700
+        }
+      ],
+      "bg": "#f6f1e5",
+      "seconds": 20
+    }
+  ]
+}

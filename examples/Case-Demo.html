@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eee;background:#101215;font:15px system-ui,sans-serif;overflow:hidden}
+#view{height:calc(100dvh - 58px);display:grid;place-items:center}
+#screen{overflow:hidden;position:relative;isolation:isolate;width:min(100vw,calc((100dvh - 58px)*16/9));aspect-ratio:16/9;container-type:inline-size;background:#191c20;transition:background-color var(--d,700ms)}
+#screen>*{position:absolute;white-space:pre-wrap;overflow-wrap:anywhere;transform-origin:50% 50%;margin:0;transition-property:transform,opacity,background-color,color,letter-spacing,width,height,font-size,border-radius;transition-duration:var(--d);transition-timing-function:cubic-bezier(.68,0,.18,1);will-change:transform;display:block}
+#screen img{object-fit:cover;user-select:none;pointer-events:none}
+nav{height:58px;display:flex;gap:5px;align-items:center;justify-content:center;flex-wrap:wrap}
+button,.upload{background:#24272c;border:1px solid #42474e;color:#eee;font:inherit;border-radius:7px;padding:8px 12px;cursor:pointer}button:hover,.upload:hover,button:focus-visible{background:#40444b}button:disabled{opacity:.45}#counter{font-variant-numeric:tabular-nums;padding:0 6px}
+dialog{background:#1b1e22;color:white;width:min(920px,96vw);border:1px solid #494e58;border-radius:16px;padding:24px;max-height:92dvh}
+dialog::backdrop{background:#000b}dialog p,#script{line-height:1.55;white-space:pre-wrap}textarea{font:14px/1.45 monospace;width:100%;height:42dvh;background:#111317;color:#eee;padding:14px;border:1px solid #58636d;tab-size:2}
+h2{margin:0 0 8px}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.primary{background:#fed393;color:#181818}.primary:hover{background:#ffb959}#error{color:#ffbd9d;white-space:pre-wrap}small{color:#c5c7cd}
+body.show #view{height:100dvh}body.show #screen{width:min(100vw,177.77778dvh)}body.show nav{position:fixed;bottom:0;width:100%;opacity:0;background:#101215e6}body.show nav:hover,body.show nav:focus-within{opacity:1}
+@media(max-width:680px),(max-height:480px){nav{font-size:12px;gap:3px}nav button{padding:6px}#counter{padding:0}}
+@media(prefers-reduced-motion:reduce){#screen,#screen>*{transition:none!important}}
+</style>
+<body>
+<div id="view"><div id="screen" aria-label="Slide"></div></div>
+<nav><button id="prev" aria-label="Previous">←</button><span id="counter" aria-live="polite"></span><button id="next" aria-label="Next">→</button><button id="play">Play</button><button id="notes">Notes</button><button id="edit">Build</button><button id="save">Save HTML</button><button id="full" title="Fullscreen (F)">⛶</button></nav>
+<dialog id="editor"><h2>Build your presentation</h2>
+<p>Paste the complete JSON below or open a JSON file. Add images using the filenames in the deck. Preview, then choose Save HTML to keep a copy.</p>
+<div class="tools"><label class="upload">Open JSON<input id="json" type="file" accept=".json,.txt" hidden></label><label class="upload">Add images<input id="images" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden></label><button id="export">Save JSON</button></div>
+<small id="list"></small><textarea id="source" aria-label="Deck JSON" spellcheck="false"></textarea><div id="error" role="alert"></div>
+<div class="tools"><button id="apply" class="primary">Preview deck</button><button id="cancel">Cancel</button></div>
+<small>Everything stays in this browser. Only referenced images are included in the saved HTML. The JSON file holds text and filenames only.</small></dialog>
+<dialog id="speaker"><h2 id="current"></h2><div id="script"></div><p id="refs"></p><button id="close">Close</button></dialog>
+<script type="application/json" id="deck">{"title":"Cherry Cola decision","slides":[{"name":"Should we keep Cherry Cola?","notes":"The category manager sees 400 cans of the new flavour sold this week. Ask the room what else they need to know before calling that a success.","layers":[{"id":"case","text":"ASSORTMENT DECISION     /     FICTIONAL CASE","x":78,"y":59,"w":1400,"size":24,"color":"#b43b28","weight":700},{"id":"h0","text":"Should we keep Cherry Cola?","x":76,"y":140,"w":1470,"size":76,"color":"#14253b","weight":700},{"id":"big","text":"400","x":60,"y":248,"w":870,"size":290,"color":"#b43b28","weight":700},{"id":"units","text":"cans sold in week one","x":85,"y":602,"w":1000,"size":62,"color":"#14253b","weight":500},{"id":"ask","text":"How many sales would the company have made without the launch?","x":864,"y":340,"w":620,"size":53,"color":"#14253b","weight":500}],"bg":"#f6f1e5","seconds":20},{"name":"Where did those 400 sales come from?","notes":"Assume the comparison reflects the true no-launch scenario. Without a valid comparison, a drop in existing sales alone cannot establish substitution.","layers":[{"id":"case","text":"ASSORTMENT DECISION     /     FICTIONAL CASE","x":78,"y":59,"w":1400,"size":24,"color":"#b43b28","weight":700},{"id":"h1","text":"Where did those 400 sales come from?","x":76,"y":140,"w":1470,"size":76,"color":"#14253b","weight":700},{"id":"big","text":"400","x":80,"y":300,"w":450,"size":143,"color":"#b43b28","weight":700},{"id":"split","text":"Cherry Cola sales","x":85,"y":485,"w":465,"size":38,"color":"#14253b","weight":500},{"id":"old","x":560,"y":335,"w":690,"h":115,"fill":"#14253b"},{"id":"new","x":1250,"y":335,"w":230,"h":115,"fill":"#b43b28"},{"id":"oldN","text":"300 switched flavours","x":588,"y":369,"w":650,"size":40,"color":"#ffffff","weight":700},{"id":"newN","text":"100 extra","x":1274,"y":370,"w":201,"size":36,"color":"#ffffff","weight":700},{"id":"take","text":"75% of the new flavour’s sales replaced existing sales.","x":80,"y":657,"w":1450,"size":50,"color":"#b43b28","weight":700}],"bg":"#f6f1e5","seconds":20},{"name":"Does the extra volume cover the cost?","notes":"Pause before giving the answer. Each can earns ₹10 contribution, regardless of flavour. The new SKU adds ₹1,500 in weekly fixed costs. There are no other changes in this example.","layers":[{"id":"case","text":"ASSORTMENT DECISION     /     FICTIONAL CASE","x":78,"y":59,"w":1400,"size":24,"color":"#b43b28","weight":700},{"id":"h2","text":"Does the extra volume cover the cost?","x":76,"y":140,"w":1470,"size":76,"color":"#14253b","weight":700},{"id":"q1","text":"Additional weekly contribution","x":83,"y":303,"w":1010,"size":43,"color":"#14253b","weight":500},{"id":"v1","text":"100 × ₹10 = ₹1,000","x":1010,"y":303,"w":540,"size":43,"color":"#14253b","weight":700},{"id":"q2","text":"Extra weekly cost","x":83,"y":418,"w":900,"size":43,"color":"#14253b","weight":500},{"id":"v2","text":"₹1,500","x":1010,"y":418,"w":460,"size":43,"color":"#14253b","weight":700},{"id":"old","x":85,"y":540,"w":1390,"h":4,"fill":"#14253b"},{"id":"loss","text":"Weekly profit falls by ₹500.","x":80,"y":592,"w":1430,"size":84,"color":"#b43b28","weight":700}],"bg":"#f6f1e5","seconds":20},{"name":"What would change your decision?","notes":"At 150 additional cans, the launch breaks even. At 400 units, that allows 250 substitutions, or 62.5%. A defensible next step is to hold expansion and compare matched stores over several weeks.","layers":[{"id":"case","text":"ASSORTMENT DECISION     /     FICTIONAL CASE","x":78,"y":59,"w":1400,"size":24,"color":"#b43b28","weight":700},{"id":"h3","text":"What would change your decision?","x":76,"y":140,"w":1470,"size":76,"color":"#14253b","weight":700},{"id":"threshold","text":"150","x":60,"y":248,"w":800,"size":263,"color":"#b43b28","weight":700},{"id":"cond","text":"extra cans a week to break even","x":81,"y":579,"w":720,"size":48,"color":"#14253b","weight":500},{"id":"pilot","text":"Hold the rollout. Compare total category sales in similar stores with and without Cherry Cola.","x":829,"y":340,"w":645,"size":50,"color":"#14253b","weight":500},{"id":"sensitivity","text":"What if Cherry Cola earns more per can?","x":83,"y":780,"w":1400,"size":38,"color":"#b43b28","weight":700}],"bg":"#f6f1e5","seconds":20}]}</script>
+<script type="application/json" id="assets">{}</script>
+<script>
+'use strict';
+const $=x=>document.getElementById(x),screenEl=$('screen'),src=$('source'),read=id=>JSON.parse($(id).textContent);
+let deck=read('deck'),assets=read('assets'),pending={},index=0,timer=null,items=new Map(),touch;
+const fileNames=d=>[...new Set(d.slides.flatMap(s=>s.layers.filter(l=>l.image).map(l=>l.image)))];
+const fonts={sans:'Arial, sans-serif',serif:'Georgia, "Times New Roman", serif',mono:'"Courier New", monospace',display:'Impact, "Arial Black", Arial, sans-serif'};
+function check(d,a){
+ if(!d||typeof d.title!=='string'||!Array.isArray(d.slides)||!d.slides.length)throw Error('Give the deck a title and a nonempty slides array.');
+ const types=new Map();
+ d.slides.forEach((s,i)=>{
+ const label='Slide '+(i+1)+' — ';
+ if(!s||!Array.isArray(s.layers)||!s.layers.length)throw Error(label+'add layers.');
+ let used=new Set();
+ for(const l of s.layers){
+ if(!l||typeof l.id!=='string'||!l.id||used.has(l.id))throw Error(label+'each layer needs a unique id. Check '+l?.id);
+ used.add(l.id);
+ const t=l.image?'image':typeof l.text==='string'?'text':l.fill?'block':null;
+ if(!t||types.has(l.id)&&types.get(l.id)!==t)throw Error(label+'check the layer type for '+l.id);
+ types.set(l.id,t);
+ for(const k of ['x','y','w','h','size','opacity','rotate','scale','spacing','line','radius','weight'])if((['x','y','w'].includes(k)||k in l)&&!Number.isFinite(l[k]))throw Error(label+l.id+' needs a number for '+k);
+ if(l.w<=0||(t!=='text'&&!(l.h>0)))throw Error(label+l.id+' needs positive dimensions.');
+ if(l.image&&typeof l.image!=='string')throw Error(label+'use a filename for '+l.id);
+ }
+ });
+ const missing=fileNames(d).filter(f=>!Object.hasOwn(a,f)||!/^data:image\/(png|jpeg|webp);base64,/.test(a[f]));
+ if(missing.length)throw Error('Add these missing images or correct their names: '+missing.join(', '));
+}
+function render(j,fresh=false){
+ index=Math.max(0,Math.min(deck.slides.length-1,j));const s=deck.slides[index],keep=new Set();
+ if(fresh){items.clear();screenEl.replaceChildren()}
+ document.title=deck.title;screenEl.style.setProperty('--d',(s.ms??900)+'ms');screenEl.style.backgroundColor=s.bg||'#13262a';
+ s.layers.forEach((l,z)=>{
+ let a=items.get(l.id);const enter=!a;
+ if(!a){a=document.createElement(l.image?'img':'div');a.dataset.layer=l.id;items.set(l.id,a);screenEl.append(a)}
+ keep.add(l.id);a.style.zIndex=z+1;
+ if(l.image){if(a.dataset.file!==l.image){a.src=assets[l.image];a.dataset.file=l.image}a.alt=l.alt||'';a.style.objectFit=l.fit==='contain'?'contain':'cover';a.style.objectPosition=l.focus||'50% 50%'}
+ else a.textContent=l.text??'';
+ const u=v=>v/16+'cqw',scale=l.scale??1,move=(dy,k)=>'translate('+u(l.x)+','+u(l.y+dy)+') rotate('+(l.rotate||0)+'deg) scale('+k+')';
+ Object.assign(a.style,{left:'0',top:'0',width:u(l.w),height:l.h?u(l.h):'auto',fontFamily:fonts[l.font]||fonts.sans,fontSize:u(l.size||40),fontWeight:l.weight||400,fontStyle:l.italic?'italic':'normal',lineHeight:String(l.line||1.12),letterSpacing:u(l.spacing||0),textAlign:l.align||'left',color:l.color||'#ffffff',backgroundColor:l.fill||'transparent',borderRadius:u(l.radius||0),transitionDelay:'0ms'});
+ if(enter&&!fresh){a.style.opacity='0';a.style.transform=move(l.rise??34,scale*.98);a.getBoundingClientRect()}
+ a.style.transitionDelay=fresh?'0ms':(l.delay??(enter?135:0))+'ms';a.style.transform=move(0,scale);a.style.opacity=l.opacity??1;
+ });
+ for(const [key,a] of items)if(!keep.has(key)){items.delete(key);a.removeAttribute('data-layer');a.style.transition='opacity 300ms ease';a.style.opacity=0;setTimeout(()=>a.remove(),340)}
+ $('counter').textContent=(index+1)+' / '+deck.slides.length;$('prev').disabled=!index;$('next').disabled=index===deck.slides.length-1;
+ $('current').textContent=s.name||'Slide '+(index+1);$('script').textContent=s.notes||'No speaker notes.';$('refs').textContent=s.sources?.length?'Sources\n'+[].concat(s.sources).join('\n'):'';
+}
+function stop(){clearTimeout(timer);timer=null;$('play').textContent='Play'}
+function go(j){stop();render(j)}
+function schedule(){timer=setTimeout(()=>{if(index===deck.slides.length-1)return stop();render(index+1);schedule()},Math.max(2,deck.slides[index].seconds||9)*1000)}
+$('play').onclick=()=>{if(timer)return stop();if(index===deck.slides.length-1)render(0);$('play').textContent='Pause';schedule()};
+$('prev').onclick=()=>go(index-1);$('next').onclick=()=>go(index+1);
+$('notes').onclick=()=>{stop();$('speaker').showModal()};$('close').onclick=()=>$('speaker').close();
+$('full').onclick=async()=>{document.activeElement.blur();if(document.fullscreenElement)return document.exitFullscreen();if(document.body.classList.contains('show'))return document.body.classList.remove('show');try{await document.documentElement.requestFullscreen()}catch{document.body.classList.add('show')}};
+document.onfullscreenchange=()=>document.body.classList.toggle('show',!!document.fullscreenElement);
+onkeydown=e=>{if(document.querySelector('dialog[open]')||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='Escape')document.body.classList.remove('show');
+ if(e.key===' '&&e.target.tagName==='BUTTON')return;
+ if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(index+1)}
+ if(['ArrowLeft','PageUp'].includes(e.key))go(index-1);
+ if(e.key==='Home')go(0);if(e.key==='End')go(deck.slides.length-1);
+ if(e.key.toLowerCase()==='n')$('notes').click();if(e.key.toLowerCase()==='f')$('full').click()};
+screenEl.onclick=()=>{if(!getSelection().toString())go(index+1)};
+screenEl.ontouchstart=e=>touch=e.touches[0].clientX;
+screenEl.ontouchend=e=>{let dx=e.changedTouches[0].clientX-touch;if(Math.abs(dx)>45){e.preventDefault();go(index-Math.sign(dx))}};
+function list(){$('list').textContent='Images available: '+(Object.keys(pending).join(', ')||'none')}
+$('edit').onclick=()=>{stop();pending={...assets};list();src.value=JSON.stringify(deck,null,2);$('error').textContent='';$('editor').showModal()};
+$('cancel').onclick=()=>$('editor').close();
+$('json').onchange=async e=>{const f=e.target.files[0];if(f)src.value=await f.text();e.target.value=''};
+$('images').onchange=async e=>{$('apply').disabled=true;try{for(const f of e.target.files){if(!/^image\/(png|jpeg|webp)$/.test(f.type))throw Error('Use JPG, PNG or WebP.');const uri=await new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(f)});let img=new Image();img.src=uri;await img.decode();pending[f.name]=uri;list()}}catch(err){$('error').textContent=err.message}finally{e.target.value='';$('apply').disabled=false}};
+const parse=()=>JSON.parse(src.value.trim().replace(/^\x60{3}(json)?\s*/i,'').replace(/\x60{3}$/,''));
+$('apply').onclick=()=>{try{let d=parse();check(d,pending);assets=Object.fromEntries(fileNames(d).map(x=>[x,pending[x]]));deck=d;render(0,true);$('editor').close()}catch(e){$('error').textContent=e.message}};
+function download(content,name,type){let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([content],{type}));link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),4000)}
+$('export').onclick=()=>{try{download(JSON.stringify(parse(),null,2),'deck.json','application/json')}catch(e){$('error').textContent=e.message}};
+$('save').onclick=()=>{stop();let root=document.documentElement.cloneNode(true);
+ for(let id of ['screen','source','list','script','refs','error','current'])root.querySelector('#'+id).replaceChildren();
+ root.querySelector('body').className='';root.querySelector('#screen').removeAttribute('style');
+ for(let [id,obj] of [['deck',deck],['assets',assets]])root.querySelector('#'+id).textContent=JSON.stringify(obj).replaceAll('<','\\u003c');
+ download('<!doctype html>\n'+root.outerHTML,deck.title.replace(/[^a-z0-9_-]+/gi,'-').slice(0,60)+'.html','text/html')};
+check(deck,assets);render(0,true);
+</script></body></html>

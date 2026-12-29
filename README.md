@@ -1,0 +1,42 @@
+# Cinematic HTML Presentation Kit
+
+Turn a topic, business case or application walkthrough into an offline HTML presentation. The assistant plans the story, writes speaker notes and designs Morph-style transitions around the subject.
+
+**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v2.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+
+## Start with a topic
+
+1. Upload the linked ZIP to an AI assistant that can read archives. Attach any relevant case files, redacted screenshots, data or assessment rubric.
+2. Send your topic. For a reliable start, try the message below.
+3. Answer any questions about the audience, timing or content. Say “you decide” for creative choices.
+4. Download the finished HTML file, open it in a browser and rehearse offline.
+
+> Read 00-START-HERE.md inside the attached ZIP and follow it. My topic is how our application works. Ask only necessary questions, then create the finished offline HTML presentation.
+
+If your assistant cannot open archives, paste [Master-Prompt.txt](Master-Prompt.txt) and add your topic. [SKILL.md](SKILL.md) provides an alternative for tools that accept skill files. File creation and image generation depend on the assistant.
+
+## Try a demo
+
+Extract the ZIP and open an HTML example locally. GitHub’s file view shows the source. Use the arrow keys to advance, **N** for notes and **F** for fullscreen.
+
+| Presentation | What to look for |
+| --- | --- |
+| [One Trade](examples/One-Trade.html) | Follow a simulated trade from a price chart to a receipt showing how costs reduce a ₹600 gain. |
+| [Café probability](examples/Cafe-Demo.html) | See how the chance of a quiet café changes with the length of the wait. |
+| [Cherry Cola](examples/Case-Demo.html) | Decide whether incremental sales cover launch costs in a fictional MBA case. |
+| [Statplay](examples/App-Demo.html) | Follow a student through a probability lesson using illustrative interface mockups. |
+
+## Resources
+
+- [Guide.html](Guide.html) contains copyable prompts and troubleshooting. Open it after extraction so local links work.
+- [Direction playbook](resources/Direction-Playbook.md) covers storytelling, camera moves, artwork and app demos.
+- [Revision prompts](resources/Revision-Prompts.txt) help refine pacing, evidence and transitions.
+- [Studio.html](Studio.html) is an optional offline builder for [Studio JSON](resources/Studio-Schema.md). Click **Build**, load an example JSON and any referenced images, then select **Preview deck** and **Save HTML**.
+
+Custom HTML is the default. For a command-line Studio build, run this from the extracted folder with Python 3.9 or later. Choose a new output filename.
+
+```sh
+python3 resources/pack.py examples/Cafe.json My-Talk.html
+```
+
+Review generated code and check the claims before presenting. Embedded speaker notes and images are visible to anyone who receives the file.

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eee;background:#101215;font:15px system-ui,sans-serif;overflow:hidden}
+#view{height:calc(100dvh - 58px);display:grid;place-items:center}
+#screen{overflow:hidden;position:relative;isolation:isolate;width:min(100vw,calc((100dvh - 58px)*16/9));aspect-ratio:16/9;container-type:inline-size;background:#191c20;transition:background-color var(--d,700ms)}
+#screen>*{position:absolute;white-space:pre-wrap;overflow-wrap:anywhere;transform-origin:50% 50%;margin:0;transition-property:transform,opacity,background-color,color,letter-spacing,width,height,font-size,border-radius;transition-duration:var(--d);transition-timing-function:cubic-bezier(.68,0,.18,1);will-change:transform;display:block}
+#screen img{object-fit:cover;user-select:none;pointer-events:none}
+nav{height:58px;display:flex;gap:5px;align-items:center;justify-content:center;flex-wrap:wrap}
+button,.upload{background:#24272c;border:1px solid #42474e;color:#eee;font:inherit;border-radius:7px;padding:8px 12px;cursor:pointer}button:hover,.upload:hover,button:focus-visible{background:#40444b}button:disabled{opacity:.45}#counter{font-variant-numeric:tabular-nums;padding:0 6px}
+dialog{background:#1b1e22;color:white;width:min(920px,96vw);border:1px solid #494e58;border-radius:16px;padding:24px;max-height:92dvh}
+dialog::backdrop{background:#000b}dialog p,#script{line-height:1.55;white-space:pre-wrap}textarea{font:14px/1.45 monospace;width:100%;height:42dvh;background:#111317;color:#eee;padding:14px;border:1px solid #58636d;tab-size:2}
+h2{margin:0 0 8px}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.primary{background:#fed393;color:#181818}.primary:hover{background:#ffb959}#error{color:#ffbd9d;white-space:pre-wrap}small{color:#c5c7cd}
+body.show #view{height:100dvh}body.show #screen{width:min(100vw,177.77778dvh)}body.show nav{position:fixed;bottom:0;width:100%;opacity:0;background:#101215e6}body.show nav:hover,body.show nav:focus-within{opacity:1}
+@media(max-width:680px),(max-height:480px){nav{font-size:12px;gap:3px}nav button{padding:6px}#counter{padding:0}}
+@media(prefers-reduced-motion:reduce){#screen,#screen>*{transition:none!important}}
+</style>
+<body>
+<div id="view"><div id="screen" aria-label="Slide"></div></div>
+<nav><button id="prev" aria-label="Previous">←</button><span id="counter" aria-live="polite"></span><button id="next" aria-label="Next">→</button><button id="play">Play</button><button id="notes">Notes</button><button id="edit">Build</button><button id="save">Save HTML</button><button id="full" title="Fullscreen (F)">⛶</button></nav>
+<dialog id="editor"><h2>Build your presentation</h2>
+<p>Paste the complete JSON below or open a JSON file. Add images using the filenames in the deck. Preview, then choose Save HTML to keep a copy.</p>
+<div class="tools"><label class="upload">Open JSON<input id="json" type="file" accept=".json,.txt" hidden></label><label class="upload">Add images<input id="images" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden></label><button id="export">Save JSON</button></div>
+<small id="list"></small><textarea id="source" aria-label="Deck JSON" spellcheck="false"></textarea><div id="error" role="alert"></div>
+<div class="tools"><button id="apply" class="primary">Preview deck</button><button id="cancel">Cancel</button></div>
+<small>Everything stays in this browser. Only referenced images are included in the saved HTML. The JSON file holds text and filenames only.</small></dialog>
+<dialog id="speaker"><h2 id="current"></h2><div id="script"></div><p id="refs"></p><button id="close">Close</button></dialog>
+<script type="application/json" id="deck">{"title":"Statplay walkthrough","slides":[{"name":"Is the phone\nbroken?","notes":"Start with a show of hands. Who would check the phone? These screens illustrate the teaching flow. They are not captures of the live app.","layers":[{"id":"mark","text":"Statplay","x":80,"y":60,"w":500,"size":47,"color":"#192642","weight":700},{"id":"kind","text":"ILLUSTRATIVE MOCKUP","x":1020,"y":75,"w":510,"size":23,"color":"#5846bd","weight":700,"align":"right","spacing":2},{"id":"title0","text":"Is the phone\nbroken?","x":78,"y":244,"w":650,"size":76,"color":"#192642","weight":700},{"id":"details0","text":"A pizza shop usually gets four calls an hour. The phone has been silent for 15 minutes.","x":82,"y":546,"w":600,"size":38,"color":"#192642","weight":400},{"id":"panel","x":795,"y":142,"w":704,"h":616,"fill":"#ffffff","radius":37},{"id":"lab","text":"Pizza shop calls","x":849,"y":199,"w":620,"size":45,"color":"#192642","weight":700},{"id":"input","text":"4 calls per hour","x":851,"y":289,"w":570,"size":32,"color":"#192642","weight":400},{"id":"rail","x":851,"y":356,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"knob","x":1031,"y":344,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"wait0","text":"Wait time     15 min","x":851,"y":424,"w":560,"size":34,"color":"#192642","weight":400},{"id":"track","x":851,"y":492,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"dot","x":1035,"y":480,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"result","x":838,"y":550,"w":618,"h":160,"fill":"#eeeaff","radius":22},{"id":"answer0","text":"Make a prediction","x":865,"y":585,"w":590,"size":46,"color":"#192642","weight":700},{"id":"lbl","text":"Chance of no calls in that time","x":865,"y":660,"w":560,"size":27,"color":"#192642","weight":400}],"bg":"#eeeaff","seconds":14},{"name":"Make a guess,\nthen check it","notes":"Reveal the probability. The model expects one call in fifteen minutes. The chance of zero is exp(−1).","layers":[{"id":"mark","text":"Statplay","x":80,"y":60,"w":500,"size":47,"color":"#192642","weight":700},{"id":"kind","text":"ILLUSTRATIVE MOCKUP","x":1020,"y":75,"w":510,"size":23,"color":"#5846bd","weight":700,"align":"right","spacing":2},{"id":"title1","text":"Make a guess,\nthen check it","x":78,"y":244,"w":650,"size":76,"color":"#192642","weight":700},{"id":"details1","text":"At a steady rate of four independent calls per hour, a quiet quarter-hour is fairly common.","x":82,"y":546,"w":600,"size":38,"color":"#192642","weight":400},{"id":"panel","x":790,"y":132,"w":704,"h":616,"fill":"#ffffff","radius":37},{"id":"lab","text":"Pizza shop calls","x":844,"y":189,"w":620,"size":45,"color":"#192642","weight":700},{"id":"input","text":"4 calls per hour","x":846,"y":279,"w":570,"size":32,"color":"#192642","weight":400},{"id":"rail","x":846,"y":346,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"knob","x":1026,"y":334,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"wait1","text":"Wait time     15 min","x":846,"y":414,"w":560,"size":34,"color":"#192642","weight":400},{"id":"track","x":846,"y":482,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"dot","x":1030,"y":470,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"result","x":833,"y":540,"w":618,"h":160,"fill":"#9cebd6","radius":22},{"id":"answer1","text":"36.79%","x":860,"y":575,"w":590,"size":46,"color":"#192642","weight":700},{"id":"lbl","text":"Chance of no calls in that time","x":860,"y":650,"w":560,"size":27,"color":"#192642","weight":400}],"bg":"#eeeaff","seconds":14},{"name":"Change one\ninput","notes":"Watch the lower slider move. Doubling the interval changes the expected count to two, so the chance of silence drops to exp(−2).","layers":[{"id":"mark","text":"Statplay","x":80,"y":60,"w":500,"size":47,"color":"#192642","weight":700},{"id":"kind","text":"ILLUSTRATIVE MOCKUP","x":1020,"y":75,"w":510,"size":23,"color":"#5846bd","weight":700,"align":"right","spacing":2},{"id":"title2","text":"Change one\ninput","x":78,"y":244,"w":650,"size":76,"color":"#192642","weight":700},{"id":"details2","text":"Move the wait from 15 to 30 minutes. Keep the hourly rate fixed.","x":82,"y":546,"w":600,"size":38,"color":"#192642","weight":400},{"id":"panel","x":740,"y":103,"w":704,"h":616,"fill":"#ffffff","radius":37},{"id":"lab","text":"Pizza shop calls","x":794,"y":160,"w":620,"size":45,"color":"#192642","weight":700},{"id":"input","text":"4 calls per hour","x":796,"y":250,"w":570,"size":32,"color":"#192642","weight":400},{"id":"rail","x":796,"y":317,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"knob","x":976,"y":305,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"wait2","text":"Wait time     30 min","x":796,"y":385,"w":560,"size":34,"color":"#192642","weight":400},{"id":"track","x":796,"y":453,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"dot","x":1180,"y":441,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"result","x":783,"y":511,"w":618,"h":160,"fill":"#9cebd6","radius":22},{"id":"answer2","text":"13.53%","x":810,"y":546,"w":590,"size":46,"color":"#192642","weight":700},{"id":"lbl","text":"Chance of no calls in that time","x":810,"y":621,"w":560,"size":27,"color":"#192642","weight":400}],"bg":"#eeeaff","seconds":14},{"name":"Explain the\nresult","notes":"Invite a student to explain how a count of zero connects to waiting longer than fifteen minutes. In a live demo, open the lesson and let someone choose a new rate.","layers":[{"id":"mark","text":"Statplay","x":80,"y":60,"w":500,"size":47,"color":"#192642","weight":700},{"id":"kind","text":"ILLUSTRATIVE MOCKUP","x":1020,"y":75,"w":510,"size":23,"color":"#5846bd","weight":700,"align":"right","spacing":2},{"id":"title3","text":"Explain the\nresult","x":78,"y":244,"w":650,"size":76,"color":"#192642","weight":700},{"id":"details3","text":"Return to 15 minutes. Why can an average of one call still leave the phone silent?","x":82,"y":546,"w":600,"size":38,"color":"#192642","weight":400},{"id":"panel","x":810,"y":144,"w":704,"h":616,"fill":"#ffffff","radius":37},{"id":"lab","text":"Pizza shop calls","x":864,"y":201,"w":620,"size":45,"color":"#192642","weight":700},{"id":"input","text":"4 calls per hour","x":866,"y":291,"w":570,"size":32,"color":"#192642","weight":400},{"id":"rail","x":866,"y":358,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"knob","x":1046,"y":346,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"wait3","text":"Wait time     15 min","x":866,"y":426,"w":560,"size":34,"color":"#192642","weight":400},{"id":"track","x":866,"y":494,"w":580,"h":11,"fill":"#e5e2fa","radius":5},{"id":"dot","x":1050,"y":482,"w":35,"h":35,"fill":"#5846bd","radius":18},{"id":"result","x":853,"y":552,"w":618,"h":160,"fill":"#9cebd6","radius":22},{"id":"answer3","text":"36.79%","x":880,"y":587,"w":590,"size":46,"color":"#192642","weight":700},{"id":"lbl","text":"Chance of no calls in that time","x":880,"y":662,"w":560,"size":27,"color":"#192642","weight":400}],"bg":"#eeeaff","seconds":14}]}</script>
+<script type="application/json" id="assets">{}</script>
+<script>
+'use strict';
+const $=x=>document.getElementById(x),screenEl=$('screen'),src=$('source'),read=id=>JSON.parse($(id).textContent);
+let deck=read('deck'),assets=read('assets'),pending={},index=0,timer=null,items=new Map(),touch;
+const fileNames=d=>[...new Set(d.slides.flatMap(s=>s.layers.filter(l=>l.image).map(l=>l.image)))];
+const fonts={sans:'Arial, sans-serif',serif:'Georgia, "Times New Roman", serif',mono:'"Courier New", monospace',display:'Impact, "Arial Black", Arial, sans-serif'};
+function check(d,a){
+ if(!d||typeof d.title!=='string'||!Array.isArray(d.slides)||!d.slides.length)throw Error('Give the deck a title and a nonempty slides array.');
+ const types=new Map();
+ d.slides.forEach((s,i)=>{
+ const label='Slide '+(i+1)+' — ';
+ if(!s||!Array.isArray(s.layers)||!s.layers.length)throw Error(label+'add layers.');
+ let used=new Set();
+ for(const l of s.layers){
+ if(!l||typeof l.id!=='string'||!l.id||used.has(l.id))throw Error(label+'each layer needs a unique id. Check '+l?.id);
+ used.add(l.id);
+ const t=l.image?'image':typeof l.text==='string'?'text':l.fill?'block':null;
+ if(!t||types.has(l.id)&&types.get(l.id)!==t)throw Error(label+'check the layer type for '+l.id);
+ types.set(l.id,t);
+ for(const k of ['x','y','w','h','size','opacity','rotate','scale','spacing','line','radius','weight'])if((['x','y','w'].includes(k)||k in l)&&!Number.isFinite(l[k]))throw Error(label+l.id+' needs a number for '+k);
+ if(l.w<=0||(t!=='text'&&!(l.h>0)))throw Error(label+l.id+' needs positive dimensions.');
+ if(l.image&&typeof l.image!=='string')throw Error(label+'use a filename for '+l.id);
+ }
+ });
+ const missing=fileNames(d).filter(f=>!Object.hasOwn(a,f)||!/^data:image\/(png|jpeg|webp);base64,/.test(a[f]));
+ if(missing.length)throw Error('Add these missing images or correct their names: '+missing.join(', '));
+}
+function render(j,fresh=false){
+ index=Math.max(0,Math.min(deck.slides.length-1,j));const s=deck.slides[index],keep=new Set();
+ if(fresh){items.clear();screenEl.replaceChildren()}
+ document.title=deck.title;screenEl.style.setProperty('--d',(s.ms??900)+'ms');screenEl.style.backgroundColor=s.bg||'#13262a';
+ s.layers.forEach((l,z)=>{
+ let a=items.get(l.id);const enter=!a;
+ if(!a){a=document.createElement(l.image?'img':'div');a.dataset.layer=l.id;items.set(l.id,a);screenEl.append(a)}
+ keep.add(l.id);a.style.zIndex=z+1;
+ if(l.image){if(a.dataset.file!==l.image){a.src=assets[l.image];a.dataset.file=l.image}a.alt=l.alt||'';a.style.objectFit=l.fit==='contain'?'contain':'cover';a.style.objectPosition=l.focus||'50% 50%'}
+ else a.textContent=l.text??'';
+ const u=v=>v/16+'cqw',scale=l.scale??1,move=(dy,k)=>'translate('+u(l.x)+','+u(l.y+dy)+') rotate('+(l.rotate||0)+'deg) scale('+k+')';
+ Object.assign(a.style,{left:'0',top:'0',width:u(l.w),height:l.h?u(l.h):'auto',fontFamily:fonts[l.font]||fonts.sans,fontSize:u(l.size||40),fontWeight:l.weight||400,fontStyle:l.italic?'italic':'normal',lineHeight:String(l.line||1.12),letterSpacing:u(l.spacing||0),textAlign:l.align||'left',color:l.color||'#ffffff',backgroundColor:l.fill||'transparent',borderRadius:u(l.radius||0),transitionDelay:'0ms'});
+ if(enter&&!fresh){a.style.opacity='0';a.style.transform=move(l.rise??34,scale*.98);a.getBoundingClientRect()}
+ a.style.transitionDelay=fresh?'0ms':(l.delay??(enter?135:0))+'ms';a.style.transform=move(0,scale);a.style.opacity=l.opacity??1;
+ });
+ for(const [key,a] of items)if(!keep.has(key)){items.delete(key);a.removeAttribute('data-layer');a.style.transition='opacity 300ms ease';a.style.opacity=0;setTimeout(()=>a.remove(),340)}
+ $('counter').textContent=(index+1)+' / '+deck.slides.length;$('prev').disabled=!index;$('next').disabled=index===deck.slides.length-1;
+ $('current').textContent=s.name||'Slide '+(index+1);$('script').textContent=s.notes||'No speaker notes.';$('refs').textContent=s.sources?.length?'Sources\n'+[].concat(s.sources).join('\n'):'';
+}
+function stop(){clearTimeout(timer);timer=null;$('play').textContent='Play'}
+function go(j){stop();render(j)}
+function schedule(){timer=setTimeout(()=>{if(index===deck.slides.length-1)return stop();render(index+1);schedule()},Math.max(2,deck.slides[index].seconds||9)*1000)}
+$('play').onclick=()=>{if(timer)return stop();if(index===deck.slides.length-1)render(0);$('play').textContent='Pause';schedule()};
+$('prev').onclick=()=>go(index-1);$('next').onclick=()=>go(index+1);
+$('notes').onclick=()=>{stop();$('speaker').showModal()};$('close').onclick=()=>$('speaker').close();
+$('full').onclick=async()=>{document.activeElement.blur();if(document.fullscreenElement)return document.exitFullscreen();if(document.body.classList.contains('show'))return document.body.classList.remove('show');try{await document.documentElement.requestFullscreen()}catch{document.body.classList.add('show')}};
+document.onfullscreenchange=()=>document.body.classList.toggle('show',!!document.fullscreenElement);
+onkeydown=e=>{if(document.querySelector('dialog[open]')||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='Escape')document.body.classList.remove('show');
+ if(e.key===' '&&e.target.tagName==='BUTTON')return;
+ if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(index+1)}
+ if(['ArrowLeft','PageUp'].includes(e.key))go(index-1);
+ if(e.key==='Home')go(0);if(e.key==='End')go(deck.slides.length-1);
+ if(e.key.toLowerCase()==='n')$('notes').click();if(e.key.toLowerCase()==='f')$('full').click()};
+screenEl.onclick=()=>{if(!getSelection().toString())go(index+1)};
+screenEl.ontouchstart=e=>touch=e.touches[0].clientX;
+screenEl.ontouchend=e=>{let dx=e.changedTouches[0].clientX-touch;if(Math.abs(dx)>45){e.preventDefault();go(index-Math.sign(dx))}};
+function list(){$('list').textContent='Images available: '+(Object.keys(pending).join(', ')||'none')}
+$('edit').onclick=()=>{stop();pending={...assets};list();src.value=JSON.stringify(deck,null,2);$('error').textContent='';$('editor').showModal()};
+$('cancel').onclick=()=>$('editor').close();
+$('json').onchange=async e=>{const f=e.target.files[0];if(f)src.value=await f.text();e.target.value=''};
+$('images').onchange=async e=>{$('apply').disabled=true;try{for(const f of e.target.files){if(!/^image\/(png|jpeg|webp)$/.test(f.type))throw Error('Use JPG, PNG or WebP.');const uri=await new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(f)});let img=new Image();img.src=uri;await img.decode();pending[f.name]=uri;list()}}catch(err){$('error').textContent=err.message}finally{e.target.value='';$('apply').disabled=false}};
+const parse=()=>JSON.parse(src.value.trim().replace(/^\x60{3}(json)?\s*/i,'').replace(/\x60{3}$/,''));
+$('apply').onclick=()=>{try{let d=parse();check(d,pending);assets=Object.fromEntries(fileNames(d).map(x=>[x,pending[x]]));deck=d;render(0,true);$('editor').close()}catch(e){$('error').textContent=e.message}};
+function download(content,name,type){let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([content],{type}));link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),4000)}
+$('export').onclick=()=>{try{download(JSON.stringify(parse(),null,2),'deck.json','application/json')}catch(e){$('error').textContent=e.message}};
+$('save').onclick=()=>{stop();let root=document.documentElement.cloneNode(true);
+ for(let id of ['screen','source','list','script','refs','error','current'])root.querySelector('#'+id).replaceChildren();
+ root.querySelector('body').className='';root.querySelector('#screen').removeAttribute('style');
+ for(let [id,obj] of [['deck',deck],['assets',assets]])root.querySelector('#'+id).textContent=JSON.stringify(obj).replaceAll('<','\\u003c');
+ download('<!doctype html>\n'+root.outerHTML,deck.title.replace(/[^a-z0-9_-]+/gi,'-').slice(0,60)+'.html','text/html')};
+check(deck,assets);render(0,true);
+</script></body></html>

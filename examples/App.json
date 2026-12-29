@@ -1,0 +1,621 @@
+{
+  "title": "Statplay walkthrough",
+  "slides": [
+    {
+      "name": "Is the phone\nbroken?",
+      "notes": "Start with a show of hands. Who would check the phone? These screens illustrate the teaching flow. They are not captures of the live app.",
+      "layers": [
+        {
+          "id": "mark",
+          "text": "Statplay",
+          "x": 80,
+          "y": 60,
+          "w": 500,
+          "size": 47,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "kind",
+          "text": "ILLUSTRATIVE MOCKUP",
+          "x": 1020,
+          "y": 75,
+          "w": 510,
+          "size": 23,
+          "color": "#5846bd",
+          "weight": 700,
+          "align": "right",
+          "spacing": 2
+        },
+        {
+          "id": "title0",
+          "text": "Is the phone\nbroken?",
+          "x": 78,
+          "y": 244,
+          "w": 650,
+          "size": 76,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "details0",
+          "text": "A pizza shop usually gets four calls an hour. The phone has been silent for 15 minutes.",
+          "x": 82,
+          "y": 546,
+          "w": 600,
+          "size": 38,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "panel",
+          "x": 795,
+          "y": 142,
+          "w": 704,
+          "h": 616,
+          "fill": "#ffffff",
+          "radius": 37
+        },
+        {
+          "id": "lab",
+          "text": "Pizza shop calls",
+          "x": 849,
+          "y": 199,
+          "w": 620,
+          "size": 45,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "input",
+          "text": "4 calls per hour",
+          "x": 851,
+          "y": 289,
+          "w": 570,
+          "size": 32,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "rail",
+          "x": 851,
+          "y": 356,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "knob",
+          "x": 1031,
+          "y": 344,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "wait0",
+          "text": "Wait time     15 min",
+          "x": 851,
+          "y": 424,
+          "w": 560,
+          "size": 34,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "track",
+          "x": 851,
+          "y": 492,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "dot",
+          "x": 1035,
+          "y": 480,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "result",
+          "x": 838,
+          "y": 550,
+          "w": 618,
+          "h": 160,
+          "fill": "#eeeaff",
+          "radius": 22
+        },
+        {
+          "id": "answer0",
+          "text": "Make a prediction",
+          "x": 865,
+          "y": 585,
+          "w": 590,
+          "size": 46,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "lbl",
+          "text": "Chance of no calls in that time",
+          "x": 865,
+          "y": 660,
+          "w": 560,
+          "size": 27,
+          "color": "#192642",
+          "weight": 400
+        }
+      ],
+      "bg": "#eeeaff",
+      "seconds": 14
+    },
+    {
+      "name": "Make a guess,\nthen check it",
+      "notes": "Reveal the probability. The model expects one call in fifteen minutes. The chance of zero is exp(−1).",
+      "layers": [
+        {
+          "id": "mark",
+          "text": "Statplay",
+          "x": 80,
+          "y": 60,
+          "w": 500,
+          "size": 47,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "kind",
+          "text": "ILLUSTRATIVE MOCKUP",
+          "x": 1020,
+          "y": 75,
+          "w": 510,
+          "size": 23,
+          "color": "#5846bd",
+          "weight": 700,
+          "align": "right",
+          "spacing": 2
+        },
+        {
+          "id": "title1",
+          "text": "Make a guess,\nthen check it",
+          "x": 78,
+          "y": 244,
+          "w": 650,
+          "size": 76,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "details1",
+          "text": "At a steady rate of four independent calls per hour, a quiet quarter-hour is fairly common.",
+          "x": 82,
+          "y": 546,
+          "w": 600,
+          "size": 38,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "panel",
+          "x": 790,
+          "y": 132,
+          "w": 704,
+          "h": 616,
+          "fill": "#ffffff",
+          "radius": 37
+        },
+        {
+          "id": "lab",
+          "text": "Pizza shop calls",
+          "x": 844,
+          "y": 189,
+          "w": 620,
+          "size": 45,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "input",
+          "text": "4 calls per hour",
+          "x": 846,
+          "y": 279,
+          "w": 570,
+          "size": 32,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "rail",
+          "x": 846,
+          "y": 346,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "knob",
+          "x": 1026,
+          "y": 334,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "wait1",
+          "text": "Wait time     15 min",
+          "x": 846,
+          "y": 414,
+          "w": 560,
+          "size": 34,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "track",
+          "x": 846,
+          "y": 482,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "dot",
+          "x": 1030,
+          "y": 470,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "result",
+          "x": 833,
+          "y": 540,
+          "w": 618,
+          "h": 160,
+          "fill": "#9cebd6",
+          "radius": 22
+        },
+        {
+          "id": "answer1",
+          "text": "36.79%",
+          "x": 860,
+          "y": 575,
+          "w": 590,
+          "size": 46,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "lbl",
+          "text": "Chance of no calls in that time",
+          "x": 860,
+          "y": 650,
+          "w": 560,
+          "size": 27,
+          "color": "#192642",
+          "weight": 400
+        }
+      ],
+      "bg": "#eeeaff",
+      "seconds": 14
+    },
+    {
+      "name": "Change one\ninput",
+      "notes": "Watch the lower slider move. Doubling the interval changes the expected count to two, so the chance of silence drops to exp(−2).",
+      "layers": [
+        {
+          "id": "mark",
+          "text": "Statplay",
+          "x": 80,
+          "y": 60,
+          "w": 500,
+          "size": 47,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "kind",
+          "text": "ILLUSTRATIVE MOCKUP",
+          "x": 1020,
+          "y": 75,
+          "w": 510,
+          "size": 23,
+          "color": "#5846bd",
+          "weight": 700,
+          "align": "right",
+          "spacing": 2
+        },
+        {
+          "id": "title2",
+          "text": "Change one\ninput",
+          "x": 78,
+          "y": 244,
+          "w": 650,
+          "size": 76,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "details2",
+          "text": "Move the wait from 15 to 30 minutes. Keep the hourly rate fixed.",
+          "x": 82,
+          "y": 546,
+          "w": 600,
+          "size": 38,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "panel",
+          "x": 740,
+          "y": 103,
+          "w": 704,
+          "h": 616,
+          "fill": "#ffffff",
+          "radius": 37
+        },
+        {
+          "id": "lab",
+          "text": "Pizza shop calls",
+          "x": 794,
+          "y": 160,
+          "w": 620,
+          "size": 45,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "input",
+          "text": "4 calls per hour",
+          "x": 796,
+          "y": 250,
+          "w": 570,
+          "size": 32,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "rail",
+          "x": 796,
+          "y": 317,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "knob",
+          "x": 976,
+          "y": 305,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "wait2",
+          "text": "Wait time     30 min",
+          "x": 796,
+          "y": 385,
+          "w": 560,
+          "size": 34,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "track",
+          "x": 796,
+          "y": 453,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "dot",
+          "x": 1180,
+          "y": 441,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "result",
+          "x": 783,
+          "y": 511,
+          "w": 618,
+          "h": 160,
+          "fill": "#9cebd6",
+          "radius": 22
+        },
+        {
+          "id": "answer2",
+          "text": "13.53%",
+          "x": 810,
+          "y": 546,
+          "w": 590,
+          "size": 46,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "lbl",
+          "text": "Chance of no calls in that time",
+          "x": 810,
+          "y": 621,
+          "w": 560,
+          "size": 27,
+          "color": "#192642",
+          "weight": 400
+        }
+      ],
+      "bg": "#eeeaff",
+      "seconds": 14
+    },
+    {
+      "name": "Explain the\nresult",
+      "notes": "Invite a student to explain how a count of zero connects to waiting longer than fifteen minutes. In a live demo, open the lesson and let someone choose a new rate.",
+      "layers": [
+        {
+          "id": "mark",
+          "text": "Statplay",
+          "x": 80,
+          "y": 60,
+          "w": 500,
+          "size": 47,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "kind",
+          "text": "ILLUSTRATIVE MOCKUP",
+          "x": 1020,
+          "y": 75,
+          "w": 510,
+          "size": 23,
+          "color": "#5846bd",
+          "weight": 700,
+          "align": "right",
+          "spacing": 2
+        },
+        {
+          "id": "title3",
+          "text": "Explain the\nresult",
+          "x": 78,
+          "y": 244,
+          "w": 650,
+          "size": 76,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "details3",
+          "text": "Return to 15 minutes. Why can an average of one call still leave the phone silent?",
+          "x": 82,
+          "y": 546,
+          "w": 600,
+          "size": 38,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "panel",
+          "x": 810,
+          "y": 144,
+          "w": 704,
+          "h": 616,
+          "fill": "#ffffff",
+          "radius": 37
+        },
+        {
+          "id": "lab",
+          "text": "Pizza shop calls",
+          "x": 864,
+          "y": 201,
+          "w": 620,
+          "size": 45,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "input",
+          "text": "4 calls per hour",
+          "x": 866,
+          "y": 291,
+          "w": 570,
+          "size": 32,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "rail",
+          "x": 866,
+          "y": 358,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "knob",
+          "x": 1046,
+          "y": 346,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "wait3",
+          "text": "Wait time     15 min",
+          "x": 866,
+          "y": 426,
+          "w": 560,
+          "size": 34,
+          "color": "#192642",
+          "weight": 400
+        },
+        {
+          "id": "track",
+          "x": 866,
+          "y": 494,
+          "w": 580,
+          "h": 11,
+          "fill": "#e5e2fa",
+          "radius": 5
+        },
+        {
+          "id": "dot",
+          "x": 1050,
+          "y": 482,
+          "w": 35,
+          "h": 35,
+          "fill": "#5846bd",
+          "radius": 18
+        },
+        {
+          "id": "result",
+          "x": 853,
+          "y": 552,
+          "w": 618,
+          "h": 160,
+          "fill": "#9cebd6",
+          "radius": 22
+        },
+        {
+          "id": "answer3",
+          "text": "36.79%",
+          "x": 880,
+          "y": 587,
+          "w": 590,
+          "size": 46,
+          "color": "#192642",
+          "weight": 700
+        },
+        {
+          "id": "lbl",
+          "text": "Chance of no calls in that time",
+          "x": 880,
+          "y": 662,
+          "w": 560,
+          "size": 27,
+          "color": "#192642",
+          "weight": 400
+        }
+      ],
+      "bg": "#eeeaff",
+      "seconds": 14
+    }
+  ]
+}
