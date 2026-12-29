@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which branch leads?</title>
+<style>
+body{margin:0;background:#161b1b;display:grid;height:100dvh;place-items:center}main{background:#fbf6e9;color:#162c2c;width:min(100vw,177.77dvh);aspect-ratio:16/9;container-type:inline-size;position:relative}svg{display:block;width:100%;font:24px system-ui;fill:currentColor;font-variant-numeric:tabular-nums}nav{position:absolute;bottom:5%;left:6%;right:6%;display:flex;align-items:center;gap:1.5cqw;font:1.4cqw system-ui}button{font:inherit;background:#153e40;color:white;padding:.65cqw 1.3cqw;border:0;cursor:pointer}button:disabled{opacity:.4}#step{margin-right:auto}#head{font:60px Georgia;letter-spacing:-2px}#tag{font:19px monospace;letter-spacing:3px}
+</style>
+<main>
+<svg viewBox="0 0 1400 788" role="img" aria-labelledby="head desc">
+<desc id="desc">Illustrative orders. West fulfilled 90 of 100, North 72 of 120, East 60 of 80.</desc>
+<text id="tag" x="84" y="74">BRANCH REVIEW   /   ILLUSTRATIVE MONTH</text>
+<text id="head" x="80" y="160"></text><text id="line" x="84" y="218"></text>
+<g id="grid"></g><g id="rows"></g>
+<text id="key" x="84" y="635" font-size="22"></text>
+</svg>
+<nav><span id="step" aria-live="polite"></span><button id="reset">Restart</button><button id="back">← Back</button><button id="next">Next →</button></nav>
+</main>
+<script>
+const data=[{id:'West',total:100,done:90},{id:'North',total:120,done:72},{id:'East',total:80,done:60}];
+const cues=[
+ ['Which branch took the most orders?','Compare the three branches over the same month.','Orders received'],
+ ['North leads with 120 orders.','Did North also fulfil the most orders?','Orders received, ranked by volume'],
+ ['North lost 48 orders to cancellations.','West lost only 10. Each outline still shows the original order count.','Solid = fulfilled     /     Orange = cancelled     /     Labels show both counts'],
+ ['West fulfilled 18 more orders than North.','Compare 90 with 72 on the same scale.','Solid = fulfilled     /     Outline = received'],
+ ['West takes first place.','North began with 20 more orders, but West delivered more of them.','Fulfilled orders, ranked by volume     /     Outline = received']
+];
+const el=id=>document.getElementById(id);
+function add(parent,tag,attrs,txt=''){let a=document.createElementNS('http://www.w3.org/2000/svg',tag);for(let k in attrs)a.setAttribute(k,attrs[k]);a.textContent=txt;parent.append(a);return a}
+for(let v=0;v<=120;v+=20){let x=245+7*v;add(el('grid'),'path',{d:'M'+x+' 292v300',stroke:'#c9c5b7'});add(el('grid'),'text',{x,y:277,'text-anchor':'middle','font-size':19},v)}
+// One group per branch. The width scale is identical across all five states.
+const marks=new Map();
+for(let d of [...data].reverse()){
+ let g=add(el('rows'),'g',{'data-key':d.id}),color=d.id==='North'?'#12685f':'#263b4a';
+ let label=add(g,'text',{x:84,y:9,'font-weight':600},d.id);
+ let box=add(g,'rect',{x:245,y:-26,height:52,width:d.total*7,fill:'none',stroke:color,'stroke-width':2});
+ let solid=add(g,'rect',{x:245,y:-26,height:52,fill:color});
+ let lost=add(g,'rect',{y:-26,height:52,fill:'#eb8043'});
+ let value=add(g,'text',{x:267+7*d.total,y:9,'font-weight':600});
+ marks.set(d.id,{g,label,box,solid,lost,value})
+}
+let index=0,raf;
+const order=key=>data.slice().sort((a,b)=>b[key]-a[key]);
+function show(j,animate=true){
+ cancelAnimationFrame(raf);index=Math.max(0,Math.min(4,j));
+ const sorted=index===0?data:order(index===4?'done':'total');
+ let jobs=sorted.map((d,r)=>{
+  const m=marks.get(d.id),end=[340+100*r,7*(index<2?d.total:d.done),index===2?1:0],start=m.now||end;
+  const crossing=start[0]!==end[0],change=start[1]!==end[1]||start[2]!==end[2];
+  return t=>{
+   let [y,w,alpha]=m.now=end.map((v,k)=>start[k]+(v-start[k])*t);
+   const hide=crossing?Math.max(0,1-3*Math.sin(Math.PI*t)):1;
+   m.g.setAttribute('transform','translate(0 '+y+')');
+   m.g.setAttribute('opacity',d.id==='West'&&crossing?.2+.8*hide:1);
+   m.label.setAttribute('opacity',d.id==='West'?hide:1);
+   m.solid.setAttribute('width',w);
+   m.lost.setAttribute('x',245+w);m.lost.setAttribute('width',Math.max(0,d.total*7-w));m.lost.setAttribute('opacity',alpha);
+   m.value.textContent=index<2?d.total:index===2?d.done+' + '+(d.total-d.done):d.done;
+   m.value.setAttribute('opacity',change?Math.max(0,5*t-4):hide);
+  }
+ });
+ const [head,line,key]=cues[index];
+ el('head').textContent=head;el('line').textContent=line;el('key').textContent=key;
+ el('step').textContent=(index+1)+' / 5    ·    '+['Compare','Rank','Split','Isolate','Rank again'][index];
+ el('back').disabled=index===0;el('next').disabled=index===4;
+ let start=performance.now();
+ function tick(now){let u=Math.max(0,Math.min(1,(now-start)/1000));jobs.forEach(job=>job(u*u*(3-2*u)));if(u<1)raf=requestAnimationFrame(tick)}
+ if(!animate||matchMedia('(prefers-reduced-motion:reduce)').matches)jobs.forEach(job=>job(1));else tick(start)
+}
+el('back').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);el('reset').onclick=()=>show(0,false);
+onkeydown=e=>{if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();show(index+1)}if(e.key==='ArrowLeft')show(index-1);if(e.key==='Home')show(0,false);if(e.key==='End')show(4,false)};
+show(0,false)
+</script></html>

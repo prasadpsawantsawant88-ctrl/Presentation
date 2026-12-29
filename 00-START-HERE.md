@@ -11,3 +11,5 @@ This ZIP is a reusable presentation creation brief. When the user supplies it to
 7. The optional examples/One-Trade.html demonstrates a persistent chart camera and a signal becoming a receipt marker. The other examples demonstrate optional Studio features only. Do not treat them as the default appearance or as factual evidence for the new topic.
 
 Open Guide.html for help. The original ZIP can be uploaded intact.
+
+Plan transitions across the entire deck using HOW TO THINK ABOUT MORPH in the master prompt. For charts read resources/Chart-Direction.md and inspect examples/Chart-Morph.html. Preserve the identity and meaning of the data. Chapter-Upgrade.html is an optional retrofit for compatible older decks only.

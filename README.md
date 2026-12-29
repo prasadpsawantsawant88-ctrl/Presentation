@@ -2,9 +2,15 @@
 
 Turn a topic, business case or application walkthrough into an offline HTML presentation. The assistant plans the story, writes speaker notes and designs Morph-style transitions around the subject.
 
-**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v3.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v4.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
 
-## V3 · Movie openings
+## V4 · Direct every transition
+
+Start with [the chart example](examples/Chart-Morph.html) after extraction. Use the arrow keys. The same branches change rank twice while the axis stays fixed. [Chart direction](resources/Chart-Direction.md) explains the design choices.
+
+For an older ten-scene chapter deck with the matching HTML structure, open [Chapter-Upgrade.html](Chapter-Upgrade.html) locally and choose the original file. Save the updated copy. This tool adds spatial transitions between existing illustrations. It cannot separate objects inside a finished picture.
+
+## Movie openings
 
 Open **examples/One-Trade.html** after extracting the ZIP. Choose **Play** for original synthesized sound or **Silent** for visuals alone. Press **Esc** to skip and **R** to replay. The opening settles on a question and waits for you. Reduced motion starts there automatically.
 

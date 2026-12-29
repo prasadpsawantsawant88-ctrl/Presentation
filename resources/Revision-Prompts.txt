@@ -23,3 +23,6 @@ My local player returned this error [paste exact message]. Use the attached Stud
 
 PUBLIC COPY
 Create a second, audience-safe copy without private notes, hidden answers, confidential source data, unused assets or editing tools. Preserve essential public citations and visible disclosures. Report any sensitive content that still requires my judgment. Keep the presenter copy unchanged.
+
+FIX WEAK MORPHS
+Audit every click, including the body. Tell me which question the viewer is answering and what object survives each change. Replace repetitive fades with connected scenes where justified. For charts follow the same data keys across states, hold comparison scales fixed and preserve the original values as context. Apply resources/Chart-Direction.md. Return a revised offline HTML and identify any cuts chosen to avoid misleading comparisons.

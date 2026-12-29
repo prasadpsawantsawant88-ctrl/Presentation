@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chapter transitions</title>
+<style>body{margin:12vh auto;padding:0 6vw;max-width:700px;background:#09161f;color:#fceac5;font:20px/1.6 system-ui}h1{font:52px Georgia}input,a{color:#ffca74;font-size:18px}output{display:block;margin-top:2em}</style>
+<h1>Give chapters a sense of depth</h1>
+<p>Choose your own trusted ten-scene HTML deck with the original chapters, art and show functions. Save the new copy and open it in a browser. Your file stays on this device.</p>
+<input aria-label="Select original HTML" type="file" accept=".html,.htm"><output aria-live="polite"></output>
+<p>The original opening, notes and artwork stay intact. Chapter changes use perspective, an iris and a turning dial. These effects connect full-page illustrations. For charts, use the <a href="examples/Chart-Morph.html">data example</a> instead.</p>
+<script>
+function installChapterMotion(){
+ const stage=document.getElementById('m'),original=show;
+ const style=document.createElement('style');
+ style.textContent='article,article section{transition:none!important}nav,footer{z-index:10}aside{z-index:11}article{backface-visibility:hidden}';
+ document.head.append(style);
+ const dial=document.createElement('div');
+ dial.style.cssText='position:absolute;left:78%;top:47%;width:18%;aspect-ratio:1;pointer-events:none;z-index:6;opacity:0';
+ dial.innerHTML='<svg viewBox="-100 -100 200 200" fill="none" stroke="#ffdd94"><circle r="91" stroke-width=".6"/><circle r="84" stroke-width="5" stroke-dasharray="1 5.597"/><circle r="75"/><path d="M0 -73L5 0 0 42 -5 0Z" fill="#ffde90"/><circle r="8" fill="#33251b"/></svg>';
+ stage.append(dial);
+ let running=[];
+ const play=(node,frames,duration)=>running.push(node.animate(frames,{duration,easing:'cubic-bezier(.55,.03,.25,1)',fill:'both'}));
+ function clear(){running.forEach(a=>a.cancel());running=[];slides.forEach(a=>a.style.zIndex='')}
+ const sequence=['tunnel','page','clock','iris','page','tunnel','clock','iris','return'];
+ show=function(n,instant=false){
+  let before=i,manual=!nav.hidden;
+  clear();original(n);
+  if(instant||reduced||!manual||Math.abs(i-before)!==1||!stage.animate)return;
+  const dir=Math.sign(i-before),from=slides[before],to=slides[i],kind=sequence[Math.min(i,before)];
+  from.style.zIndex=2;to.style.zIndex=3;
+  const ms=kind==='return'?1850:1450;
+  play(from,[{opacity:1},{opacity:1}],ms);
+  play(from.querySelector('section'),[{opacity:1},{opacity:0,offset:.23},{opacity:0}],ms);
+  play(to.querySelector('section'),[{opacity:0,translate:'0 2cqw'},{opacity:0,offset:.58},{opacity:1,translate:'0 0'}],ms);
+  if(kind==='page'){
+   const leaf=dir>0?from:to,other=dir>0?to:from;
+   leaf.style.zIndex=4;
+   const turn=[{transform:'perspective(170cqw) rotateY(0deg)',filter:'brightness(1)'},{transform:'perspective(170cqw) rotateY(-94deg)',filter:'brightness(.27)'}];
+   play(leaf,turn.map(k=>({...k,transformOrigin:'left center'}))[dir>0?'slice':'reverse'](),ms);
+   play(other,[{filter:'brightness(.42)'},{filter:'brightness(1)'}][dir>0?'slice':'reverse'](),ms)
+  }else if(kind==='tunnel'||kind==='return'){
+   const entering=(dir>0)!==(kind==='return'),windowScene=entering?to:from;
+   windowScene.style.zIndex=4;
+   const frames=[{transform:'translate(27%,-6%) scale(.012)',clipPath:'inset(0% round 40%)',boxShadow:'0 0 0 1cqw #e7b15b'},{transform:'translate(17%,-3%) scale(.56)',clipPath:'inset(0% round 9%)',boxShadow:'0 0 0 .4cqw #e7b15b'},{transform:'none',clipPath:'inset(0% round 0%)',boxShadow:'0 0 0 0 transparent'}];
+   play(windowScene,entering?frames:frames.reverse(),ms);
+  }else{
+   const opening=dir>0?to:from;opening.style.zIndex=4;
+   const iris=[{clipPath:'circle(0% at 78% 47%)'},{clipPath:'circle(11% at 78% 47%)',offset:.4},{clipPath:'circle(110% at 78% 47%)'}];
+   play(opening,dir>0?iris:iris.reverse().map(({clipPath})=>({clipPath})),ms);
+   if(kind==='clock')play(dial,[{transform:'translate(-50%,-50%) scale(.2)',opacity:0},{transform:'translate(-50%,-50%) scale(1.35) rotate('+dir*120+'deg)',opacity:1,offset:.4},{transform:'translate(-50%,-50%) scale(11) rotate('+dir*300+'deg)',opacity:0}],ms);
+  }
+  const batch=running;
+  Promise.allSettled(batch.map(a=>a.finished)).then(()=>{if(batch===running)clear()})
+ }
+}
+function upgrade(src){
+ if(!['const chapters=','const art=','const slides=chapters.map','function show(n){','function start(sound){show(0);','Math.min(9,Math.max(0,n))','<main id=m>'].every(token=>src.includes(token))||src.includes('installChapterMotion'))throw Error('This file needs the original ten-scene chapter format. Use the revision prompt for other decks.');
+ const end=src.lastIndexOf('</scr'+'ipt>');
+ if(end<0)throw Error('Missing closing script.');
+ return src.slice(0,end).replace('function start(sound){show(0);','function start(sound){show(0,true);')+'\n;('+installChapterMotion.toString()+')();\n'+src.slice(end)
+}
+let url;
+document.querySelector('input').onchange=async e=>{
+ const file=e.target.files[0],out=document.querySelector('output');if(!file)return;
+ try{const result=upgrade(await file.text());if(url)URL.revokeObjectURL(url);
+ const a=document.createElement('a');url=URL.createObjectURL(new Blob([result],{type:'text/html'}));a.href=url;a.download=file.name.replace(/\.html?$/i,'')+'-Motion.html';a.textContent='Save '+a.download;out.replaceChildren(a)}
+ catch(err){out.textContent=err.message}
+}
+</script></html>
