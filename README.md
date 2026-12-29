@@ -6,9 +6,9 @@ Turn a topic, business case or application walkthrough into an offline HTML pres
 
 ## V6 · Open with a film poster
 
-[![Price War · a cracked marble chess king divides the headline](examples/Price-War.jpg)](examples/Price-War.html)
+[![Price War · a cracked marble chess king divides the headline](examples/Price-War.webp)](examples/Price-War.html)
 
-Extract the ZIP and open **examples/Price-War.html**. Click or press the right arrow twice to go from a film poster to a pricing decision and its calculation. Use the left arrow to reverse. The [cover guide](resources/Cover.md) explains how to adapt the composition to another topic, a longer title or a formal assignment.
+This preview loops at a shortened reading pace. The interactive version waits for you. Extract the ZIP and open **examples/Price-War.html**. Click or press the right arrow twice to go from a film poster to a pricing decision and its calculation. Use the left arrow to reverse. The [cover guide](resources/Cover.md) explains how to adapt the composition to another topic, a longer title or a formal assignment.
 
 ## A complete presentation from the opening shot to the decision
 
@@ -66,3 +66,7 @@ python3 resources/pack.py examples/Cafe.json My-Talk.html
 ```
 
 Review generated code and check the claims before presenting. Embedded speaker notes and images are visible to anyone who receives the file.
+
+## Playback checks
+
+[Offline presentation playback](https://github.com/prasadpsawantsawant88-ctrl/Presentation/actions/workflows/playback.yml) runs the two SVG examples in Chrome at 1440 × 810 and 844 × 390 when their files or the browser test change on main. The workflow can also run manually. The test covers visible text bounds, navigation, interrupted transitions, notes and reduced motion. It does not assess the quality of the design or a particular projector. Opening the HTML examples requires no test setup.
