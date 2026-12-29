@@ -2,9 +2,17 @@
 
 Turn a topic, business case or application walkthrough into an offline HTML presentation. The assistant plans the story, writes speaker notes and designs Morph-style transitions around the subject.
 
-**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v4.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
+**[Download the ready-to-upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v5.zip)** · [Master prompt](Master-Prompt.txt) · [Examples](examples/)
 
-## V4 · Direct every transition
+## V5 · A complete presentation from the opening shot to the decision
+
+Extract the ZIP and open **[The 8:10 Rush](examples/Rush.html)** locally. Press **R** for the opening and use the arrows to follow six tickets from a rainy café counter into two service schedules. Press **N** for notes. The case is fictional and plays offline.
+
+- [Production guide](resources/Production.md) includes story structures, image prompts, shot planning, detailed examples, timing and a review procedure.
+- [Motion.js](resources/Motion.js) drives reversible custom sequences. [Clock tests](resources/Clock-Test.cjs) and [optional browser captures](resources/Review.py) support implementation and review.
+- Paste the master prompt if your assistant cannot extract the ZIP. For a repository-aware assistant, ask it to read 00-START-HERE.md on main and use the current sources. Earlier ZIPs are archived versions.
+
+## Direct every transition
 
 Start with [the chart example](examples/Chart-Morph.html) after extraction. Use the arrow keys. The same branches change rank twice while the axis stays fixed. [Chart direction](resources/Chart-Direction.md) explains the design choices.
 

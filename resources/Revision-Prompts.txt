@@ -26,3 +26,9 @@ Create a second, audience-safe copy without private notes, hidden answers, confi
 
 FIX WEAK MORPHS
 Audit every click, including the body. Tell me which question the viewer is answering and what object survives each change. Replace repetitive fades with connected scenes where justified. For charts follow the same data keys across states, hold comparison scales fixed and preserve the original values as context. Apply resources/Chart-Direction.md. Return a revised offline HTML and identify any cuts chosen to avoid misleading comparisons.
+
+THE OPENING IS STRONG BUT THE MIDDLE FEELS GENERIC
+Keep the approved opening and facts. Identify the weakest sequence of three adjacent shots. Replace it with a physical action or a change in evidence that a viewer could follow without reading a title. Start from the existing subject. Make the second shot reveal something previously hidden. Make the third shot show its consequence. Reuse that subject in the ending. Inspect the intermediate frames and return a complete revised HTML.
+
+MAKE THE APPLICATION DEMO CREDIBLE
+Preserve the actual UI. Track one task with one stable identifier. Show the input, the action, a visible response and the next decision. Freeze on a limitation and explain the workaround only if verified. Link the closing result to the user's original problem. Distinguish genuine screens from reconstructions.
