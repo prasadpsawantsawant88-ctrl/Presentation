@@ -1,4 +1,4 @@
-"""Offline smoke checks for the two bundled SVG presentations. Run from kit root."""
+"""Offline smoke checks for the bundled SVG presentations. Run from kit root."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import shutil
@@ -28,6 +28,16 @@ def check(browser, name, width, height):
           }).map(t=>t.textContent)
         }""")
         assert not outside, (name,i,outside)
+    if name == 'Shelf-Shift':
+        for style in ['Blueprint','Editorial','Poster']:
+            page.select_option('#look',label=style)
+            for j, expected in enumerate([2,10,11,4,2]):
+                page.evaluate('v=>window.review.seek(v)',j)
+                assert page.locator('#marks > g[opacity="1"]').count()==expected, (style,j)
+                assert page.evaluate("""() => Array.from(document.querySelectorAll('#copy g[opacity="1"] text')).every(t=>{
+                    const r=t.getBoundingClientRect(), b=document.querySelector('svg').getBoundingClientRect()
+                    return r.left>=b.left && r.right<=b.right && r.top>=b.top && r.bottom<=b.bottom
+                })"""),(style,j)
     page.keyboard.press('Home')
     page.keyboard.press('ArrowRight')
     page.wait_for_timeout(300)
@@ -60,7 +70,7 @@ def check(browser, name, width, height):
 if __name__=='__main__':
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=shutil.which('google-chrome'))
-        for name in ['Price-War','Rush']:
+        for name in ['Price-War','Rush','Shelf-Shift']:
             for width,height in [(1440,810),(844,390)]:
                 check(browser,name,width,height)
         browser.close()

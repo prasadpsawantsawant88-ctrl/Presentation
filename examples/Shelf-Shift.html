@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shelf Shift • A product launch case</title>
+<style>
+*{box-sizing:border-box}body{margin:0;display:grid;place-items:center;height:100dvh;background:#100f14}
+main{width:min(100vw,177.77777dvh);position:relative;container-type:inline-size;--bg:#f9dc5b;--ink:#201c1c;--classic:#242023;--cherry:#bc1430;--accent:#a60b20;--display:Arial,sans-serif}
+main[data-look="1"]{--bg:#09253b;--ink:#dcf7ff;--classic:#17617e;--cherry:#a52a45;--accent:#ffad86;--display:monospace}
+main[data-look="2"]{--bg:#201318;--ink:#ffe7c9;--classic:#634435;--cherry:#b22134;--accent:#ff927c;--display:Georgia,serif}
+svg{display:block;width:100%;background:var(--bg);color:var(--ink);fill:currentColor;font-family:Arial,sans-serif}
+.head{font-family:var(--display);font-weight:900;letter-spacing:-.045em}
+[data-look="2"] .head{font-weight:400;font-style:italic}
+nav{display:flex;position:absolute;bottom:3%;left:5%;right:5%;align-items:center;gap:1cqw;color:var(--ink);font:1.34cqw monospace}
+button,select{font:inherit;padding:.45cqw .8cqw;color:inherit;background:transparent;border:1px solid currentColor;cursor:pointer}option{color:#211e20;background:#fff}#page{margin-right:auto}
+aside{position:absolute;bottom:11%;left:5%;width:90%;padding:2cqw;background:var(--ink);color:var(--bg);font:2cqw/1.4 Georgia}
+@media(pointer:coarse){button,select{min-height:28px;font-size:max(10px,1.3cqw)}}
+</style>
+<main data-look="0">
+<svg viewBox="0 0 1600 900" role="img" aria-label="Shelf Shift">
+<defs>
+<linearGradient id="foil"><stop stop-color="#000" stop-opacity=".46"/><stop offset=".14" stop-color="#fff" stop-opacity=".04"/><stop offset=".28" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset=".92" stop-color="#000" stop-opacity=".39"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" stroke="#a4e6ff" stroke-opacity=".13" fill="none"/></pattern>
+</defs>
+<rect id="mesh" width="1600" height="900" fill="url(#grid)" opacity="0"/>
+<g id="decor"></g><g id="copy"></g><g id="marks"></g>
+</svg>
+<nav><span id="page" aria-live="polite"></span><select aria-label="Art direction" id="look"><option>Poster</option><option>Blueprint</option><option>Editorial</option></select><button id="back" aria-label="Back">←</button><button id="next" aria-label="Next">→</button><button id="notes">Notes</button><button id="full">Fullscreen</button></nav>
+<aside hidden></aside></main>
+<script>
+/* Inline this file before your scene code. Each integer is a shot.
+   draw(position) must be deterministic including backwards and fractional seeks. */
+function filmClock({draw,seconds,first=0,report=()=>{},reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches}){
+ const times=[0];
+ for(const s of seconds){
+  if(!(s>0&&Number.isFinite(s)))throw Error('Supply a positive duration per transition');
+  times.push(times.at(-1)+s*1000)
+ }
+ const clamp=x=>Math.max(0,Math.min(seconds.length,x));
+ let pos=first,target=first,id=0,token=0;
+ function time(x){const k=Math.floor(x);return times[k]+(x-k)*(seconds[k]||0)*1000}
+ function paint(x){pos=x;draw(x);report(x,target)}
+ function seek(x){token++;cancelAnimationFrame(id);target=clamp(x);paint(target)}
+ function go(x){
+  target=clamp(x);
+  if(reduce()||Math.abs(pos-target)<.00001)return seek(target);
+  const run=++token,base=performance.now(),a=time(pos),b=time(target);
+  cancelAnimationFrame(id);
+  function frame(now){
+   if(run!==token)return;
+   const delta=Math.max(0,now-base);
+   if(delta>=Math.abs(b-a)){paint(target);return}
+   const t=a+Math.sign(b-a)*delta;
+   let k=0;while(k<seconds.length-1&&times[k+1]<=t)k++;
+   paint(k+(t-times[k])/(seconds[k]*1000));
+   if(run===token)id=requestAnimationFrame(frame)
+  }
+  frame(base)
+ }
+ seek(first);
+ return {seek,go,get position(){return pos},get target(){return target},last:seconds.length}
+}
+function phase(x,a,b){const p=Math.min(1,Math.max(0,(x-a)/(b-a)));return p*p*(3-2*p)}
+function mix(a,b,t){return a+(b-a)*t}
+
+const $=s=>document.querySelector(s),stage=$('svg'),words=$('#copy');
+const notes=[
+'Imagine you manage a cola brand. The team wants to launch Cherry alongside Classic. If Cherry sells 40 cans, how many additional cans will the business sell? All numbers in this case are fictional.',
+'In the same period without the launch, we assume 100 Classic sales. Each symbol is ten cans. This is our counterfactual baseline. In practice we would need a credible control.',
+'Three groups of ten switch from Classic to Cherry. Ten new sales join them. A before-and-after total alone would not identify switching. We have assumed it explicitly for this illustration.',
+'Thirty of the forty Cherry sales replace Classic sales. Across the range, 70 plus 40 gives 110 units, ten above our baseline. Ask whether those ten justify a launch.',
+'Assume ₹8 contribution per Classic and ₹7 per Cherry. We lose ₹240 on Classic and gain ₹280 on Cherry. That leaves ₹40 before extra fixed costs. What costs would reverse the decision?'
+];
+const titles=['Shelf Shift','100 Classic sales without the launch','30 switch and 10 join','75% of Cherry sales replace Classic','₹40 more contribution before launch costs'];
+let mode=0;
+function set(e,a){for(const k in a)e.setAttribute(k,a[k]);return e}
+function add(p,t,a={},s){const el=set(document.createElementNS('http://www.w3.org/2000/svg',t),a);if(s!==undefined)el.textContent=s;p.append(el);return el}
+const scenes=notes.map((_,i)=>add(words,'g',{id:'scene'+i}));
+function txt(i,x,y,s,size=36,head=false,accent=false){
+ return add(scenes[i],'text',{x,y,'font-size':size,class:head?'head':'','fill':accent?'var(--accent)':'currentColor'},s)
+}
+function tag(i,s){set(txt(i,82,94,s,24),{'font-family':'monospace','letter-spacing':3})}
+const cans=Array.from({length:11},(_,i)=>{
+ const g=add($('#marks'),'g',{id:'batch-'+i});
+ const body='M-43 -92H43 Q43 -84 50 -74V78Q49 85 42 91H-42Q-49 85 -50 78V-74Q-43 -84 -43 -92Z';
+ const shell=add(g,'path',{d:body,stroke:'currentColor','stroke-width':.6});
+ for(let y of [-94,90])add(g,'rect',{x:-44,y,width:88,height:5,rx:2,fill:'#dbd3c7'});
+ add(g,'path',{d:'M-49 -39Q-18 -65 10 -39T49 -43V-30Q21 -10 -10 -32T-49 -25Z',fill:'#ffdf96'});
+ add(g,'text',{x:0,y:11,'text-anchor':'middle','font-size':31,'letter-spacing':-2,'font-family':'Georgia,serif','font-style':'italic','font-weight':'bold',fill:'#fff4da'},'Fizzy');
+ const label=add(g,'text',{x:0,y:36,'text-anchor':'middle','font-size':11,'letter-spacing':1.4,fill:'#fff3cb'});
+ const finish=add(g,'path',{d:body,fill:'url(#foil)'});
+ return {g,shell,label,finish}
+});
+function compose(){
+ scenes.forEach(g=>g.replaceChildren());$('#decor').replaceChildren();
+ $('main').dataset.look=mode;set($('#mesh'),{opacity:mode===1?1:0});
+ const blue=mode===1,ed=mode===2;
+ tag(0,'FICTIONAL CASE   /   PRODUCT STRATEGY');
+ if(blue){
+  txt(0,80,231,'Shelf Shift',121,true);
+  txt(0,82,308,'Where did the new sales come from?',42);
+  add(scenes[0],'path',{d:'M82 362H1518M775 392V748',stroke:'currentColor',opacity:.65});
+  txt(0,82,579,'01',46,true);txt(0,843,579,'02',46,true);
+  txt(0,82,640,'Classic',38);txt(0,843,640,'Cherry',38);
+ }else{
+  txt(0,ed?765:69,390,'Shelf',ed?199:220,true);
+  txt(0,ed?765:69,579,'Shift',ed?199:220,true,true);
+  txt(0,ed?770:84,695,'Where did the new sales come from?',40);
+ }
+ tag(1,'01   /   WITHOUT CHERRY');txt(1,75,247,'100 cans of Classic',105,true);
+ txt(1,82,700,'Each symbol represents ten sales in the same period.',40);
+ tag(2,'02   /   WITH CHERRY');txt(2,76,209,'30 switch. 10 join.',88,true);
+ txt(2,81,383,'Classic   70',39);txt(2,81,648,'Cherry   40',39);
+ txt(2,1055,639,'←  10 new sales',36,false,true);
+ txt(2,81,763,'This example assumes we know which buyers switched.',30);
+ tag(3,'03   /   CANNIBALISATION');txt(3,68,437,'75%',203,true,true);
+ txt(3,82,530,'of Cherry sales replaced Classic.',40);
+ txt(3,82,710,'The range grew from 100 to 110 cans.',40);
+ txt(3,820,613,'30 switched',34);txt(3,1320,613,'10 new',34);
+ add(scenes[3],'path',{d:'M787 538v18h422v-18M1309 538v18h153v-18',fill:'none',stroke:'currentColor','stroke-width':3});
+ tag(4,'04   /   THE LAUNCH DECISION');txt(4,74,258,'Is it worth it?',blue?85:104,true);
+ txt(4,82,403,'Cherry gains 40 × ₹7',43);txt(4,650,403,'+₹280',44,true);
+ txt(4,82,491,'Classic loses 30 × ₹8',43);txt(4,650,491,'−₹240',44,true);
+ add(scenes[4],'path',{d:'M82 535H832',stroke:'currentColor','stroke-width':3});
+ txt(4,82,628,'Extra contribution',43);txt(4,650,628,'+₹40',48,true,true);
+ txt(4,82,754,'Would another flavour cost more than ₹40 to support?',37)
+}
+function pose(j,i){
+ if(j===0||j===4){
+  let s=i===10?1:0;
+  if(j===0&&mode===1)return [536+755*s,565,1.84,0,i===0||s?1:0];
+  const left=j===0&&mode===2;
+  return [(left?225:1020)+s*295,425+55*s,j===4?2.5:2.95,s?10:-10,i===0||s?1:0]
+ }
+ if(j===1)return [167+140*i,462,1.14,0,i<10?1:0];
+ if(j===2)return [386+155*(i<7?i:i-7)+(i===10?80:0),i<7?370:632,1,0,1];
+ return [i<7?400+i*140:846+153*(i-7)+(i===10?80:0),i<7?170:392,1.19,0,i<7?0:1]
+}
+function draw(x){
+ const a=Math.min(3,Math.floor(x)),b=a+1,u=x-a;
+ scenes.forEach((g,i)=>set(g,{opacity:i===a?1-phase(u,0,.29):i===b?phase(u,.69,1):0}));
+ cans.forEach(({g,shell,label,finish},i)=>{
+  const s=pose(a,i),e=pose(b,i),k=phase(u,0,1);
+  let [cx,cy,z,angle,alpha]=s.map((v,j)=>mix(v,e[j],k));
+  if(a===0||a===3){
+   if(i!==0&&i!==10)alpha=a===0?phase(u,.64,.97):s[4]*(1-phase(u,.03,.26));
+   if(a===3&&i===0)alpha=phase(u,.42,.96);
+   if(i===10&&a===0)alpha=1-phase(u,0,.26);
+  }
+  if(a===1&&i<7)cx=mix(s[0],e[0],phase(u,.38,.98));
+  if(a===1&&i>=7){
+   cy=mix(s[1],e[1],phase(u,0,.38));cx=mix(s[0],e[0],phase(u,.4,.93));
+   if(i===10)alpha=phase(u,.74,1);
+  }
+  if(a===2&&i<7)alpha=1-phase(u,0,.32);
+  const cherry=i===10||(i>=7&&x>=1.39&&x<3.98);
+  set(shell,{fill:cherry?'var(--cherry)':'var(--classic)'});
+  label.textContent=cherry?'CHERRY':'CLASSIC';set(finish,{opacity:mode===1?0:1});
+  set(g,{opacity:alpha,transform:'translate('+cx+' '+cy+') rotate('+angle+') scale('+z+')'})
+ });
+ const idx=Math.round(x);$('#page').textContent=(idx+1)+' / 5';$('aside').textContent=notes[idx];set(stage,{'aria-label':titles[idx]})
+}
+compose();
+const clock=filmClock({draw,seconds:[1.6,1.8,1.45,1.55]});
+$('#look').onchange=e=>{mode=e.target.selectedIndex; e.target.blur?.();compose();clock.seek(clock.target)};
+$('#back').onclick=()=>clock.go(clock.target-1);$('#next').onclick=()=>clock.go(clock.target+1);
+$('#notes').onclick=()=>$('aside').hidden=!$('aside').hidden;
+$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
+onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='SELECT')return;const fn={arrowleft:$('#back').onclick,arrowright:$('#next').onclick,' ':$('#next').onclick,home:()=>clock.seek(0),end:()=>clock.seek(4),f:$('#full').onclick,n:$('#notes').onclick,escape:()=>$('aside').hidden=true}[e.key.toLowerCase()];if(fn){e.preventDefault();fn()}};
+window.review={first:0,last:4,seek:clock.seek}
+</script></html>

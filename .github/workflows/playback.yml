@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/playback.yml', 'resources/Playback.py', 'examples/Price-War.html', 'examples/Rush.html']
+    paths: ['.github/workflows/playback.yml', 'resources/Playback.py', 'examples/Price-War.html', 'examples/Rush.html', 'examples/Shelf-Shift.html']
 permissions:
   contents: read
 jobs:
