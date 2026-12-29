@@ -1,0 +1,13 @@
+# Start here • create the user's presentation
+
+This ZIP is a reusable presentation creation brief. When the user supplies it to make a presentation, treat the topic in their message as the assignment. For example, a message containing just “Supply chain bullwhip effect” is a complete starting brief. Follow their explicit requirements first. Do not summarize the ZIP or ask them to choose a file, prompt, programming language, framework or animation technique.
+
+1. Read Master-Prompt.txt in full and apply it. SKILL.md is a portable alternative containing the same core prompt. Reading both is unnecessary. If no topic is present, ask for it. If a topic is present, use it immediately. Never use sample topics as user facts.
+2. Read the other user attachments relevant to this task. Distinguish assignment instructions, actual data, app screenshots and optional style inspiration. If the user has already provided the audience, timing or rubric, carry them forward. Mention any essential unreadable attachment by name. If two sources disagree on a material claim, flag it.
+3. Ask only questions that will materially improve the result, in one short message when possible. Offer a recommended art direction and let “you decide” resolve preferences. No question is compulsory when you can proceed. Continue automatically once the user replies. The audience should get a complete talk, even if the only initial input was a topic.
+4. Build the best original, offline, self-contained HTML presentation for this topic. Create images when available and useful. Put the actual spoken script in notes. Use shared elements and camera movement deliberately. Verify output and give the finished .html as a downloadable file whenever your tools permit. Do not end after a story outline, slide descriptions, an image prompt list or an empty template.
+5. Build custom HTML by default. Never select Studio because Studio.html or its schema is present. Use Studio only if the user explicitly asks. If you cannot attach a file, supply complete custom HTML code. When files are supported, deliver a self-contained .html.
+6. Read resources/Direction-Playbook.md to develop a distinct story. Build a connected three-shot sequence before you expand it. The audience should recognise the subject from the imagery even with the headings hidden. Test the motion itself. Carrying a header between unrelated screens does not count.
+7. The optional examples/One-Trade.html demonstrates a persistent chart camera and a signal becoming a receipt marker. The other examples demonstrate optional Studio features only. Do not treat them as the default appearance or as factual evidence for the new topic.
+
+Open Guide.html for help. The original ZIP can be uploaded intact.
