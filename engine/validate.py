@@ -20,7 +20,7 @@ def check(deck, folder):
             for key in ("x", "y", "w", "h", "r", "o", "size"):
                 v = L.get(key, 0)
                 if not isinstance(v, (int, float)) or not math.isfinite(v): errors.append(f"{where} {key} must be a number")
-            if errors: continue
+            if any(msg.startswith(where) for msg in errors): continue
             x, y, w, h = L.get("x", 0), L.get("y", 0), L.get("w", 1600), L.get("h", 900)
             if kind == "text" and L.get("o", 1) > 0:
                 text, size = str(L.get("text", "")), L.get("size", 36)
@@ -34,9 +34,24 @@ def check(deck, folder):
                 if x < 0 or x + w > 1601 or y < 0 or y + h > 901: warnings.append(f"{where} text box leaves the canvas")
             if kind == "chart":
                 v = L.get("values", [])
-                if not v: errors.append(f"{where} chart has no values")
-                for key in ("labels", "display"):
-                    if key in L and len(L[key]) != len(v): errors.append(f"{where} {key} and values differ in length")
+                def finite(x):
+                    return type(x) in (int, float) and math.isfinite(x)
+                if not isinstance(v,list) or not v or not all(map(finite,v)):
+                    errors.append(f"{where} provide finite numeric values")
+                    continue
+                chart=L.get("kind","bar")
+                if chart not in ("bar","hbar","line","donut"): errors.append(f"{where} unknown chart kind")
+                for key in ("labels","display","keys"):
+                    if key in L and (not isinstance(L[key],list) or len(L[key]) != len(v)):
+                        errors.append(f"{where} {key} must be an array matching values")
+                keys=L.get("keys")
+                if isinstance(keys,list) and (not all(isinstance(k,str) and k.strip() for k in keys) or len(set(keys))!=len(keys)):
+                    errors.append(f"{where} keys must be unique nonempty strings")
+                if chart=="donut" and (min(v)<0 or max(v)<=0): errors.append(f"{where} donut needs nonnegative parts and a positive total")
+                lo,hi=L.get("min",min(0,min(v))),L.get("max",max(0,max(v)))
+                if (not finite(lo) or not finite(hi) or lo>min(v) or hi<max(v)
+                    or ("min" in L and "max" in L and lo>=hi) or (chart in ("bar","hbar") and not lo<=0<=hi)):
+                    errors.append(f"{where} invalid chart scale")
             if kind == "image" or L.get("src"):
                 src = L.get("src", "")
                 if not src: errors.append(f"{where} image has no src")

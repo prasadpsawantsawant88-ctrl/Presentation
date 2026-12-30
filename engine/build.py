@@ -7,6 +7,9 @@ root = pathlib.Path(__file__).resolve().parent
 deck_path, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 folder = pathlib.Path(sys.argv[3]) if len(sys.argv) > 3 else deck_path.parent
 deck = json.loads(deck_path.read_text(encoding="utf-8"))
+from validate import check
+errors,_=check(deck,folder)
+if errors: sys.exit("\n".join(errors))
 assets = {}
 for scene in deck["scenes"]:
     for layer in scene.get("layers", []):

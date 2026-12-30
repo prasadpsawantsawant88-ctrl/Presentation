@@ -129,7 +129,7 @@
      "w": 360,
      "h": 60,
      "text": "Waits for transport",
-     "size": 40,
+     "size": 36,
      "align": "center",
      "z": 6
     },
@@ -182,7 +182,7 @@
      "w": 800,
      "h": 150,
      "text": "A shared solar cold box at the village\ncollection point, paid per crate per day.",
-     "size": 40,
+     "size": 38,
      "z": 1
     },
     {

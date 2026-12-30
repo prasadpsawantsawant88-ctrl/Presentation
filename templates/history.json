@@ -488,7 +488,7 @@
      "y": 400,
      "w": 320,
      "h": 120,
-     "size": 38,
+     "size": 34,
      "align": "center",
      "style": "head",
      "color": "#f5a800"
@@ -550,7 +550,7 @@
      "y": 250,
      "w": 1400,
      "h": 240,
-     "size": 230,
+     "size": 215,
      "align": "center",
      "style": "head",
      "z": 3

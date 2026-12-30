@@ -35,7 +35,7 @@
      "y": 640,
      "w": 950,
      "h": 110,
-     "text": "Why small changes at the shelf become big swings at the factory",
+     "text": "Why small changes at the shelf\nbecome big swings at the factory",
      "size": 38,
      "color": "$muted",
      "z": 1
@@ -488,7 +488,7 @@
      "w": 1200,
      "h": 60,
      "text": "More tiers, longer lead times and less shared data mean a bigger swing.",
-     "size": 38,
+     "size": 33,
      "align": "center",
      "z": 2
     }

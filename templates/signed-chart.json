@@ -1,0 +1,161 @@
+{
+ "title": "Who crossed zero?",
+ "theme": {
+  "name": "boardroom"
+ },
+ "scenes": [
+  {
+   "notes": "All data are fictional. Each measure is monthly contribution in thousands of rupees. Follow North from a loss of ₹20,000.",
+   "transition": "morph",
+   "layers": [
+    {
+     "type": "text",
+     "id": "caption",
+     "x": 94,
+     "y": 48,
+     "w": 1400,
+     "h": 45,
+     "size": 28,
+     "color": "$accent",
+     "text": "ILLUSTRATIVE CASE    /    MONTH 1    /    CONTRIBUTION (₹ THOUSANDS)"
+    },
+    {
+     "type": "text",
+     "id": "title",
+     "style": "head",
+     "x": 90,
+     "y": 111,
+     "w": 1410,
+     "h": 115,
+     "size": 88,
+     "text": "One branch is losing money."
+    },
+    {
+     "type": "chart",
+     "id": "profit",
+     "x": 130,
+     "y": 240,
+     "w": 1340,
+     "h": 565,
+     "kind": "hbar",
+     "unit": "INR thousands",
+     "values": [
+      -20,
+      10,
+      30
+     ],
+     "labels": [
+      "North",
+      "East",
+      "West"
+     ],
+     "min": -30,
+     "max": 35,
+     "highlight": 0
+    }
+   ]
+  },
+  {
+   "notes": "North now earns ₹25,000. This is a comparison of two monthly snapshots. The animation between them does not represent daily observations.",
+   "transition": "morph",
+   "layers": [
+    {
+     "type": "text",
+     "id": "caption",
+     "x": 94,
+     "y": 48,
+     "w": 1400,
+     "h": 45,
+     "size": 28,
+     "color": "$accent",
+     "text": "ILLUSTRATIVE CASE    /    MONTH 2    /    CONTRIBUTION (₹ THOUSANDS)"
+    },
+    {
+     "type": "text",
+     "id": "title",
+     "style": "head",
+     "x": 90,
+     "y": 111,
+     "w": 1410,
+     "h": 115,
+     "size": 88,
+     "text": "North crosses zero."
+    },
+    {
+     "type": "chart",
+     "id": "profit",
+     "x": 130,
+     "y": 240,
+     "w": 1340,
+     "h": 565,
+     "kind": "hbar",
+     "unit": "INR thousands",
+     "values": [
+      25,
+      10,
+      30
+     ],
+     "labels": [
+      "North",
+      "East",
+      "West"
+     ],
+     "min": -30,
+     "max": 35,
+     "highlight": 0
+    }
+   ]
+  },
+  {
+   "notes": "Now rank the same branches without changing the values. North is second. What changed at North, and what evidence would help us investigate?",
+   "transition": "morph",
+   "layers": [
+    {
+     "type": "text",
+     "id": "caption",
+     "x": 94,
+     "y": 48,
+     "w": 1400,
+     "h": 45,
+     "size": 28,
+     "color": "$accent",
+     "text": "ILLUSTRATIVE CASE    /    MONTH 2    /    CONTRIBUTION (₹ THOUSANDS)"
+    },
+    {
+     "type": "text",
+     "id": "title",
+     "style": "head",
+     "x": 90,
+     "y": 111,
+     "w": 1410,
+     "h": 115,
+     "size": 88,
+     "text": "West still leads."
+    },
+    {
+     "type": "chart",
+     "id": "profit",
+     "x": 130,
+     "y": 240,
+     "w": 1340,
+     "h": 565,
+     "kind": "hbar",
+     "unit": "INR thousands",
+     "values": [
+      30,
+      25,
+      10
+     ],
+     "labels": [
+      "West",
+      "North",
+      "East"
+     ],
+     "min": -30,
+     "max": 35,
+     "highlight": 1
+    }
+   ]
+  }
+ ]
+}
