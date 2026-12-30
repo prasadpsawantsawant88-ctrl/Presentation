@@ -10,6 +10,8 @@ The default cover takes its cue from a single business book. In **Crossing Zero*
 
 ## Three cinematic examples
 
+![Selected scenes from The Cherry Effect, Ticket 42 and Five Minutes](examples/Cinematic-Preview.jpg)
+
 Extract the ZIP and open a file in **examples**. Each talk has seven scenes, an automatic opening, speaker notes and reversible camera moves. Use arrows after the opening. The case and app are fictional. The classroom example uses a probability model.
 
 | Play offline | What to watch | Edit |
