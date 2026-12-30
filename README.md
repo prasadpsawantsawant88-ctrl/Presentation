@@ -10,6 +10,8 @@ The default cover takes its cue from a single business book. In **Crossing Zero*
 
 ## Freight · layered poster cover
 
+![Freight with the ship in front of the live title](examples/Freight-Cover.jpg)
+
 Open **examples/Freight.html** in the ZIP. The ship passes in front of the editable title, then moves aside to reveal a supply chain case. The story and numbers are fictional. Both images are original AI-generated illustrations.
 
 Ask for a “layered poster cover” on any suitable topic. To edit this example, load [freight.json](templates/freight.json) together with [cargo.webp](templates/cargo.webp) and [sea.webp](templates/sea.webp) in the engine. See [cover directions](resources/Cover.md).
