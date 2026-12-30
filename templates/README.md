@@ -5,6 +5,7 @@ Borrow structure, coordinates and transitions. Replace all words, numbers and th
 
 | File | For |
 |---|---|
+| signed-chart.json | signed bars, change over time and re-ranking |
 | business-case.json | decisions with numbers and options |
 | class-lesson.json | teaching one concept |
 | product-demo.json | walking through an app |

@@ -62,9 +62,19 @@ Set `transition` on the scene being arrived at. Back plays it in reverse.
 - Carry at least one object across every morph: a band becomes a sun, a TV becomes a magazine,
   a magazine becomes an open book. Same `id`, new position, size or frame.
 - Use pullout or dive twice in a talk, at turning points. More than that tires the room.
-- One wipe per act. Never the same composition twice in a row.
+- Use wipes selectively. Keep a composition stable during direct comparisons.
 - Keep text clear of the objects behind it. Titles 100 to 330, body 28 to 40.
 - Use the user's pictures or ones you are allowed to use. Do not copy real magazine or brand mastheads.
   Never present a generated picture of a real person or event as a photograph.
 
 Worked decks are in `../templates/`. Do not reuse their content for other topics.
+
+## Tracking data through a transition
+
+Use templates/signed-chart.json as a working example. Each chart has an id for the comparison, a kind, numeric values and an optional unit. Use a new id for a new measure. Supply unique, nonempty string keys or use unique string labels as keys. Keys, labels and display arrays align with values. Use display for formatted text and the original numbers for geometry.
+
+- Bar and hbar compare signed values around a shared zero. Keep the same id, kind, unit, min, max and set of keys. Ranks can change. Reorder labels and keys along with their values. Recalculate highlight by key.
+- Lines interpolate observations only with identical keys in identical order. Use a custom trace reveal for an extending time series.
+- The scale covers the whole compatible series. Give every state the same explicit min and max to fix it yourself. Include all values, plus zero for bars. Separate a value change from a sort. The motion shows two snapshots, never measured intermediate values.
+- Different measures, entities, scales, kinds or unkeyed data require a new view. When reusing a layer box across different chart types its contents dissolve. Donuts require nonnegative parts with a positive sum.
+- The default heading face is embedded Oswald Bold. Other font overrides require matching fonts at presentation time.

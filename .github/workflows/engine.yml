@@ -21,3 +21,9 @@ jobs:
           "$RUNNER_TEMP/kit/bin/pip" install playwright==1.51.0
           "$RUNNER_TEMP/kit/bin/playwright" install --with-deps chromium
           "$RUNNER_TEMP/kit/bin/python" tools/test.py
+      - run: '"$RUNNER_TEMP/kit/bin/python" tools/preview.py'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: template-preview
+          path: check/preview.jpg
+          retention-days: 7

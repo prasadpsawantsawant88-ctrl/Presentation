@@ -27,8 +27,7 @@ Projector rooms with daylight need a light theme (lab, ivory).
 | Sources and labels | 24–28, never smaller |
 
 Break lines yourself with `\n` so phrases stay together. Two families at most.
-`"theme": {"fonts": {"head": "Georgia, serif"}}` changes them. Only fonts installed on the
-presenting computer will show.
+`"theme": {"fonts": {"head": "Georgia, serif"}}` changes them. The engine embeds Oswald Bold for headings. Other overrides rely on installed fonts. Check language coverage and fallback glyphs.
 
 ## Layout
 - Margins of 100 at the sides and 60 top and bottom for text.

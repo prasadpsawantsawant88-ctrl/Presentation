@@ -10,8 +10,7 @@ Do not generate real people, real events, charts, quotes or app screens. Do not 
 newspaper or brand mastheads.
 
 ## Cut-outs
-The collage look needs transparent PNGs. Ask the user for them, or ask them to remove backgrounds
-with the tool built into their phone's photo app. Use `"cutout": true` for the white edge and
+The collage look needs transparent PNGs. Use supplied cutouts or create appropriate assets when possible. If unavailable, recompose around framed pictures or purposeful illustrations. Use `"cutout": true` for the white edge and
 `"mono": true` for black and white. At least 900 pixels tall.
 
 ## Image prompts, if the user will generate them

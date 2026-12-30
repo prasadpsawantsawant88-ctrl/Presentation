@@ -1,6 +1,6 @@
 # 7. Handover and changes
 
-Send the HTML (and the deck JSON, so it can be edited later) with:
+For custom HTML send the finished file, its actual keys, editing instructions, sources and any unverified steps. For engine presentations send the HTML and editable deck JSON with:
 - how to present: open in Chrome or Edge, press F, then Play;
 - keys: arrows or Space, N notes and timer, R replay, P save as PDF;
 - what is assumed, unverified or still needed from the user;

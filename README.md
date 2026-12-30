@@ -1,45 +1,42 @@
-# Cinematic Presentation Kit
+# Cinematic Presentation Kit · V8
 
-Give an AI assistant this repository and a topic. It asks a few questions and hands back a
-presentation that opens like a film: huge lettering, objects that morph from slide to slide, and
-pages that turn out to be on a TV screen. One HTML file, works offline.
+Give an assistant a topic and optional source files. It chooses between a reusable Morph engine and a custom HTML presentation based on the hardest moment in your talk. Both routes aim to produce one presentation that opens offline.
 
-## Use it
+**[Download the V8 upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v8.zip)**
 
-Paste this into Claude, ChatGPT or another assistant, with your files attached:
+[![Price War animated cover](examples/Price-War.webp)](examples/Price-War.html)
 
-> Use https://github.com/prasadpsawantsawant88-ctrl/Presentation (read AGENTS.md first).
-> My topic is **…**. Ask me what you need, then make the presentation.
+## Start a talk
 
-| Your assistant | What happens |
-|---|---|
-| Can run code | you get the finished `.html` |
-| Can only read links | you get deck text; paste it into [engine.html](engine/engine.html) with **Load a deck**, then **Save HTML** |
-| Cannot open links | paste [PROMPT.md](PROMPT.md) first, then as above |
+Upload the ZIP to an assistant that can open archives and send your topic. If the assistant needs a starting instruction, use this.
 
-To get `engine.html`, open it on GitHub and use the download button. Then open the downloaded file.
+> Read AGENTS.md in the kit. My topic is ____. Ask only essential questions, choose the best route for the visuals, and deliver the finished offline HTML.
 
-## Present it
-Open in Chrome or Edge, press **F**, then **Play**. Arrows move. **N** notes and timer.
-**R** replays the opening. **P** saves a PDF.
+For a repository-aware assistant, use [AGENTS.md](AGENTS.md) directly. For a text-only assistant, paste [PROMPT.md](PROMPT.md) for engine JSON or [Master-Prompt.txt](Master-Prompt.txt) for custom HTML.
 
-## What is inside
+## What changed
 
-| Folder | Contents |
-|---|---|
-| [AGENTS.md](AGENTS.md) | where an assistant starts |
-| [workflow/](workflow/) | seven steps from questions to handover |
-| [guides/](guides/) | story, design, motion, writing, data, images, presenting, fixes |
-| [engine/](engine/) | the player, deck format, validator, builder, screenshot checker |
-| [templates/](templates/) | business case, lesson, app demo, research, pitch, project review, history, 17 layouts |
-| [tools/](tools/) | read Word, PowerPoint, Excel and PDF sources |
-| [examples/](examples/), [resources/](resources/), [Master-Prompt.txt](Master-Prompt.txt) | the hand-coded route for bespoke builds |
-| [archive/](archive/) | old releases |
+- A case comparing options or a documentary using camera pull-outs can use the engine. A product simulation, a camera travelling inside real data or a sequence where individual purchases form a chart can use custom HTML. Request either route explicitly whenever you want.
+- Engine bar charts support gains and losses on opposite sides of zero. Shared keys keep bars, labels and line points attached to the right observations. The engine keeps a common scale for compatible states.
+- Default engine headings use embedded Oswald Bold. Body fonts and overrides still depend on the presenting device. Test non-Latin headings on that device.
+- Browser checks fail on detected text overflow. [Automated checks](https://github.com/prasadpsawantsawant88-ctrl/Presentation/actions/workflows/engine.yml) also test forward and reverse chart motion. A passing run cannot assess the story, visual quality or every overlap.
 
-## Limits
-The output is HTML, with PDF export. There is no PowerPoint export. Photo collages need pictures
-from you. Check facts and figures before you present.
+## Try it offline
 
-## Credit
-The staged workflow and checking scripts take their cue from Hugo He's
-[ppt-master](https://github.com/hugohe3/ppt-master). No code from it is included.
+1. Extract the ZIP. Open **examples/Signed-Chart.html** for a ready-to-play chart example. Watch North cross zero, then move in the ranking.
+2. To edit or try another deck, open **engine/engine.html** and select **Load a deck**. Choose a [template JSON](templates/README.md) or paste the assistant's JSON. Add any required pictures. Use **Build deck**, then **Save HTML**.
+3. In engine decks press **F** for fullscreen, arrows for navigation, **N** for notes, **R** to replay and **P** for the print dialog. Choose Save as PDF for a static backup. Notes appear on the same screen. Custom examples can have different controls. Neither route exports native PowerPoint.
+
+## Explore the examples
+
+[![Three treatments of the same product launch](examples/Shelf-Shift.jpg)](examples/Shelf-Shift.html)
+
+Open **examples/Shelf-Shift.html** to compare Poster, Blueprint and Editorial treatments. **examples/Rush.html** follows café tickets into a staffing decision. **examples/Price-War.html** turns a poster into a pricing case.
+
+## Resources
+
+[Engine format](engine/README.md) · [Story](guides/story.md) · [Design](guides/design.md) · [Motion](guides/motion.md) · [Charts](resources/Chart-Direction.md) · [Cover](resources/Cover.md) · [Sources](workflow/2-sources.md)
+
+Run `python tools/package.py` in a clean checkout to rebuild the upload ZIP. The bundle excludes archived releases, CI configuration and local checks. Use only trusted files and keep private inputs outside the public source folders.
+
+The staged workflow and validation approach draw inspiration from [Hugo He's PPT Master](https://github.com/hugohe3/ppt-master). This independent implementation targets interactive HTML.

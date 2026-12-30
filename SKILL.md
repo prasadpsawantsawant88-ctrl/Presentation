@@ -5,4 +5,4 @@ description: Create or revise a self-contained HTML presentation with Morph-styl
 
 # Cinematic HTML presentations
 
-Read AGENTS.md in this repository and follow it. Without the repository, use the brief in PROMPT.md.
+Read AGENTS.md in this repository and follow it. Select engine or custom HTML by the hardest required scene. Without the repository use PROMPT.md for engine JSON or Master-Prompt.txt for bespoke HTML.

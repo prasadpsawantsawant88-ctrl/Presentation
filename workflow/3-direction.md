@@ -1,7 +1,6 @@
 # 3. Direction
 
-Write this plan in under 200 words. If the user asked to approve before building, or the talk is
-long or graded, send it and wait. Otherwise include it with your delivery and carry on.
+Write this plan in under 200 words. Pause for approval only when requested. Otherwise use the plan to build the talk and briefly state which route fits the key scene.
 
 1. **Question** the talk answers.
 2. **Ending**: the sentence or decision the audience leaves with.

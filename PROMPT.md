@@ -43,7 +43,7 @@ One row per scene, before any JSON.
 Check before moving on:
 - The seconds add up to the slot, with time left for questions.
 - Each row has something in "travels" or a deliberate wipe or cut.
-- No layout appears twice running.
+- Preserve the layout when comparing data. Change it when the visual task changes.
 - A listener who heard only the "on screen" column in order would follow the argument.
 
 Layouts with working coordinates are in `templates/layout-gallery.json`.
@@ -113,12 +113,22 @@ Set `transition` on the scene being arrived at. Back plays it in reverse.
 - Carry at least one object across every morph: a band becomes a sun, a TV becomes a magazine,
   a magazine becomes an open book. Same `id`, new position, size or frame.
 - Use pullout or dive twice in a talk, at turning points. More than that tires the room.
-- One wipe per act. Never the same composition twice in a row.
+- Use wipes selectively. Keep a composition stable during direct comparisons.
 - Keep text clear of the objects behind it. Titles 100 to 330, body 28 to 40.
 - Use the user's pictures or ones you are allowed to use. Do not copy real magazine or brand mastheads.
   Never present a generated picture of a real person or event as a photograph.
 
 Worked decks are in `../templates/`. Do not reuse their content for other topics.
+
+## Tracking data through a transition
+
+Use templates/signed-chart.json as a working example. Each chart has an id for the comparison, a kind, numeric values and an optional unit. Use a new id for a new measure. Supply unique, nonempty string keys or use unique string labels as keys. Keys, labels and display arrays align with values. Use display for formatted text and the original numbers for geometry.
+
+- Bar and hbar compare signed values around a shared zero. Keep the same id, kind, unit, min, max and set of keys. Ranks can change. Reorder labels and keys along with their values. Recalculate highlight by key.
+- Lines interpolate observations only with identical keys in identical order. Use a custom trace reveal for an extending time series.
+- The scale covers the whole compatible series. Give every state the same explicit min and max to fix it yourself. Include all values, plus zero for bars. Separate a value change from a sort. The motion shows two snapshots, never measured intermediate values.
+- Different measures, entities, scales, kinds or unkeyed data require a new view. When reusing a layer box across different chart types its contents dissolve. Donuts require nonnegative parts with a positive sum.
+- The default heading face is embedded Oswald Bold. Other font overrides require matching fonts at presentation time.
 
 
 # Story structures
@@ -187,6 +197,9 @@ question. Use `enter: "letters"` once, on the first title.
 Two pull-outs or dives a talk. One `letters`. Text being read stays still. If nothing connects two
 scenes honestly, wipe or cut. The engine honours the system's reduced-motion setting.
 
+## Charts
+For repeated bar, hbar and line marks, follow the chart identity rules in engine/README.md. Preserve the plot box for a fair comparison. Use negatives as numbers. Never reverse their signs to make lengths positive. A motion between unlike measures must not imply a data match. Prefer a deliberate cut or reveal. Choose custom HTML when a task needs a different representation, such as a bar dividing into tracked purchases.
+
 
 # Words
 
@@ -226,7 +239,7 @@ Look at every screenshot yourself. A clean script run does not mean a good deck.
 - [ ] No clipped, overlapping or unreadably small text.
 - [ ] Text contrasts with what is behind it, including during moves.
 - [ ] Midpoints of transitions show something travelling, without two headlines on top of each other.
-- [ ] No two scenes in a row share a composition.
+- [ ] Repeated compositions serve a direct comparison or a deliberate reveal.
 - [ ] Hide the titles in your head: could these pictures belong to any topic? If so, redo them.
 
 **Running it**

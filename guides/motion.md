@@ -26,3 +26,6 @@ question. Use `enter: "letters"` once, on the first title.
 ## Restraint
 Two pull-outs or dives a talk. One `letters`. Text being read stays still. If nothing connects two
 scenes honestly, wipe or cut. The engine honours the system's reduced-motion setting.
+
+## Charts
+For repeated bar, hbar and line marks, follow the chart identity rules in engine/README.md. Preserve the plot box for a fair comparison. Use negatives as numbers. Never reverse their signs to make lengths positive. A motion between unlike measures must not imply a data match. Prefer a deliberate cut or reveal. Choose custom HTML when a task needs a different representation, such as a bar dividing into tracked purchases.

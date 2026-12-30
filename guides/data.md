@@ -16,3 +16,5 @@
 - Mark illustrative numbers on screen.
 - To compare two states, keep the chart's `id` and position on both scenes and change one thing.
 - Correlation is not cause. Say which you have.
+
+See templates/signed-chart.json for the sequence of comparing two months and then ranking the second month. Keep the id and unit stable and supply unique keys or labels. Use the same explicit scale for direct comparisons. In hand-coded presentations use resources/Chart-Direction.md.

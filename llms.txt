@@ -2,11 +2,14 @@
 
 > Give an assistant this repository and a topic; it returns an offline HTML presentation with Morph transitions.
 
-## Read first
+## Start with AGENTS.md and load only the selected route
 - [AGENTS.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/AGENTS.md)
 - [workflow/1-intake.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/1-intake.md)
 - [engine/README.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/engine/README.md)
 - [templates/README.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/README.md)
+
+- [Custom HTML](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Master-Prompt.txt)
+- [Signed bars](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/signed-chart.json)
 
 ## Workflow
 - [workflow/2-sources.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/2-sources.md)

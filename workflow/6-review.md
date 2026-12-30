@@ -16,7 +16,7 @@ Look at every screenshot yourself. A clean script run does not mean a good deck.
 - [ ] No clipped, overlapping or unreadably small text.
 - [ ] Text contrasts with what is behind it, including during moves.
 - [ ] Midpoints of transitions show something travelling, without two headlines on top of each other.
-- [ ] No two scenes in a row share a composition.
+- [ ] Repeated compositions serve a direct comparison or a deliberate reveal.
 - [ ] Hide the titles in your head: could these pictures belong to any topic? If so, redo them.
 
 **Running it**
