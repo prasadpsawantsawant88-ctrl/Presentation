@@ -2,7 +2,7 @@
 Install playwright for Python and its Chromium browser in your own test environment.
 Run python resources/Review.py examples/Rush.html review-output
 """
-import argparse
+import argparse, json
 import shutil
 
 def contact_sheet(folder):
@@ -31,6 +31,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('deck',type=Path)
     parser.add_argument('output',type=Path)
+    parser.add_argument("--require-motion",action="store_true",help="Require tracked zoom and, for 3+ shots, body motion")
     args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=False)
     errors=[]
@@ -44,9 +45,15 @@ def main():
             count=page.evaluate("() => window.review?.last")
             if type(count) is not int or not 0<count<=150:
                 raise ValueError('Supply window.review.last as the last integer shot index, 1 to 150')
+            page.evaluate(Path(__file__).with_name("MotionAudit.js").read_text(encoding="utf-8"))
             for step in range(4*count+1):
                 page.evaluate('v=>window.review.seek(v)',step/4)
                 capture(page,args.output,f'{width}-{step:04d}')
+                page.evaluate("() => window.sampleMotion()")
+            report=page.evaluate("() => window.motionReport()")
+            (args.output/f"motion-{width}.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
+            if args.require_motion and (not report["zoom"] or (count>1 and not report["body"])):
+                errors.append(f"{width}px missing tracked zoom or body motion. Inspect data-motion-id and motion-{width}.json")
             for i in range(count,-1,-1):
                 page.evaluate('v=>window.review.seek(v)',i)
                 capture(page,args.output,f'{width}-reverse-{i:03d}')

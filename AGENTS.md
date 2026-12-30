@@ -27,3 +27,7 @@ An ordinary business deck can still merit bespoke direction. A cinematic collage
 - **Custom HTML** — Follow Master-Prompt.txt. Use resources/Production.md as needed, resources/Cover.md for a poster, resources/Chart-Direction.md for charts and resources/Motion.js for reversible shots. Build a single file with embedded media, a presenter script, accessible controls, reduced motion and offline operation. If limited to text, supply the entire HTML code.
 - **Both** — Apply workflow/6-review.md and workflow/7-handover.md. Inspect real frames and test navigation when possible. Disclose unverified steps. Never stop at a plan or send a template with example content.
 - Without repository access, use PROMPT.md for engine JSON or Master-Prompt.txt for custom standalone HTML. References in llms.txt are optional retrieval links.
+
+## Cinematic acceptance check
+
+For cinematic or morph requests, read resources/Tracked-Motion.md before storyboarding. Require a visible change of scale into a meaningful detail and a second transformation in the body when length permits. Reject builds where Next only switches panels, translates whole slides or crossfades views. For custom DOM/SVG builds mark actual subjects and run the strict review described there when possible. For engine or canvas builds verify equivalent motion from real intermediate frames.
