@@ -1,0 +1,559 @@
+{
+ "title": "Should we cut the price?",
+ "theme": {
+  "name": "signal"
+ },
+ "scenes": [
+  {
+   "bg": "$bg",
+   "notes": "Our rival has just cut its price. Do we follow?",
+   "layers": [
+    {
+     "id": "band",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 520,
+     "h": 900,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 600,
+     "y": 240,
+     "w": 920,
+     "h": 330,
+     "text": "Should we\ncut the price?",
+     "size": 150,
+     "style": "head",
+     "enter": "letters",
+     "z": 1
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 606,
+     "y": 610,
+     "w": 800,
+     "h": 60,
+     "text": "A fictional pricing case",
+     "size": 38,
+     "color": "$muted",
+     "z": 2
+    },
+    {
+     "id": "tag",
+     "type": "icon",
+     "x": 90,
+     "y": 260,
+     "w": 340,
+     "h": 340,
+     "icon": "money",
+     "color": "#ffffff",
+     "z": 3
+    }
+   ],
+   "auto": 3.5
+  },
+  {
+   "bg": "$bg",
+   "notes": "We sell at one hundred rupees. Each unit costs us seventy. The rival now charges ninety.",
+   "layers": [
+    {
+     "id": "band",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "color": "$accent",
+     "o": 0,
+     "z": 0
+    },
+    {
+     "id": "tag",
+     "type": "icon",
+     "x": 90,
+     "y": 90,
+     "w": 120,
+     "h": 120,
+     "icon": "money",
+     "z": 1
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 250,
+     "y": 100,
+     "w": 900,
+     "h": 110,
+     "text": "The situation",
+     "size": 96,
+     "style": "head",
+     "z": 2
+    },
+    {
+     "id": "us",
+     "type": "text",
+     "x": 100,
+     "y": 330,
+     "w": 650,
+     "h": 260,
+     "text": "₹100",
+     "size": 240,
+     "style": "head",
+     "align": "center",
+     "z": 3
+    },
+    {
+     "id": "usl",
+     "type": "text",
+     "x": 100,
+     "y": 600,
+     "w": 650,
+     "h": 50,
+     "text": "our price today",
+     "size": 36,
+     "align": "center",
+     "color": "$muted",
+     "z": 4
+    },
+    {
+     "id": "them",
+     "type": "text",
+     "x": 850,
+     "y": 330,
+     "w": 650,
+     "h": 260,
+     "text": "₹90",
+     "size": 240,
+     "style": "head",
+     "align": "center",
+     "color": "$accent",
+     "z": 5
+    },
+    {
+     "id": "theml",
+     "type": "text",
+     "x": 850,
+     "y": 600,
+     "w": 650,
+     "h": 50,
+     "text": "rival’s new price",
+     "size": 36,
+     "align": "center",
+     "color": "$muted",
+     "z": 6
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Contribution is price minus variable cost. It falls from thirty rupees to twenty.",
+   "layers": [
+    {
+     "id": "tag",
+     "type": "icon",
+     "x": 90,
+     "y": 90,
+     "w": 120,
+     "h": 120,
+     "icon": "money",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 250,
+     "y": 100,
+     "w": 1300,
+     "h": 110,
+     "text": "What a ₹10 cut does to each sale",
+     "size": 80,
+     "style": "head",
+     "z": 1
+    },
+    {
+     "id": "chart",
+     "type": "chart",
+     "x": 200,
+     "y": 260,
+     "w": 1200,
+     "h": 560,
+     "values": [
+      30,
+      20
+     ],
+     "labels": [
+      "At ₹100",
+      "At ₹90"
+     ],
+     "display": [
+      "₹30",
+      "₹20"
+     ],
+     "highlight": 1,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Pause here and let the room do the sum. A hundred units at thirty equals a hundred and fifty at twenty.",
+   "layers": [
+    {
+     "id": "band",
+     "type": "shape",
+     "x": 1040,
+     "y": 0,
+     "w": 560,
+     "h": 900,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 130,
+     "w": 900,
+     "h": 230,
+     "text": "To earn the same,\nwe must sell",
+     "size": 100,
+     "style": "head",
+     "z": 1
+    },
+    {
+     "id": "big",
+     "type": "text",
+     "x": 100,
+     "y": 400,
+     "w": 920,
+     "h": 260,
+     "text": "50% more",
+     "size": 210,
+     "style": "head",
+     "color": "$accent2",
+     "count": true,
+     "enter": "zoom",
+     "z": 2
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 100,
+     "y": 700,
+     "w": 900,
+     "h": 60,
+     "text": "100 units × ₹30 = 150 units × ₹20 = ₹3,000",
+     "size": 36,
+     "z": 3
+    },
+    {
+     "id": "tag",
+     "type": "icon",
+     "x": 1150,
+     "y": 270,
+     "w": 340,
+     "h": 340,
+     "icon": "growth",
+     "color": "#ffffff",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Match, hold, or bundle. Ask the room to vote before the next slide.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "Three ways to respond",
+     "size": 90,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "c1",
+     "type": "shape",
+     "x": 100,
+     "y": 260,
+     "w": 440,
+     "h": 520,
+     "color": "$paper",
+     "radius": 18,
+     "enter": "slide",
+     "from": "down",
+     "z": 1
+    },
+    {
+     "id": "c2",
+     "type": "shape",
+     "x": 580,
+     "y": 260,
+     "w": 440,
+     "h": 520,
+     "color": "$paper",
+     "radius": 18,
+     "enter": "slide",
+     "from": "down",
+     "delay": 0.08,
+     "z": 2
+    },
+    {
+     "id": "c3",
+     "type": "shape",
+     "x": 1060,
+     "y": 260,
+     "w": 440,
+     "h": 520,
+     "color": "$paper",
+     "radius": 18,
+     "enter": "slide",
+     "from": "down",
+     "delay": 0.16,
+     "z": 3
+    },
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 240,
+     "y": 300,
+     "w": 160,
+     "h": 160,
+     "icon": "cross",
+     "color": "$accent",
+     "z": 4
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 720,
+     "y": 300,
+     "w": 160,
+     "h": 160,
+     "icon": "check",
+     "color": "$accent",
+     "z": 5
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1200,
+     "y": 300,
+     "w": 160,
+     "h": 160,
+     "icon": "box",
+     "color": "$accent",
+     "z": 6
+    },
+    {
+     "id": "h1",
+     "type": "text",
+     "x": 130,
+     "y": 500,
+     "w": 380,
+     "h": 80,
+     "text": "Match",
+     "size": 64,
+     "style": "head",
+     "align": "center",
+     "color": "#111",
+     "z": 7
+    },
+    {
+     "id": "h2",
+     "type": "text",
+     "x": 610,
+     "y": 500,
+     "w": 380,
+     "h": 80,
+     "text": "Hold",
+     "size": 64,
+     "style": "head",
+     "align": "center",
+     "color": "#111",
+     "z": 8
+    },
+    {
+     "id": "h3",
+     "type": "text",
+     "x": 1090,
+     "y": 500,
+     "w": 380,
+     "h": 80,
+     "text": "Bundle",
+     "size": 64,
+     "style": "head",
+     "align": "center",
+     "color": "#111",
+     "z": 9
+    },
+    {
+     "id": "t1",
+     "type": "text",
+     "x": 130,
+     "y": 620,
+     "w": 380,
+     "h": 110,
+     "text": "Keeps volume.\nMargin falls a third.",
+     "size": 30,
+     "align": "center",
+     "color": "#222",
+     "z": 10
+    },
+    {
+     "id": "t2",
+     "type": "text",
+     "x": 610,
+     "y": 620,
+     "w": 380,
+     "h": 110,
+     "text": "Keeps margin.\nSome buyers leave.",
+     "size": 30,
+     "align": "center",
+     "color": "#222",
+     "z": 11
+    },
+    {
+     "id": "t3",
+     "type": "text",
+     "x": 1090,
+     "y": 620,
+     "w": 380,
+     "h": 110,
+     "text": "Adds value at\nlower cost than a cut.",
+     "size": 30,
+     "align": "center",
+     "color": "#222",
+     "z": 12
+    }
+   ],
+   "transition": {
+    "type": "wipe"
+   }
+  },
+  {
+   "bg": "$bg",
+   "notes": "Matching the price gives two thousand if we keep every buyer and gain none. Holding beats that while we keep more than two thirds.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 210,
+     "text": "Holding wins if we keep\nmore than two in three",
+     "size": 86,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "tbl",
+     "type": "table",
+     "x": 200,
+     "y": 360,
+     "w": 1200,
+     "h": 400,
+     "rows": [
+      [
+       "Buyers kept",
+       "Units",
+       "Contribution"
+      ],
+      [
+       "100%",
+       "100",
+       "₹3,000"
+      ],
+      [
+       "80%",
+       "80",
+       "₹2,400"
+      ],
+      [
+       "67%",
+       "67",
+       "₹2,010"
+      ],
+      [
+       "60%",
+       "60",
+       "₹1,800"
+      ]
+     ],
+     "highlight": 3,
+     "size": 40,
+     "z": 1
+    },
+    {
+     "id": "note",
+     "type": "text",
+     "x": 200,
+     "y": 790,
+     "w": 1200,
+     "h": 50,
+     "text": "Compare with matching: at most ₹2,000 if volume stays at 100",
+     "size": 36,
+     "style": "head",
+     "align": "center",
+     "color": "$accent2",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Leave the decision open. The number that matters is how many buyers would actually leave.",
+   "layers": [
+    {
+     "id": "band",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 300,
+     "w": 1400,
+     "h": 160,
+     "text": "So what would you do?",
+     "size": 130,
+     "style": "head",
+     "align": "center",
+     "color": "#fff",
+     "z": 1
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 200,
+     "y": 520,
+     "w": 1200,
+     "h": 60,
+     "text": "Name the one number you would measure first",
+     "size": 40,
+     "align": "center",
+     "color": "#fff",
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

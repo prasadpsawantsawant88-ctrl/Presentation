@@ -1,0 +1,405 @@
+{
+ "title": "Project review",
+ "theme": {
+  "name": "ivory"
+ },
+ "scenes": [
+  {
+   "bg": "$bg",
+   "notes": "Name the project and the decision you need today.",
+   "layers": [
+    {
+     "id": "bar",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 900,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "kick",
+     "type": "text",
+     "x": 140,
+     "y": 240,
+     "w": 800,
+     "h": 60,
+     "text": "Project review",
+     "size": 40,
+     "color": "$accent",
+     "z": 1
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 140,
+     "y": 320,
+     "w": 1200,
+     "h": 360,
+     "text": "Faster case\nhandling",
+     "size": 180,
+     "style": "head",
+     "enter": "letters",
+     "z": 2
+    },
+    {
+     "id": "by",
+     "type": "text",
+     "x": 146,
+     "y": 720,
+     "w": 800,
+     "h": 50,
+     "text": "Team name · Date",
+     "size": 34,
+     "color": "$muted",
+     "z": 3
+    }
+   ],
+   "auto": 3
+  },
+  {
+   "bg": "$bg",
+   "notes": "Three numbers, then the story behind them.",
+   "layers": [
+    {
+     "id": "bar",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 24,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 900,
+     "h": 120,
+     "text": "Where we stand",
+     "size": 100,
+     "style": "head",
+     "z": 1
+    },
+    {
+     "id": "v1",
+     "type": "text",
+     "x": 100,
+     "y": 310,
+     "w": 440,
+     "h": 220,
+     "text": "68%",
+     "size": 200,
+     "style": "head",
+     "count": true,
+     "color": "$accent",
+     "z": 2
+    },
+    {
+     "id": "v2",
+     "type": "text",
+     "x": 580,
+     "y": 310,
+     "w": 440,
+     "h": 220,
+     "text": "4.2",
+     "size": 200,
+     "style": "head",
+     "count": true,
+     "color": "$accent2",
+     "z": 3
+    },
+    {
+     "id": "v3",
+     "type": "text",
+     "x": 1060,
+     "y": 310,
+     "w": 440,
+     "h": 220,
+     "text": "2",
+     "size": 200,
+     "style": "head",
+     "count": true,
+     "z": 4
+    },
+    {
+     "id": "l1",
+     "type": "text",
+     "x": 100,
+     "y": 540,
+     "w": 440,
+     "h": 60,
+     "text": "of cases auto-routed",
+     "size": 34,
+     "z": 5
+    },
+    {
+     "id": "l2",
+     "type": "text",
+     "x": 580,
+     "y": 540,
+     "w": 440,
+     "h": 60,
+     "text": "hours to first reply",
+     "size": 34,
+     "z": 6
+    },
+    {
+     "id": "l3",
+     "type": "text",
+     "x": 1060,
+     "y": 540,
+     "w": 440,
+     "h": 60,
+     "text": "open risks",
+     "size": 34,
+     "z": 7
+    },
+    {
+     "id": "src",
+     "type": "text",
+     "x": 100,
+     "y": 800,
+     "w": 600,
+     "h": 40,
+     "text": "Example figures",
+     "size": 26,
+     "color": "$muted",
+     "z": 8
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Point to where you are.",
+   "layers": [
+    {
+     "id": "bar",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 24,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 900,
+     "h": 120,
+     "text": "Timeline",
+     "size": 100,
+     "style": "head",
+     "z": 1
+    },
+    {
+     "id": "line",
+     "type": "shape",
+     "x": 140,
+     "y": 466,
+     "w": 1320,
+     "h": 8,
+     "color": "$muted",
+     "z": 2
+    },
+    {
+     "id": "d1",
+     "type": "shape",
+     "x": 170,
+     "y": 440,
+     "w": 60,
+     "h": 60,
+     "color": "$accent",
+     "shape": "circle",
+     "enter": "pop",
+     "z": 3
+    },
+    {
+     "id": "d2",
+     "type": "shape",
+     "x": 570,
+     "y": 440,
+     "w": 60,
+     "h": 60,
+     "color": "$accent",
+     "shape": "circle",
+     "enter": "pop",
+     "delay": 0.1,
+     "z": 4
+    },
+    {
+     "id": "d3",
+     "type": "shape",
+     "x": 970,
+     "y": 440,
+     "w": 60,
+     "h": 60,
+     "color": "$accent",
+     "shape": "circle",
+     "enter": "pop",
+     "delay": 0.2,
+     "z": 5
+    },
+    {
+     "id": "d4",
+     "type": "shape",
+     "x": 1370,
+     "y": 440,
+     "w": 60,
+     "h": 60,
+     "color": "$muted",
+     "shape": "circle",
+     "enter": "pop",
+     "delay": 0.3,
+     "z": 6
+    },
+    {
+     "id": "a",
+     "type": "text",
+     "x": 100,
+     "y": 540,
+     "w": 200,
+     "h": 110,
+     "text": "Intake\nJune",
+     "size": 36,
+     "align": "center",
+     "z": 7
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "x": 500,
+     "y": 540,
+     "w": 200,
+     "h": 110,
+     "text": "Routing\nAugust",
+     "size": 36,
+     "align": "center",
+     "z": 8
+    },
+    {
+     "id": "c",
+     "type": "text",
+     "x": 900,
+     "y": 540,
+     "w": 200,
+     "h": 110,
+     "text": "Pilot\nOctober",
+     "size": 36,
+     "align": "center",
+     "z": 9
+    },
+    {
+     "id": "d",
+     "type": "text",
+     "x": 1300,
+     "y": 540,
+     "w": 200,
+     "h": 110,
+     "text": "Rollout\nJanuary",
+     "size": 36,
+     "align": "center",
+     "color": "$muted",
+     "z": 10
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Each risk has a name against it.",
+   "layers": [
+    {
+     "id": "bar",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 24,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 1400,
+     "h": 120,
+     "text": "Risks and owners",
+     "size": 90,
+     "style": "head",
+     "z": 1
+    },
+    {
+     "id": "tbl",
+     "type": "table",
+     "x": 100,
+     "y": 280,
+     "w": 1400,
+     "h": 360,
+     "rows": [
+      [
+       "Risk",
+       "Owner",
+       "Plan"
+      ],
+      [
+       "Mail rules change",
+       "IT",
+       "Weekly check"
+      ],
+      [
+       "Low adoption",
+       "Team lead",
+       "Two training slots"
+      ]
+     ],
+     "size": 40,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "bg": "$paper",
+   "notes": "End on the ask.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 200,
+     "w": 1400,
+     "h": 330,
+     "text": "The decision\nwe need",
+     "size": 170,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 200,
+     "y": 620,
+     "w": 1200,
+     "h": 70,
+     "text": "Approve rollout to two more teams from January",
+     "size": 46,
+     "align": "center",
+     "box": "$accent",
+     "color": "#fff",
+     "z": 1
+    }
+   ],
+   "transition": {
+    "type": "wipe"
+   }
+  }
+ ]
+}

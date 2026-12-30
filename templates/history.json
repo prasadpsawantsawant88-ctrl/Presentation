@@ -1,0 +1,641 @@
+{
+ "title": "Reunification of Germany",
+ "scenes": [
+  {
+   "auto": 2.2,
+   "bg": "#f7f1e3",
+   "notes": "Hold for a beat before speaking.",
+   "layers": [
+    {
+     "id": "blockA",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 230,
+     "h": 230,
+     "color": "#111111"
+    },
+    {
+     "id": "blockB",
+     "type": "shape",
+     "x": 1370,
+     "y": 670,
+     "w": 230,
+     "h": 230,
+     "color": "#d92616"
+    },
+    {
+     "id": "kick",
+     "type": "text",
+     "text": "A history presentation",
+     "x": 300,
+     "y": 400,
+     "w": 1000,
+     "h": 60,
+     "size": 44,
+     "color": "#111111",
+     "align": "center",
+     "style": "serif",
+     "enter": "letters"
+    }
+   ]
+  },
+  {
+   "auto": 3.6,
+   "bg": {
+    "type": "bands",
+    "colors": [
+     "#0c0c0c",
+     "#c81d11",
+     "#f5a800"
+    ]
+   },
+   "notes": "In 1989 there were two German states. Within a year there was one. This is how that happened.",
+   "layers": [
+    {
+     "id": "sun",
+     "type": "shape",
+     "shape": "rect",
+     "x": 0,
+     "y": 600,
+     "w": 1600,
+     "h": 300,
+     "color": "#f5a800"
+    },
+    {
+     "id": "blockA",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 300,
+     "color": "#111111"
+    },
+    {
+     "id": "kick",
+     "type": "text",
+     "text": "The reunification of",
+     "x": 300,
+     "y": 90,
+     "w": 1000,
+     "h": 60,
+     "size": 54,
+     "color": "#ff3b28",
+     "align": "center",
+     "style": "head",
+     "delay": 0.05
+    },
+    {
+     "id": "head1",
+     "type": "text",
+     "text": "Germany",
+     "x": 100,
+     "y": 160,
+     "w": 1400,
+     "h": 330,
+     "size": 330,
+     "align": "center",
+     "style": "head",
+     "enter": "zoom"
+    },
+    {
+     "id": "city",
+     "type": "art",
+     "art": "skyline",
+     "x": 0,
+     "y": 440,
+     "w": 1600,
+     "h": 460,
+     "color": "#161016",
+     "enter": "slide",
+     "from": "down"
+    },
+    {
+     "id": "people",
+     "type": "art",
+     "art": "crowd",
+     "x": 0,
+     "y": 560,
+     "w": 1600,
+     "h": 340,
+     "color": "#111111",
+     "enter": "slide",
+     "from": "down",
+     "delay": 0.1
+    }
+   ]
+  },
+  {
+   "auto": 4,
+   "bg": {
+    "type": "spot",
+    "colors": [
+     "#e8391b",
+     "#2a0503"
+    ],
+    "at": "75% 45%"
+   },
+   "notes": "After 1945 Germany was split. The Federal Republic in the west, the Democratic Republic in the east. From August 1961 a wall ran through Berlin.",
+   "layers": [
+    {
+     "id": "blockA",
+     "type": "shape",
+     "x": 1180,
+     "y": 120,
+     "w": 120,
+     "h": 120,
+     "color": "#111111",
+     "shape": "star",
+     "r": 15
+    },
+    {
+     "id": "sun",
+     "type": "shape",
+     "x": 960,
+     "y": -60,
+     "w": 700,
+     "h": 700,
+     "color": "#f5a800",
+     "shape": "circle",
+     "z": 0
+    },
+    {
+     "id": "wall",
+     "type": "art",
+     "art": "wall",
+     "x": 760,
+     "y": 470,
+     "w": 900,
+     "h": 430,
+     "color": "#1a0806"
+    },
+    {
+     "id": "head1",
+     "type": "text",
+     "text": "1961",
+     "x": 700,
+     "y": 190,
+     "w": 900,
+     "h": 330,
+     "size": 300,
+     "align": "center",
+     "style": "head",
+     "color": "#111111"
+    },
+    {
+     "id": "s1",
+     "type": "shape",
+     "x": 620,
+     "y": 140,
+     "w": 56,
+     "h": 56,
+     "color": "#d92616",
+     "shape": "star",
+     "enter": "pop"
+    },
+    {
+     "id": "s2",
+     "type": "shape",
+     "x": 1470,
+     "y": 400,
+     "w": 80,
+     "h": 80,
+     "color": "#d92616",
+     "shape": "star",
+     "enter": "pop",
+     "delay": 0.08
+    },
+    {
+     "id": "kick",
+     "type": "text",
+     "text": "Background",
+     "x": 110,
+     "y": 270,
+     "w": 600,
+     "h": 90,
+     "size": 86,
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "text": "For four decades there were two German states.\nIn 1961 the East built a wall through Berlin\nto stop its own people leaving.",
+     "x": 110,
+     "y": 390,
+     "w": 760,
+     "h": 200,
+     "size": 29
+    }
+   ]
+  },
+  {
+   "bg": {
+    "type": "wood"
+   },
+   "transition": "pullout",
+   "notes": "Seen from the West, this was a picture on the evening news for twenty-eight years. Ostpolitik, begun under Willy Brandt, chose to talk to the East anyway.",
+   "layers": [
+    {
+     "id": "tv",
+     "type": "frame",
+     "frame": "tv",
+     "x": 350,
+     "y": 330,
+     "w": 780,
+     "h": 500,
+     "shows": "previous"
+    },
+    {
+     "id": "table",
+     "type": "shape",
+     "x": 260,
+     "y": 826,
+     "w": 960,
+     "h": 80,
+     "color": "#3b1d0c",
+     "radius": 8,
+     "enter": "slide",
+     "from": "down"
+    },
+    {
+     "id": "head",
+     "type": "text",
+     "text": "Ostpolitik",
+     "x": 300,
+     "y": 60,
+     "w": 1000,
+     "h": 110,
+     "size": 100,
+     "align": "center",
+     "style": "head",
+     "color": "#111111"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "text": "West Germany traded confrontation for contact:\ntreaties, visits and practical agreements with the East.",
+     "x": 300,
+     "y": 185,
+     "w": 1000,
+     "h": 100,
+     "size": 32,
+     "align": "center",
+     "color": "#111111"
+    },
+    {
+     "id": "lamp",
+     "type": "shape",
+     "x": 1240,
+     "y": 420,
+     "w": 230,
+     "h": 230,
+     "color": "#ffcf6b",
+     "shape": "circle",
+     "o": 0.55
+    }
+   ]
+  },
+  {
+   "bg": {
+    "type": "wood"
+   },
+   "notes": "From 1985 Mikhail Gorbachev's reforms changed what was possible. Moscow no longer promised to hold its neighbours in place by force.",
+   "layers": [
+    {
+     "id": "tv",
+     "type": "frame",
+     "frame": "cover",
+     "x": 170,
+     "y": 110,
+     "w": 500,
+     "h": 680,
+     "masthead": "CHRONICLE",
+     "kicker": "MOSCOW, 1985",
+     "art": "dots",
+     "artColor": "#c8201c",
+     "r": -4
+    },
+    {
+     "id": "glyph",
+     "type": "text",
+     "text": "Glasnost",
+     "x": 185,
+     "y": 480,
+     "w": 470,
+     "h": 130,
+     "size": 108,
+     "align": "center",
+     "style": "head",
+     "color": "#111111",
+     "r": -4,
+     "enter": "zoom"
+    },
+    {
+     "id": "head",
+     "type": "text",
+     "text": "A new tone\nin Moscow",
+     "x": 800,
+     "y": 230,
+     "w": 700,
+     "h": 230,
+     "size": 104,
+     "style": "head",
+     "color": "#f7f1e3"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "text": "Gorbachev’s openness and restructuring loosened\nSoviet control. East Europeans tested how far\nthey could go.",
+     "x": 800,
+     "y": 500,
+     "w": 740,
+     "h": 170,
+     "size": 29,
+     "color": "#f7f1e3"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "type": "cork"
+   },
+   "notes": "On 9 November 1989 an East German official announced new travel rules at a press conference and said they applied at once. Crowds went to the crossings that night.",
+   "layers": [
+    {
+     "id": "tv",
+     "type": "frame",
+     "frame": "spread",
+     "x": 80,
+     "y": 90,
+     "w": 1440,
+     "h": 720
+    },
+    {
+     "id": "glyph",
+     "type": "text",
+     "text": "Berlin\nWall",
+     "x": 150,
+     "y": 160,
+     "w": 600,
+     "h": 340,
+     "size": 170,
+     "align": "center",
+     "style": "head",
+     "color": "#9a948a"
+    },
+    {
+     "id": "wall",
+     "type": "art",
+     "art": "wall",
+     "x": 135,
+     "y": 520,
+     "w": 630,
+     "h": 250,
+     "color": "#6d675e"
+    },
+    {
+     "id": "head",
+     "type": "text",
+     "text": "9 November 1989",
+     "x": 870,
+     "y": 190,
+     "w": 600,
+     "h": 80,
+     "size": 70,
+     "style": "head",
+     "color": "#d92616"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "text": "A muddled announcement at a press conference\nsent crowds to the checkpoints. Overwhelmed\nguards opened the gates.",
+     "x": 860,
+     "y": 310,
+     "w": 620,
+     "h": 200,
+     "size": 26,
+     "color": "#111111"
+    },
+    {
+     "id": "sub2",
+     "type": "text",
+     "text": "The Cold War’s best-known barrier\nwas open within hours.",
+     "x": 870,
+     "y": 560,
+     "w": 590,
+     "h": 110,
+     "size": 28,
+     "color": "#111111",
+     "style": "serif"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "type": "spot",
+    "colors": [
+     "#2b2f3a",
+     "#07080c"
+    ],
+    "at": "50% 60%"
+   },
+   "transition": {
+    "type": "wipe"
+   },
+   "notes": "Nineteen days later Chancellor Helmut Kohl set out a Ten-Point Plan. Unity was now a policy, with a sequence to it.",
+   "layers": [
+    {
+     "id": "head",
+     "type": "text",
+     "text": "From open border to one state",
+     "x": 100,
+     "y": 90,
+     "w": 1400,
+     "h": 100,
+     "size": 82,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "screen",
+     "type": "frame",
+     "frame": "monitor",
+     "x": 430,
+     "y": 290,
+     "w": 740,
+     "h": 500,
+     "art": "skyline",
+     "artColor": "#3a4256"
+    },
+    {
+     "id": "n1",
+     "type": "text",
+     "text": "28 Nov 1989\nTen-Point Plan",
+     "x": 70,
+     "y": 400,
+     "w": 320,
+     "h": 120,
+     "size": 38,
+     "align": "center",
+     "style": "head",
+     "color": "#f5a800"
+    },
+    {
+     "id": "n2",
+     "type": "text",
+     "text": "12 Sep 1990\nTwo Plus Four Treaty",
+     "x": 1210,
+     "y": 400,
+     "w": 320,
+     "h": 120,
+     "size": 38,
+     "align": "center",
+     "style": "head",
+     "color": "#f5a800"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "type": "bands",
+    "colors": [
+     "#0c0c0c",
+     "#c81d11",
+     "#f5a800"
+    ]
+   },
+   "transition": {
+    "type": "dive",
+    "into": "screen"
+   },
+   "notes": "On 3 October 1990 the five eastern states joined the Federal Republic. Germany was one country again.",
+   "layers": [
+    {
+     "id": "rays",
+     "type": "art",
+     "art": "rays",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "color": "#ffffff",
+     "o": 0.08,
+     "z": 0
+    },
+    {
+     "id": "blockA",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 90,
+     "color": "#111111",
+     "z": 2
+    },
+    {
+     "id": "blockB",
+     "type": "shape",
+     "x": 0,
+     "y": 830,
+     "w": 1600,
+     "h": 70,
+     "color": "#d92616",
+     "z": 5
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "text": "3 October 1990",
+     "x": 100,
+     "y": 250,
+     "w": 1400,
+     "h": 240,
+     "size": 230,
+     "align": "center",
+     "style": "head",
+     "z": 3
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "text": "Germany is one country again",
+     "x": 300,
+     "y": 520,
+     "w": 1000,
+     "h": 70,
+     "size": 52,
+     "align": "center",
+     "color": "#111111",
+     "box": "#f7f1e3",
+     "z": 4
+    },
+    {
+     "id": "people",
+     "type": "art",
+     "art": "crowd",
+     "x": 0,
+     "y": 600,
+     "w": 1600,
+     "h": 300,
+     "color": "#111111",
+     "enter": "slide",
+     "from": "down",
+     "z": 5
+    }
+   ]
+  },
+  {
+   "bg": "#f7f1e3",
+   "notes": "Leave the question with the room. A border opened in one night; closing the economic gap has taken far longer. Ask: what does it take to make one country?",
+   "layers": [
+    {
+     "id": "blockA",
+     "type": "shape",
+     "x": 0,
+     "y": 0,
+     "w": 230,
+     "h": 230,
+     "color": "#111111"
+    },
+    {
+     "id": "blockB",
+     "type": "shape",
+     "x": 1370,
+     "y": 670,
+     "w": 230,
+     "h": 230,
+     "color": "#d92616"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "text": "One night opened the border.",
+     "x": 100,
+     "y": 290,
+     "w": 1400,
+     "h": 120,
+     "size": 100,
+     "align": "center",
+     "style": "head",
+     "color": "#111111"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "text": "How long does it take to make one country?",
+     "x": 200,
+     "y": 480,
+     "w": 1200,
+     "h": 70,
+     "size": 48,
+     "align": "center",
+     "color": "#d92616",
+     "style": "serif"
+    }
+   ]
+  }
+ ],
+ "theme": {
+  "name": "signal"
+ }
+}

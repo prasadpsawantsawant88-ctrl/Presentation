@@ -1,0 +1,404 @@
+{
+ "title": "From question to answer",
+ "theme": {
+  "name": "noir"
+ },
+ "scenes": [
+  {
+   "bg": {
+    "type": "spot",
+    "colors": [
+     "#2a2f3d",
+     "$bg"
+    ],
+    "at": "70% 45%"
+   },
+   "notes": "This is a fictional app, used to show how to walk through a real one.",
+   "layers": [
+    {
+     "id": "kick",
+     "type": "text",
+     "x": 100,
+     "y": 200,
+     "w": 800,
+     "h": 60,
+     "text": "A product walkthrough",
+     "size": 38,
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 290,
+     "w": 800,
+     "h": 440,
+     "text": "Ask. See.\nDecide.",
+     "size": 200,
+     "style": "head",
+     "enter": "letters",
+     "z": 1
+    },
+    {
+     "id": "ph",
+     "type": "frame",
+     "x": 1060,
+     "y": 90,
+     "w": 400,
+     "h": 740,
+     "frame": "phone",
+     "art": "dots",
+     "artColor": "#e5a823",
+     "fill": "#161a24",
+     "z": 2
+    }
+   ],
+   "auto": 3.5
+  },
+  {
+   "bg": "$bg",
+   "notes": "Start with the person and the deadline, not the features.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 900,
+     "h": 120,
+     "text": "Meet the user",
+     "size": 100,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "q",
+     "type": "text",
+     "x": 100,
+     "y": 300,
+     "w": 900,
+     "h": 150,
+     "text": "A store manager has five minutes\nto decide what to reorder.",
+     "size": 46,
+     "z": 1
+    },
+    {
+     "id": "u",
+     "type": "icon",
+     "x": 150,
+     "y": 520,
+     "w": 240,
+     "h": 240,
+     "icon": "user",
+     "z": 2
+    },
+    {
+     "id": "ph",
+     "type": "frame",
+     "x": 1100,
+     "y": 120,
+     "w": 370,
+     "h": 680,
+     "frame": "phone",
+     "fill": "#161a24",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Replace this screen with a real screenshot. Never present a mock-up as your product.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 900,
+     "h": 120,
+     "text": "1. Ask in plain words",
+     "size": 86,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "ph",
+     "type": "frame",
+     "x": 900,
+     "y": 60,
+     "w": 420,
+     "h": 780,
+     "frame": "phone",
+     "fill": "#161a24",
+     "z": 1
+    },
+    {
+     "id": "typed",
+     "type": "text",
+     "x": 935,
+     "y": 200,
+     "w": 350,
+     "h": 120,
+     "text": "Which items will run out\nbefore Friday?",
+     "size": 30,
+     "box": "$accent",
+     "color": "#111",
+     "enter": "pop",
+     "z": 2
+    },
+    {
+     "id": "why",
+     "type": "text",
+     "x": 100,
+     "y": 320,
+     "w": 700,
+     "h": 60,
+     "text": "No menus and no filters to learn.",
+     "size": 38,
+     "color": "$muted",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Point at the top bar and pause.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 900,
+     "h": 120,
+     "text": "2. See the answer",
+     "size": 86,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "ph",
+     "type": "frame",
+     "x": 620,
+     "y": 230,
+     "w": 880,
+     "h": 560,
+     "frame": "window",
+     "fill": "#ffffff",
+     "z": 1
+    },
+    {
+     "id": "chart",
+     "type": "chart",
+     "x": 660,
+     "y": 300,
+     "w": 800,
+     "h": 450,
+     "kind": "hbar",
+     "values": [
+      2,
+      3,
+      6
+     ],
+     "labels": [
+      "Milk",
+      "Bread",
+      "Eggs"
+     ],
+     "display": [
+      "2 days",
+      "3 days",
+      "6 days"
+     ],
+     "highlight": 0,
+     "ink": "#111111",
+     "z": 2
+    },
+    {
+     "id": "why",
+     "type": "text",
+     "x": 100,
+     "y": 320,
+     "w": 460,
+     "h": 130,
+     "text": "The soonest risk\nis on top.",
+     "size": 38,
+     "color": "$muted",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Show the audit trail if your product has one.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 900,
+     "h": 120,
+     "text": "3. Act on it",
+     "size": 86,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "ph",
+     "type": "frame",
+     "x": 620,
+     "y": 230,
+     "w": 880,
+     "h": 560,
+     "frame": "window",
+     "fill": "#ffffff",
+     "z": 1
+    },
+    {
+     "id": "ok",
+     "type": "text",
+     "x": 720,
+     "y": 440,
+     "w": 680,
+     "h": 90,
+     "text": "Order placed: Milk, 40 units",
+     "size": 44,
+     "align": "center",
+     "box": "$accent",
+     "color": "#111",
+     "enter": "pop",
+     "z": 2
+    },
+    {
+     "id": "tick",
+     "type": "icon",
+     "x": 1000,
+     "y": 570,
+     "w": 120,
+     "h": 120,
+     "icon": "check",
+     "color": "#1b7f4b",
+     "z": 3
+    },
+    {
+     "id": "why",
+     "type": "text",
+     "x": 100,
+     "y": 320,
+     "w": 460,
+     "h": 200,
+     "text": "One tap, with a\nrecord of who\napproved it.",
+     "size": 38,
+     "color": "$muted",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Saying the limits first makes the rest believable.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 1400,
+     "h": 120,
+     "text": "What it cannot do yet",
+     "size": 90,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "w",
+     "type": "icon",
+     "x": 700,
+     "y": 260,
+     "w": 200,
+     "h": 200,
+     "icon": "warning",
+     "color": "$accent2",
+     "z": 1
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 300,
+     "y": 520,
+     "w": 1000,
+     "h": 220,
+     "text": "No supplier lead times\nNo seasonal forecasting\nNo offline mode",
+     "size": 46,
+     "align": "center",
+     "z": 2
+    }
+   ],
+   "transition": {
+    "type": "wipe"
+   }
+  },
+  {
+   "bg": "$bg",
+   "notes": "State what is a target and what is measured.",
+   "layers": [
+    {
+     "id": "ph",
+     "type": "frame",
+     "x": 600,
+     "y": 60,
+     "w": 400,
+     "h": 740,
+     "frame": "phone",
+     "art": "dots",
+     "artColor": "#e5a823",
+     "fill": "#161a24",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 40,
+     "y": 300,
+     "w": 540,
+     "h": 260,
+     "text": "Five minutes",
+     "size": 120,
+     "style": "head",
+     "align": "center",
+     "z": 1
+    },
+    {
+     "id": "title2",
+     "type": "text",
+     "x": 1020,
+     "y": 300,
+     "w": 540,
+     "h": 260,
+     "text": "to thirty\nseconds",
+     "size": 120,
+     "style": "head",
+     "align": "center",
+     "color": "$accent",
+     "z": 2
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 400,
+     "y": 830,
+     "w": 800,
+     "h": 40,
+     "text": "Target for the pilot, not yet measured",
+     "size": 28,
+     "align": "center",
+     "color": "$muted",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

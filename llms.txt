@@ -1,0 +1,41 @@
+# Cinematic presentation kit
+
+> Give an assistant this repository and a topic; it returns an offline HTML presentation with Morph transitions.
+
+## Read first
+- [AGENTS.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/AGENTS.md)
+- [workflow/1-intake.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/1-intake.md)
+- [engine/README.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/engine/README.md)
+- [templates/README.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/README.md)
+
+## Workflow
+- [workflow/2-sources.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/2-sources.md)
+- [workflow/3-direction.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/3-direction.md)
+- [workflow/4-storyboard.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/4-storyboard.md)
+- [workflow/5-build.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/5-build.md)
+- [workflow/6-review.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/6-review.md)
+- [workflow/7-handover.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/workflow/7-handover.md)
+
+## Guides
+- [guides/story.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/story.md)
+- [guides/design.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/design.md)
+- [guides/motion.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/motion.md)
+- [guides/writing.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/writing.md)
+- [guides/data.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/data.md)
+- [guides/images.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/images.md)
+- [guides/delivery.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/delivery.md)
+- [guides/troubleshooting.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/troubleshooting.md)
+
+## Templates
+- [templates/business-case.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/business-case.json)
+- [templates/class-lesson.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/class-lesson.json)
+- [templates/history.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/history.json)
+- [templates/layout-gallery.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/layout-gallery.json)
+- [templates/pitch.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/pitch.json)
+- [templates/product-demo.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/product-demo.json)
+- [templates/project-report.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/project-report.json)
+- [templates/research.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/research.json)
+
+## Files the user downloads
+- [engine.html](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/engine/engine.html)
+- [PROMPT.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/PROMPT.md)

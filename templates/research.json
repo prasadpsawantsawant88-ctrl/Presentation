@@ -1,0 +1,367 @@
+{
+ "title": "What the survey can tell us",
+ "theme": {
+  "name": "lab"
+ },
+ "scenes": [
+  {
+   "bg": "$bg",
+   "notes": "One question, one survey, and what it cannot prove.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 220,
+     "w": 1100,
+     "h": 340,
+     "text": "Does flexible\nwork keep people?",
+     "size": 140,
+     "style": "head",
+     "enter": "letters",
+     "z": 0
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 106,
+     "y": 610,
+     "w": 1000,
+     "h": 60,
+     "text": "An illustrative research talk. All numbers are made up.",
+     "size": 36,
+     "color": "$muted",
+     "z": 1
+    },
+    {
+     "id": "m",
+     "type": "icon",
+     "x": 1200,
+     "y": 250,
+     "w": 300,
+     "h": 300,
+     "icon": "search",
+     "color": "$accent",
+     "z": 2
+    }
+   ],
+   "auto": 3.5
+  },
+  {
+   "bg": "$bg",
+   "notes": "Say the response rate early.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 1400,
+     "h": 120,
+     "text": "Who answered",
+     "size": 100,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "n",
+     "type": "text",
+     "x": 100,
+     "y": 260,
+     "w": 900,
+     "h": 300,
+     "text": "1,240",
+     "size": 280,
+     "style": "head",
+     "color": "$accent",
+     "count": true,
+     "z": 1
+    },
+    {
+     "id": "nl",
+     "type": "text",
+     "x": 110,
+     "y": 580,
+     "w": 900,
+     "h": 60,
+     "text": "employees across three offices",
+     "size": 40,
+     "z": 2
+    },
+    {
+     "id": "lim",
+     "type": "text",
+     "x": 110,
+     "y": 700,
+     "w": 1000,
+     "h": 110,
+     "text": "Response rate 41%. Volunteers may differ\nfrom those who did not reply.",
+     "size": 32,
+     "color": "$muted",
+     "z": 3
+    },
+    {
+     "id": "m",
+     "type": "icon",
+     "x": 1150,
+     "y": 280,
+     "w": 320,
+     "h": 320,
+     "icon": "users",
+     "color": "$accent",
+     "z": 4
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Read the three bars aloud.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "Intent to stay, by work pattern",
+     "size": 84,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "chart",
+     "type": "chart",
+     "x": 150,
+     "y": 240,
+     "w": 1300,
+     "h": 560,
+     "values": [
+      54,
+      68,
+      73
+     ],
+     "labels": [
+      "Office only",
+      "Hybrid",
+      "Remote"
+     ],
+     "display": [
+      "54%",
+      "68%",
+      "73%"
+     ],
+     "highlight": 2,
+     "color": "#aab4c3",
+     "z": 1
+    },
+    {
+     "id": "m",
+     "type": "icon",
+     "x": 1450,
+     "y": 50,
+     "w": 100,
+     "h": 100,
+     "icon": "search",
+     "color": "$accent",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "This is the honest complication.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "But tenure matters too",
+     "size": 84,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "chart",
+     "type": "chart",
+     "x": 100,
+     "y": 240,
+     "w": 900,
+     "h": 560,
+     "kind": "line",
+     "values": [
+      48,
+      57,
+      66,
+      74
+     ],
+     "labels": [
+      "<1 yr",
+      "1–3",
+      "3–5",
+      "5+"
+     ],
+     "display": [
+      "48%",
+      "57%",
+      "66%",
+      "74%"
+     ],
+     "min": 30,
+     "max": 90,
+     "highlight": 3,
+     "color": "$accent2",
+     "z": 1
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 1080,
+     "y": 340,
+     "w": 440,
+     "h": 260,
+     "text": "Longer-tenured staff are\nalso more often remote,\nso the earlier gap mixes\ntwo effects.",
+     "size": 34,
+     "z": 2
+    }
+   ],
+   "transition": {
+    "type": "wipe"
+   }
+  },
+  {
+   "bg": "$bg",
+   "notes": "Separate the finding from the claim people will want to make.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "What we can say",
+     "size": 100,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "l",
+     "type": "shape",
+     "x": 100,
+     "y": 270,
+     "w": 660,
+     "h": 520,
+     "color": "$paper",
+     "radius": 16,
+     "z": 1
+    },
+    {
+     "id": "r",
+     "type": "shape",
+     "x": 840,
+     "y": 270,
+     "w": 660,
+     "h": 520,
+     "color": "#fdebe5",
+     "radius": 16,
+     "z": 2
+    },
+    {
+     "id": "lh",
+     "type": "text",
+     "x": 140,
+     "y": 310,
+     "w": 580,
+     "h": 80,
+     "text": "Supported",
+     "size": 60,
+     "style": "head",
+     "color": "$accent",
+     "z": 3
+    },
+    {
+     "id": "rh",
+     "type": "text",
+     "x": 880,
+     "y": 310,
+     "w": 580,
+     "h": 80,
+     "text": "Not supported",
+     "size": 60,
+     "style": "head",
+     "color": "$accent2",
+     "z": 4
+    },
+    {
+     "id": "lt",
+     "type": "text",
+     "x": 140,
+     "y": 440,
+     "w": 580,
+     "h": 300,
+     "text": "Remote staff report higher\nintent to stay.\n\nThe gap is visible in all\nthree offices.",
+     "size": 34,
+     "z": 5
+    },
+    {
+     "id": "rt",
+     "type": "text",
+     "x": 880,
+     "y": 440,
+     "w": 580,
+     "h": 300,
+     "text": "Remote work causes people\nto stay.\n\nThe result holds for those\nwho did not answer.",
+     "size": 34,
+     "z": 6
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Close with the study that would settle it.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 180,
+     "w": 1400,
+     "h": 140,
+     "text": "Next step",
+     "size": 130,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 200,
+     "y": 420,
+     "w": 1200,
+     "h": 150,
+     "text": "Track the same teams for twelve months\nand compare actual exits, not intentions.",
+     "size": 48,
+     "align": "center",
+     "z": 1
+    },
+    {
+     "id": "m",
+     "type": "icon",
+     "x": 730,
+     "y": 620,
+     "w": 140,
+     "h": 140,
+     "icon": "clock",
+     "color": "$accent",
+     "z": 2
+    }
+   ]
+  }
+ ]
+}
