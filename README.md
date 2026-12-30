@@ -8,6 +8,18 @@ Give an assistant a topic and optional source files. It chooses between a reusab
 
 The default cover takes its cue from a single business book. In **Crossing Zero**, the title word ZERO moves onto the chart axis as a loss becomes a gain. The live typography remains editable. Open **examples/Signed-Chart.html** in the extracted ZIP or load [the JSON](templates/signed-chart.json) in the engine.
 
+## Three cinematic examples
+
+Extract the ZIP and open a file in **examples**. Each talk has seven scenes, an automatic opening, speaker notes and reversible camera moves. Use arrows after the opening. The case and app are fictional. The classroom example uses a probability model.
+
+| Play offline | What to watch | Edit |
+|---|---|---|
+| The-Cherry-Effect.html | Two cherries become sales bars. Follow 20 new flavour sales to find the five that actually grew volume. | [MBA case](templates/cherry-effect.json) |
+| Ticket-42.html | A paper ticket moves into a kitchen monitor. A moving clock shows when to start cooking for a 12:30 pickup. | [Product demo](templates/ticket-42.json) |
+| Five-Minutes.html | A café clock becomes a probability question. Compare waiting five minutes with waiting ten. | [Classroom lesson](templates/five-minutes.json) |
+
+To request a similar talk, give your topic or name a specific example. See the [full template index](templates/README.md).
+
 ## Start a talk
 
 Upload the ZIP to an assistant that can open archives and send your topic. If the assistant needs a starting instruction, use this.

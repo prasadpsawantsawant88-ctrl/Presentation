@@ -5,6 +5,9 @@ Borrow structure, coordinates and transitions. Replace all words, numbers and th
 
 | File | For |
 |---|---|
+| [cherry-effect.json](cherry-effect.json) | MBA launch case. Two cherries become sales bars. Separate switching from incremental demand, then decide. |
+| [ticket-42.json](ticket-42.json) | App journey. Follow a pickup ticket into a kitchen display, then move along a timed workflow. |
+| [five-minutes.json](five-minutes.json) | Quantitative lesson. Move a clock, pull out to a window, then zoom into a probability comparison. |
 | signed-chart.json | signed bars, change over time and re-ranking |
 | business-case.json | decisions with numbers and options |
 | class-lesson.json | teaching one concept |

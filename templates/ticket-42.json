@@ -1,0 +1,1963 @@
+{
+ "title": "Ticket 42",
+ "theme": {
+  "name": "blueprint"
+ },
+ "cover": "book",
+ "scenes": [
+  {
+   "bg": "#2746dc",
+   "notes": "This is a fictional restaurant prototype. Trace one order through a proposed workflow. All interfaces are schematic.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "disc",
+     "type": "shape",
+     "x": 784,
+     "y": 45,
+     "w": 766,
+     "h": 766,
+     "color": "#ffbc33",
+     "shape": "circle"
+    },
+    {
+     "id": "paper",
+     "type": "shape",
+     "x": 922,
+     "y": 114,
+     "w": 500,
+     "h": 655,
+     "color": "#fff2cf",
+     "shadow": true
+    },
+    {
+     "id": "shop",
+     "type": "text",
+     "x": 922,
+     "y": 169,
+     "w": 500,
+     "h": 46,
+     "text": "COUNTER   /   PICKUP",
+     "color": "#0b1844",
+     "size": 35,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "no",
+     "type": "text",
+     "x": 922,
+     "y": 246,
+     "w": 500,
+     "h": 238,
+     "text": "042",
+     "color": "#0b1844",
+     "size": 224,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "divider",
+     "type": "shape",
+     "x": 967,
+     "y": 506,
+     "w": 410,
+     "h": 4,
+     "color": "#0b1844"
+    },
+    {
+     "id": "meal",
+     "type": "text",
+     "x": 922,
+     "y": 546,
+     "w": 500,
+     "h": 60,
+     "text": "1 × Masala dosa",
+     "color": "#0b1844",
+     "size": 42,
+     "align": "center"
+    },
+    {
+     "id": "bar0",
+     "type": "shape",
+     "x": 970,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar1",
+     "type": "shape",
+     "x": 982,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar2",
+     "type": "shape",
+     "x": 994,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar3",
+     "type": "shape",
+     "x": 1006,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar4",
+     "type": "shape",
+     "x": 1018,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar5",
+     "type": "shape",
+     "x": 1030,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar6",
+     "type": "shape",
+     "x": 1042,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar7",
+     "type": "shape",
+     "x": 1054,
+     "y": 643,
+     "w": 7,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar8",
+     "type": "shape",
+     "x": 1066,
+     "y": 643,
+     "w": 5,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar9",
+     "type": "shape",
+     "x": 1078,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar10",
+     "type": "shape",
+     "x": 1090,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar11",
+     "type": "shape",
+     "x": 1102,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar12",
+     "type": "shape",
+     "x": 1114,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar13",
+     "type": "shape",
+     "x": 1126,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar14",
+     "type": "shape",
+     "x": 1138,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar15",
+     "type": "shape",
+     "x": 1150,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar16",
+     "type": "shape",
+     "x": 1162,
+     "y": 643,
+     "w": 7,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar17",
+     "type": "shape",
+     "x": 1174,
+     "y": 643,
+     "w": 5,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar18",
+     "type": "shape",
+     "x": 1186,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar19",
+     "type": "shape",
+     "x": 1198,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar20",
+     "type": "shape",
+     "x": 1210,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar21",
+     "type": "shape",
+     "x": 1222,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar22",
+     "type": "shape",
+     "x": 1234,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar23",
+     "type": "shape",
+     "x": 1246,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar24",
+     "type": "shape",
+     "x": 1258,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar25",
+     "type": "shape",
+     "x": 1270,
+     "y": 643,
+     "w": 7,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar26",
+     "type": "shape",
+     "x": 1282,
+     "y": 643,
+     "w": 5,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar27",
+     "type": "shape",
+     "x": 1294,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar28",
+     "type": "shape",
+     "x": 1306,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar29",
+     "type": "shape",
+     "x": 1318,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar30",
+     "type": "shape",
+     "x": 1330,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar31",
+     "type": "shape",
+     "x": 1342,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar32",
+     "type": "shape",
+     "x": 1354,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar33",
+     "type": "shape",
+     "x": 1366,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "cut0",
+     "type": "shape",
+     "x": 930,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut1",
+     "type": "shape",
+     "x": 980,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut2",
+     "type": "shape",
+     "x": 1030,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut3",
+     "type": "shape",
+     "x": 1080,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut4",
+     "type": "shape",
+     "x": 1130,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut5",
+     "type": "shape",
+     "x": 1180,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut6",
+     "type": "shape",
+     "x": 1230,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut7",
+     "type": "shape",
+     "x": 1280,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut8",
+     "type": "shape",
+     "x": 1330,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut9",
+     "type": "shape",
+     "x": 1380,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 78,
+     "y": 119,
+     "w": 696,
+     "h": 465,
+     "text": "TICKET\n42",
+     "color": "#fff2cf",
+     "size": 223,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 90,
+     "y": 673,
+     "w": 690,
+     "h": 56,
+     "text": "A restaurant app walkthrough",
+     "color": "#fff2cf",
+     "size": 39,
+     "align": "left"
+    },
+    {
+     "id": "tag",
+     "type": "text",
+     "x": 90,
+     "y": 758,
+     "w": 632,
+     "h": 42,
+     "text": "FICTIONAL PROTOTYPE",
+     "color": "#ffbc33",
+     "size": 27,
+     "align": "left"
+    }
+   ],
+   "auto": 3
+  },
+  {
+   "bg": "#2746dc",
+   "notes": "At 12:20 a guest selects a 12:30 pickup. The receipt preserves the order number and the item.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "paper",
+     "type": "shape",
+     "x": 138,
+     "y": 166,
+     "w": 430,
+     "h": 563,
+     "color": "#fff2cf",
+     "shadow": true
+    },
+    {
+     "id": "shop",
+     "type": "text",
+     "x": 138,
+     "y": 213,
+     "w": 430,
+     "h": 41,
+     "text": "COUNTER   /   PICKUP",
+     "color": "#0b1844",
+     "size": 30,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "no",
+     "type": "text",
+     "x": 138,
+     "y": 280,
+     "w": 430,
+     "h": 207,
+     "text": "042",
+     "color": "#0b1844",
+     "size": 193,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "divider",
+     "type": "shape",
+     "x": 177,
+     "y": 503,
+     "w": 353,
+     "h": 3,
+     "color": "#0b1844"
+    },
+    {
+     "id": "meal",
+     "type": "text",
+     "x": 138,
+     "y": 538,
+     "w": 430,
+     "h": 52,
+     "text": "1 × Masala dosa",
+     "color": "#0b1844",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "bar0",
+     "type": "shape",
+     "x": 179,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar1",
+     "type": "shape",
+     "x": 190,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar2",
+     "type": "shape",
+     "x": 200,
+     "y": 621,
+     "w": 7,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar3",
+     "type": "shape",
+     "x": 210,
+     "y": 621,
+     "w": 5,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar4",
+     "type": "shape",
+     "x": 221,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar5",
+     "type": "shape",
+     "x": 231,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar6",
+     "type": "shape",
+     "x": 241,
+     "y": 621,
+     "w": 8,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar7",
+     "type": "shape",
+     "x": 252,
+     "y": 621,
+     "w": 6,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar8",
+     "type": "shape",
+     "x": 262,
+     "y": 621,
+     "w": 4,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar9",
+     "type": "shape",
+     "x": 272,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar10",
+     "type": "shape",
+     "x": 282,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar11",
+     "type": "shape",
+     "x": 293,
+     "y": 621,
+     "w": 7,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar12",
+     "type": "shape",
+     "x": 303,
+     "y": 621,
+     "w": 5,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar13",
+     "type": "shape",
+     "x": 313,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar14",
+     "type": "shape",
+     "x": 324,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar15",
+     "type": "shape",
+     "x": 334,
+     "y": 621,
+     "w": 8,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar16",
+     "type": "shape",
+     "x": 344,
+     "y": 621,
+     "w": 6,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar17",
+     "type": "shape",
+     "x": 355,
+     "y": 621,
+     "w": 4,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar18",
+     "type": "shape",
+     "x": 365,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar19",
+     "type": "shape",
+     "x": 375,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar20",
+     "type": "shape",
+     "x": 386,
+     "y": 621,
+     "w": 7,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar21",
+     "type": "shape",
+     "x": 396,
+     "y": 621,
+     "w": 5,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar22",
+     "type": "shape",
+     "x": 406,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar23",
+     "type": "shape",
+     "x": 417,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar24",
+     "type": "shape",
+     "x": 427,
+     "y": 621,
+     "w": 8,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar25",
+     "type": "shape",
+     "x": 437,
+     "y": 621,
+     "w": 6,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar26",
+     "type": "shape",
+     "x": 448,
+     "y": 621,
+     "w": 4,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar27",
+     "type": "shape",
+     "x": 458,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar28",
+     "type": "shape",
+     "x": 468,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar29",
+     "type": "shape",
+     "x": 479,
+     "y": 621,
+     "w": 7,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar30",
+     "type": "shape",
+     "x": 489,
+     "y": 621,
+     "w": 5,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar31",
+     "type": "shape",
+     "x": 499,
+     "y": 621,
+     "w": 3,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar32",
+     "type": "shape",
+     "x": 510,
+     "y": 621,
+     "w": 9,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar33",
+     "type": "shape",
+     "x": 520,
+     "y": 621,
+     "w": 8,
+     "h": 56,
+     "color": "#0b1844"
+    },
+    {
+     "id": "cut0",
+     "type": "shape",
+     "x": 145,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut1",
+     "type": "shape",
+     "x": 188,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut2",
+     "type": "shape",
+     "x": 231,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut3",
+     "type": "shape",
+     "x": 274,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut4",
+     "type": "shape",
+     "x": 317,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut5",
+     "type": "shape",
+     "x": 360,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut6",
+     "type": "shape",
+     "x": 403,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut7",
+     "type": "shape",
+     "x": 446,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut8",
+     "type": "shape",
+     "x": 489,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut9",
+     "type": "shape",
+     "x": 532,
+     "y": 152,
+     "w": 28,
+     "h": 28,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 733,
+     "y": 197,
+     "w": 792,
+     "h": 279,
+     "text": "PICKUP AT\n12:30",
+     "color": "#fff2cf",
+     "size": 132,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 733,
+     "y": 523,
+     "w": 792,
+     "h": 97,
+     "text": "The guest orders at 12:20.\nShould the kitchen start now?",
+     "color": "#fff2cf",
+     "size": 37,
+     "align": "left"
+    }
+   ],
+   "auto": 4.5
+  },
+  {
+   "bg": "#0b1844",
+   "notes": "The kitchen can see the same request. Use the promised pickup time and estimated cooking time to schedule the start.",
+   "transition": "pullout",
+   "layers": [
+    {
+     "id": "lens",
+     "type": "frame",
+     "x": 75,
+     "y": 221,
+     "w": 785,
+     "h": 518,
+     "frame": "monitor",
+     "shows": "previous"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 910,
+     "y": 196,
+     "w": 627,
+     "h": 200,
+     "text": "SIX MINUTES\nTO COOK",
+     "color": "#fff2cf",
+     "size": 93,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 910,
+     "y": 444,
+     "w": 627,
+     "h": 141,
+     "text": "The kitchen needs six minutes.\nStarting now would leave the\ndosa waiting for four.",
+     "color": "#fff2cf",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#0b1844",
+   "notes": "At 12:20 the ticket joins a scheduled queue. The guest still sees a confirmed order.",
+   "transition": {
+    "type": "dive",
+    "into": "lens"
+   },
+   "layers": [
+    {
+     "id": "rail",
+     "type": "shape",
+     "x": 182,
+     "y": 521,
+     "w": 1236,
+     "h": 9,
+     "color": "#fff2cf"
+    },
+    {
+     "id": "point0",
+     "type": "shape",
+     "x": 165,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "point1",
+     "type": "shape",
+     "x": 659,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "point2",
+     "type": "shape",
+     "x": 1401,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "disc",
+     "type": "shape",
+     "x": 128,
+     "y": 471,
+     "w": 108,
+     "h": 108,
+     "color": "#ffbc33",
+     "shape": "circle"
+    },
+    {
+     "id": "timer",
+     "type": "icon",
+     "x": 148,
+     "y": 491,
+     "w": 68,
+     "h": 68,
+     "icon": "clock",
+     "color": "#0b1844"
+    },
+    {
+     "id": "time0",
+     "type": "text",
+     "x": 53,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:20",
+     "color": "#ffbc33",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "time1",
+     "type": "text",
+     "x": 547,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:24",
+     "color": "#fff2cf",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "time2",
+     "type": "text",
+     "x": 1289,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:30",
+     "color": "#fff2cf",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 75,
+     "y": 110,
+     "w": 1450,
+     "h": 156,
+     "text": "HOLD THE ORDER",
+     "color": "#fff2cf",
+     "size": 143,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 90,
+     "y": 331,
+     "w": 1420,
+     "h": 56,
+     "text": "The guest has ten minutes until pickup.",
+     "color": "#fff2cf",
+     "size": 39,
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "bg": "#0b1844",
+   "notes": "Subtract six minutes from 12:30. At 12:24 the kitchen starts the order. A real rollout must account for capacity and variable cooking times.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "rail",
+     "type": "shape",
+     "x": 182,
+     "y": 521,
+     "w": 1236,
+     "h": 9,
+     "color": "#fff2cf"
+    },
+    {
+     "id": "point0",
+     "type": "shape",
+     "x": 165,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "point1",
+     "type": "shape",
+     "x": 659,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "point2",
+     "type": "shape",
+     "x": 1401,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "disc",
+     "type": "shape",
+     "x": 622,
+     "y": 471,
+     "w": 108,
+     "h": 108,
+     "color": "#ffbc33",
+     "shape": "circle"
+    },
+    {
+     "id": "timer",
+     "type": "icon",
+     "x": 642,
+     "y": 491,
+     "w": 68,
+     "h": 68,
+     "icon": "clock",
+     "color": "#0b1844"
+    },
+    {
+     "id": "time0",
+     "type": "text",
+     "x": 53,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:20",
+     "color": "#fff2cf",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "time1",
+     "type": "text",
+     "x": 547,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:24",
+     "color": "#ffbc33",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "time2",
+     "type": "text",
+     "x": 1289,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:30",
+     "color": "#fff2cf",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 75,
+     "y": 110,
+     "w": 1450,
+     "h": 156,
+     "text": "START COOKING",
+     "color": "#fff2cf",
+     "size": 143,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 90,
+     "y": 331,
+     "w": 1420,
+     "h": 56,
+     "text": "The kitchen sees ticket 042 at the top of its queue.",
+     "color": "#fff2cf",
+     "size": 39,
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "bg": "#0b1844",
+   "notes": "At 12:30 the kitchen confirms readiness. The prototype should send a notification only after staff confirm the food is ready.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "rail",
+     "type": "shape",
+     "x": 182,
+     "y": 521,
+     "w": 1236,
+     "h": 9,
+     "color": "#fff2cf"
+    },
+    {
+     "id": "point0",
+     "type": "shape",
+     "x": 165,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "point1",
+     "type": "shape",
+     "x": 659,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "point2",
+     "type": "shape",
+     "x": 1401,
+     "y": 508,
+     "w": 34,
+     "h": 34,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "disc",
+     "type": "shape",
+     "x": 1364,
+     "y": 471,
+     "w": 108,
+     "h": 108,
+     "color": "#ffbc33",
+     "shape": "circle"
+    },
+    {
+     "id": "timer",
+     "type": "icon",
+     "x": 1384,
+     "y": 491,
+     "w": 68,
+     "h": 68,
+     "icon": "clock",
+     "color": "#0b1844"
+    },
+    {
+     "id": "time0",
+     "type": "text",
+     "x": 53,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:20",
+     "color": "#fff2cf",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "time1",
+     "type": "text",
+     "x": 547,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:24",
+     "color": "#fff2cf",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "time2",
+     "type": "text",
+     "x": 1289,
+     "y": 640,
+     "w": 258,
+     "h": 71,
+     "text": "12:30",
+     "color": "#ffbc33",
+     "size": 60,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 75,
+     "y": 110,
+     "w": 1450,
+     "h": 156,
+     "text": "READY FOR PICKUP",
+     "color": "#fff2cf",
+     "size": 143,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 90,
+     "y": 331,
+     "w": 1420,
+     "h": 56,
+     "text": "Staff mark the order ready and the guest gets a notification.",
+     "color": "#fff2cf",
+     "size": 39,
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "bg": "#2746dc",
+   "notes": "Ask a shift lead to pilot this flow for one lunch service. Compare time from ready to collected and late pickups with a similar service before the pilot.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "disc",
+     "type": "shape",
+     "x": 784,
+     "y": 45,
+     "w": 766,
+     "h": 766,
+     "color": "#ffbc33",
+     "shape": "circle"
+    },
+    {
+     "id": "paper",
+     "type": "shape",
+     "x": 922,
+     "y": 114,
+     "w": 500,
+     "h": 655,
+     "color": "#fff2cf",
+     "shadow": true
+    },
+    {
+     "id": "shop",
+     "type": "text",
+     "x": 922,
+     "y": 169,
+     "w": 500,
+     "h": 46,
+     "text": "COUNTER   /   PICKUP",
+     "color": "#0b1844",
+     "size": 35,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "no",
+     "type": "text",
+     "x": 922,
+     "y": 246,
+     "w": 500,
+     "h": 238,
+     "text": "042",
+     "color": "#0b1844",
+     "size": 224,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "divider",
+     "type": "shape",
+     "x": 967,
+     "y": 506,
+     "w": 410,
+     "h": 4,
+     "color": "#0b1844"
+    },
+    {
+     "id": "meal",
+     "type": "text",
+     "x": 922,
+     "y": 546,
+     "w": 500,
+     "h": 60,
+     "text": "1 × Masala dosa",
+     "color": "#0b1844",
+     "size": 42,
+     "align": "center"
+    },
+    {
+     "id": "bar0",
+     "type": "shape",
+     "x": 970,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar1",
+     "type": "shape",
+     "x": 982,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar2",
+     "type": "shape",
+     "x": 994,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar3",
+     "type": "shape",
+     "x": 1006,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar4",
+     "type": "shape",
+     "x": 1018,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar5",
+     "type": "shape",
+     "x": 1030,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar6",
+     "type": "shape",
+     "x": 1042,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar7",
+     "type": "shape",
+     "x": 1054,
+     "y": 643,
+     "w": 7,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar8",
+     "type": "shape",
+     "x": 1066,
+     "y": 643,
+     "w": 5,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar9",
+     "type": "shape",
+     "x": 1078,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar10",
+     "type": "shape",
+     "x": 1090,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar11",
+     "type": "shape",
+     "x": 1102,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar12",
+     "type": "shape",
+     "x": 1114,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar13",
+     "type": "shape",
+     "x": 1126,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar14",
+     "type": "shape",
+     "x": 1138,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar15",
+     "type": "shape",
+     "x": 1150,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar16",
+     "type": "shape",
+     "x": 1162,
+     "y": 643,
+     "w": 7,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar17",
+     "type": "shape",
+     "x": 1174,
+     "y": 643,
+     "w": 5,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar18",
+     "type": "shape",
+     "x": 1186,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar19",
+     "type": "shape",
+     "x": 1198,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar20",
+     "type": "shape",
+     "x": 1210,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar21",
+     "type": "shape",
+     "x": 1222,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar22",
+     "type": "shape",
+     "x": 1234,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar23",
+     "type": "shape",
+     "x": 1246,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar24",
+     "type": "shape",
+     "x": 1258,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar25",
+     "type": "shape",
+     "x": 1270,
+     "y": 643,
+     "w": 7,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar26",
+     "type": "shape",
+     "x": 1282,
+     "y": 643,
+     "w": 5,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar27",
+     "type": "shape",
+     "x": 1294,
+     "y": 643,
+     "w": 3,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar28",
+     "type": "shape",
+     "x": 1306,
+     "y": 643,
+     "w": 10,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar29",
+     "type": "shape",
+     "x": 1318,
+     "y": 643,
+     "w": 8,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar30",
+     "type": "shape",
+     "x": 1330,
+     "y": 643,
+     "w": 6,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar31",
+     "type": "shape",
+     "x": 1342,
+     "y": 643,
+     "w": 4,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar32",
+     "type": "shape",
+     "x": 1354,
+     "y": 643,
+     "w": 11,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "bar33",
+     "type": "shape",
+     "x": 1366,
+     "y": 643,
+     "w": 9,
+     "h": 65,
+     "color": "#0b1844"
+    },
+    {
+     "id": "cut0",
+     "type": "shape",
+     "x": 930,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut1",
+     "type": "shape",
+     "x": 980,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut2",
+     "type": "shape",
+     "x": 1030,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut3",
+     "type": "shape",
+     "x": 1080,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut4",
+     "type": "shape",
+     "x": 1130,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut5",
+     "type": "shape",
+     "x": 1180,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut6",
+     "type": "shape",
+     "x": 1230,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut7",
+     "type": "shape",
+     "x": 1280,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut8",
+     "type": "shape",
+     "x": 1330,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "cut9",
+     "type": "shape",
+     "x": 1380,
+     "y": 98,
+     "w": 32,
+     "h": 32,
+     "color": "#2746dc",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 85,
+     "y": 170,
+     "w": 736,
+     "h": 247,
+     "text": "TRY ONE\nLUNCH SHIFT",
+     "color": "#fff2cf",
+     "size": 116,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 85,
+     "y": 464,
+     "w": 736,
+     "h": 141,
+     "text": "Measure how long food waits after\nit’s ready. Check how many guests\nwait past the promised time.",
+     "color": "#fff2cf",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  }
+ ]
+}

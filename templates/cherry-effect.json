@@ -1,0 +1,1082 @@
+{
+ "title": "The Cherry Effect",
+ "theme": {
+  "name": "ivory"
+ },
+ "cover": "book",
+ "scenes": [
+  {
+   "bg": "#fff2cf",
+   "notes": "Ask the room whether a popular new flavour necessarily grows the business. All numbers in this case are fictional.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "stem1",
+     "type": "shape",
+     "x": 1110,
+     "y": 103,
+     "w": 20,
+     "h": 426,
+     "color": "#155437",
+     "r": 29
+    },
+    {
+     "id": "stem2",
+     "type": "shape",
+     "x": 1280,
+     "y": 114,
+     "w": 20,
+     "h": 328,
+     "color": "#155437",
+     "r": -17
+    },
+    {
+     "id": "leaf",
+     "type": "shape",
+     "x": 948,
+     "y": 91,
+     "w": 294,
+     "h": 96,
+     "color": "#155437",
+     "r": 12,
+     "radius": 48
+    },
+    {
+     "id": "classic",
+     "type": "shape",
+     "x": 836,
+     "y": 418,
+     "w": 364,
+     "h": 364,
+     "color": "#460b24",
+     "shape": "circle"
+    },
+    {
+     "id": "cherry",
+     "type": "shape",
+     "x": 1130,
+     "y": 324,
+     "w": 366,
+     "h": 366,
+     "color": "#ec2544",
+     "shape": "circle"
+    },
+    {
+     "id": "glint",
+     "type": "shape",
+     "x": 1200,
+     "y": 397,
+     "w": 53,
+     "h": 53,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "tag",
+     "type": "text",
+     "x": 88,
+     "y": 98,
+     "w": 700,
+     "h": 44,
+     "text": "MARKETING   /   A FICTIONAL CASE",
+     "color": "#155437",
+     "size": 29,
+     "align": "left"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 82,
+     "y": 207,
+     "w": 746,
+     "h": 320,
+     "text": "THE CHERRY\nEFFECT",
+     "color": "#460b24",
+     "size": 152,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 88,
+     "y": 629,
+     "w": 710,
+     "h": 54,
+     "text": "Did a new flavour grow cola sales?",
+     "color": "#460b24",
+     "size": 37,
+     "align": "left"
+    }
+   ],
+   "auto": 3
+  },
+  {
+   "bg": "#fff2cf",
+   "notes": "Assume the store would have sold 100 Classic cans a day without a launch. Keep the same store and period for the comparison.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "classic",
+     "type": "shape",
+     "x": 96,
+     "y": 235,
+     "w": 260,
+     "h": 400,
+     "color": "#460b24",
+     "radius": 6
+    },
+    {
+     "id": "cherry",
+     "type": "shape",
+     "x": 437,
+     "y": 635,
+     "w": 260,
+     "h": 0,
+     "color": "#ec2544",
+     "radius": 6
+    },
+    {
+     "id": "axis",
+     "type": "shape",
+     "x": 65,
+     "y": 635,
+     "w": 670,
+     "h": 5,
+     "color": "#460b24"
+    },
+    {
+     "id": "ca",
+     "type": "text",
+     "x": 96,
+     "y": 660,
+     "w": 260,
+     "h": 50,
+     "text": "Classic",
+     "color": "#460b24",
+     "size": 39,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "cb",
+     "type": "text",
+     "x": 437,
+     "y": 660,
+     "w": 260,
+     "h": 50,
+     "text": "Cherry",
+     "color": "#460b24",
+     "size": 39,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "a",
+     "type": "text",
+     "x": 96,
+     "y": 135,
+     "w": 260,
+     "h": 92,
+     "text": "100",
+     "color": "#460b24",
+     "size": 80,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "x": 437,
+     "y": 535,
+     "w": 260,
+     "h": 92,
+     "text": "0",
+     "color": "#ec2544",
+     "size": 80,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "unit",
+     "type": "text",
+     "x": 80,
+     "y": 69,
+     "w": 700,
+     "h": 43,
+     "text": "CANS PER STORE EACH DAY",
+     "color": "#460b24",
+     "size": 28,
+     "align": "left"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 851,
+     "y": 210,
+     "w": 650,
+     "h": 224,
+     "text": "BEFORE\nLAUNCH",
+     "color": "#460b24",
+     "size": 105,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 851,
+     "y": 482,
+     "w": 650,
+     "h": 97,
+     "text": "One store sells 100 cans of\nClassic on a typical day.",
+     "color": "#460b24",
+     "size": 37,
+     "align": "left"
+    }
+   ],
+   "auto": 4.5
+  },
+  {
+   "bg": "#fff2cf",
+   "notes": "Cherry sells twenty. Classic loses fifteen. Ask the audience what the store gained before revealing the next page.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "classic",
+     "type": "shape",
+     "x": 96,
+     "y": 295,
+     "w": 260,
+     "h": 340,
+     "color": "#460b24",
+     "radius": 6
+    },
+    {
+     "id": "cherry",
+     "type": "shape",
+     "x": 437,
+     "y": 555,
+     "w": 260,
+     "h": 80,
+     "color": "#ec2544",
+     "radius": 6
+    },
+    {
+     "id": "axis",
+     "type": "shape",
+     "x": 65,
+     "y": 635,
+     "w": 670,
+     "h": 5,
+     "color": "#460b24"
+    },
+    {
+     "id": "ca",
+     "type": "text",
+     "x": 96,
+     "y": 660,
+     "w": 260,
+     "h": 50,
+     "text": "Classic",
+     "color": "#460b24",
+     "size": 39,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "cb",
+     "type": "text",
+     "x": 437,
+     "y": 660,
+     "w": 260,
+     "h": 50,
+     "text": "Cherry",
+     "color": "#460b24",
+     "size": 39,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "a",
+     "type": "text",
+     "x": 96,
+     "y": 195,
+     "w": 260,
+     "h": 92,
+     "text": "85",
+     "color": "#460b24",
+     "size": 80,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "x": 437,
+     "y": 455,
+     "w": 260,
+     "h": 92,
+     "text": "20",
+     "color": "#ec2544",
+     "size": 80,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "unit",
+     "type": "text",
+     "x": 80,
+     "y": 69,
+     "w": 700,
+     "h": 43,
+     "text": "CANS PER STORE EACH DAY",
+     "color": "#460b24",
+     "size": 28,
+     "align": "left"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 851,
+     "y": 210,
+     "w": 650,
+     "h": 224,
+     "text": "20 CHERRY\nCANS SOLD",
+     "color": "#460b24",
+     "size": 105,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 851,
+     "y": 482,
+     "w": 650,
+     "h": 97,
+     "text": "Classic fell to 85 cans. How many\nextra cans did the store sell?",
+     "color": "#460b24",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#460b24",
+   "notes": "The two products now sell 105 cans combined. Compare that with our assumed baseline of 100.",
+   "transition": "pullout",
+   "layers": [
+    {
+     "id": "lens",
+     "type": "frame",
+     "x": 75,
+     "y": 222,
+     "w": 750,
+     "h": 535,
+     "frame": "billboard",
+     "shows": "previous"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 894,
+     "y": 175,
+     "w": 645,
+     "h": 210,
+     "text": "ONLY FIVE\nWERE EXTRA",
+     "color": "#fff2cf",
+     "size": 98,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 894,
+     "y": 433,
+     "w": 645,
+     "h": 141,
+     "text": "The store sold 105 cans in all.\nWhere did the other 15 Cherry\nsales come from?",
+     "color": "#fff2cf",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#460b24",
+   "notes": "Each circle represents one Cherry sale. Assume that every lost Classic sale switched to Cherry. A real test needs control stores.",
+   "transition": {
+    "type": "dive",
+    "into": "lens"
+   },
+   "layers": [
+    {
+     "id": "can0",
+     "type": "shape",
+     "x": 830,
+     "y": 170,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can1",
+     "type": "shape",
+     "x": 958,
+     "y": 170,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can2",
+     "type": "shape",
+     "x": 1086,
+     "y": 170,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can3",
+     "type": "shape",
+     "x": 1214,
+     "y": 170,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can4",
+     "type": "shape",
+     "x": 1342,
+     "y": 170,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can5",
+     "type": "shape",
+     "x": 830,
+     "y": 309,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can6",
+     "type": "shape",
+     "x": 958,
+     "y": 309,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can7",
+     "type": "shape",
+     "x": 1086,
+     "y": 309,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can8",
+     "type": "shape",
+     "x": 1214,
+     "y": 309,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can9",
+     "type": "shape",
+     "x": 1342,
+     "y": 309,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can10",
+     "type": "shape",
+     "x": 830,
+     "y": 448,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can11",
+     "type": "shape",
+     "x": 958,
+     "y": 448,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can12",
+     "type": "shape",
+     "x": 1086,
+     "y": 448,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can13",
+     "type": "shape",
+     "x": 1214,
+     "y": 448,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can14",
+     "type": "shape",
+     "x": 1342,
+     "y": 448,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can15",
+     "type": "shape",
+     "x": 830,
+     "y": 587,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can16",
+     "type": "shape",
+     "x": 958,
+     "y": 587,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can17",
+     "type": "shape",
+     "x": 1086,
+     "y": 587,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can18",
+     "type": "shape",
+     "x": 1214,
+     "y": 587,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can19",
+     "type": "shape",
+     "x": 1342,
+     "y": 587,
+     "w": 100,
+     "h": 100,
+     "color": "#ec2544",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 88,
+     "y": 210,
+     "w": 650,
+     "h": 224,
+     "text": "WHO\nSWITCHED?",
+     "color": "#fff2cf",
+     "size": 105,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 88,
+     "y": 482,
+     "w": 650,
+     "h": 141,
+     "text": "Assume the entire drop in Classic\ncame from shoppers choosing\nCherry instead.",
+     "color": "#fff2cf",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#460b24",
+   "notes": "Fifteen divided by twenty gives a 75% cannibalisation rate under the substitution assumption. The five yellow cans are new sales.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "can0",
+     "type": "shape",
+     "x": 830,
+     "y": 125,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can1",
+     "type": "shape",
+     "x": 958,
+     "y": 125,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can2",
+     "type": "shape",
+     "x": 1086,
+     "y": 125,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can3",
+     "type": "shape",
+     "x": 1214,
+     "y": 125,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can4",
+     "type": "shape",
+     "x": 1342,
+     "y": 125,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can5",
+     "type": "shape",
+     "x": 830,
+     "y": 264,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can6",
+     "type": "shape",
+     "x": 958,
+     "y": 264,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can7",
+     "type": "shape",
+     "x": 1086,
+     "y": 264,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can8",
+     "type": "shape",
+     "x": 1214,
+     "y": 264,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can9",
+     "type": "shape",
+     "x": 1342,
+     "y": 264,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can10",
+     "type": "shape",
+     "x": 830,
+     "y": 403,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can11",
+     "type": "shape",
+     "x": 958,
+     "y": 403,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can12",
+     "type": "shape",
+     "x": 1086,
+     "y": 403,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can13",
+     "type": "shape",
+     "x": 1214,
+     "y": 403,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can14",
+     "type": "shape",
+     "x": 1342,
+     "y": 403,
+     "w": 100,
+     "h": 100,
+     "color": "#fff2cf",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can15",
+     "type": "shape",
+     "x": 830,
+     "y": 632,
+     "w": 100,
+     "h": 100,
+     "color": "#ffbc33",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can16",
+     "type": "shape",
+     "x": 958,
+     "y": 632,
+     "w": 100,
+     "h": 100,
+     "color": "#ffbc33",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can17",
+     "type": "shape",
+     "x": 1086,
+     "y": 632,
+     "w": 100,
+     "h": 100,
+     "color": "#ffbc33",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can18",
+     "type": "shape",
+     "x": 1214,
+     "y": 632,
+     "w": 100,
+     "h": 100,
+     "color": "#ffbc33",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "can19",
+     "type": "shape",
+     "x": 1342,
+     "y": 632,
+     "w": 100,
+     "h": 100,
+     "color": "#ffbc33",
+     "shape": "circle",
+     "arc": 30
+    },
+    {
+     "id": "rate",
+     "type": "text",
+     "x": 80,
+     "y": 126,
+     "w": 673,
+     "h": 257,
+     "text": "75%",
+     "color": "#fff2cf",
+     "size": 242,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "old",
+     "type": "text",
+     "x": 90,
+     "y": 453,
+     "w": 694,
+     "h": 56,
+     "text": "15 cans replaced Classic sales.",
+     "color": "#fff2cf",
+     "size": 39,
+     "align": "left"
+    },
+    {
+     "id": "new",
+     "type": "text",
+     "x": 90,
+     "y": 618,
+     "w": 690,
+     "h": 56,
+     "text": "5 sales were new.",
+     "color": "#ffbc33",
+     "size": 39,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#fff2cf",
+   "notes": "Assume both flavours earn ₹8 contribution per can. Five additional cans generate ₹40 before daily launch costs. Approve a wider rollout only after a matched-store test confirms positive incremental contribution.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "stem1",
+     "type": "shape",
+     "x": 1110,
+     "y": 103,
+     "w": 20,
+     "h": 426,
+     "color": "#155437",
+     "r": 29
+    },
+    {
+     "id": "stem2",
+     "type": "shape",
+     "x": 1280,
+     "y": 114,
+     "w": 20,
+     "h": 328,
+     "color": "#155437",
+     "r": -17
+    },
+    {
+     "id": "leaf",
+     "type": "shape",
+     "x": 948,
+     "y": 91,
+     "w": 294,
+     "h": 96,
+     "color": "#155437",
+     "r": 12,
+     "radius": 48
+    },
+    {
+     "id": "classic",
+     "type": "shape",
+     "x": 836,
+     "y": 418,
+     "w": 364,
+     "h": 364,
+     "color": "#460b24",
+     "shape": "circle"
+    },
+    {
+     "id": "cherry",
+     "type": "shape",
+     "x": 1130,
+     "y": 324,
+     "w": 366,
+     "h": 366,
+     "color": "#ec2544",
+     "shape": "circle"
+    },
+    {
+     "id": "glint",
+     "type": "shape",
+     "x": 1200,
+     "y": 397,
+     "w": 53,
+     "h": 53,
+     "color": "#fff2cf",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 84,
+     "y": 122,
+     "w": 720,
+     "h": 328,
+     "text": "THE ₹40\nTEST",
+     "color": "#460b24",
+     "size": 156,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 88,
+     "y": 514,
+     "w": 739,
+     "h": 137,
+     "text": "At ₹8 per can, five extra sales add ₹40.\nDaily launch costs must stay below\n₹40 per store to earn a profit.",
+     "color": "#460b24",
+     "size": 36,
+     "align": "left"
+    },
+    {
+     "id": "ask",
+     "type": "text",
+     "x": 88,
+     "y": 721,
+     "w": 718,
+     "h": 49,
+     "text": "Test this in matched stores first.",
+     "color": "#155437",
+     "size": 33,
+     "align": "left"
+    },
+    {
+     "id": "can15",
+     "type": "shape",
+     "x": 89,
+     "y": 449,
+     "w": 89,
+     "h": 17,
+     "color": "#ec2544",
+     "radius": 8
+    },
+    {
+     "id": "can16",
+     "type": "shape",
+     "x": 193,
+     "y": 449,
+     "w": 89,
+     "h": 17,
+     "color": "#ec2544",
+     "radius": 8
+    },
+    {
+     "id": "can17",
+     "type": "shape",
+     "x": 297,
+     "y": 449,
+     "w": 89,
+     "h": 17,
+     "color": "#ec2544",
+     "radius": 8
+    },
+    {
+     "id": "can18",
+     "type": "shape",
+     "x": 401,
+     "y": 449,
+     "w": 89,
+     "h": 17,
+     "color": "#ec2544",
+     "radius": 8
+    },
+    {
+     "id": "can19",
+     "type": "shape",
+     "x": 505,
+     "y": 449,
+     "w": 89,
+     "h": 17,
+     "color": "#ec2544",
+     "radius": 8
+    }
+   ]
+  }
+ ]
+}

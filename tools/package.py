@@ -10,13 +10,17 @@ for folder in ['engine','tools','workflow','guides','templates','resources','exa
     paths.extend(p for p in sorted((root/folder).glob('*')) if p.is_file() and p.suffix in {'.html','.jpg','.webp','.md','.txt','.py','.js','.cjs','.json'})
 target=root/'Cinematic-HTML-Kit-v8.zip'
 with TemporaryDirectory() as temp:
-    sample=Path(temp)/'Signed-Chart.html'
-    subprocess.run([sys.executable,str(root/'engine/build.py'),str(root/'templates/signed-chart.json'),str(sample)],check=True)
+    examples = {}
+    for name, slug in [('Signed-Chart','signed-chart'), ('The-Cherry-Effect','cherry-effect'),
+                       ('Ticket-42','ticket-42'), ('Five-Minutes','five-minutes')]:
+        sample=Path(temp)/(name+'.html')
+        subprocess.run([sys.executable,str(root/'engine/build.py'),str(root/'templates'/(slug+'.json')),str(sample)],check=True)
+        examples['examples/'+sample.name]=sample
     with ZipFile(target,'w',ZIP_DEFLATED) as z:
         for p in paths:z.write(p,p.relative_to(root))
-        z.write(sample,'examples/Signed-Chart.html')
+        for name,sample in examples.items(): z.write(sample,name)
     with ZipFile(target) as z:
         assert z.testzip() is None
         assert all(z.read(str(p.relative_to(root).as_posix()))==p.read_bytes() for p in paths)
-        assert z.read('examples/Signed-Chart.html')==sample.read_bytes()
+        assert all(z.read(name)==sample.read_bytes() for name,sample in examples.items())
         print(target.name,len(z.namelist()),'files verified')

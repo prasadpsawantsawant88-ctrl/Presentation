@@ -1,0 +1,1055 @@
+{
+ "title": "Five Minutes",
+ "theme": {
+  "name": "forest"
+ },
+ "cover": "book",
+ "scenes": [
+  {
+   "bg": "#092e32",
+   "notes": "Imagine a café with an average of twelve arrivals per hour. Ask for a show of hands before calculating anything.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "face",
+     "type": "shape",
+     "x": 810,
+     "y": 80,
+     "w": 700,
+     "h": 700,
+     "color": "#abf1cf",
+     "shape": "circle"
+    },
+    {
+     "id": "minute0",
+     "type": "shape",
+     "x": 1150,
+     "y": 126,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute1",
+     "type": "shape",
+     "x": 1297,
+     "y": 165,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute2",
+     "type": "shape",
+     "x": 1405,
+     "y": 273,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute3",
+     "type": "shape",
+     "x": 1444,
+     "y": 420,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute4",
+     "type": "shape",
+     "x": 1405,
+     "y": 567,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute5",
+     "type": "shape",
+     "x": 1297,
+     "y": 675,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute6",
+     "type": "shape",
+     "x": 1150,
+     "y": 714,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute7",
+     "type": "shape",
+     "x": 1003,
+     "y": 675,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute8",
+     "type": "shape",
+     "x": 895,
+     "y": 567,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute9",
+     "type": "shape",
+     "x": 856,
+     "y": 420,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute10",
+     "type": "shape",
+     "x": 895,
+     "y": 273,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute11",
+     "type": "shape",
+     "x": 1003,
+     "y": 165,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "hour",
+     "type": "shape",
+     "x": 1149,
+     "y": 266,
+     "w": 22,
+     "h": 164,
+     "color": "#092e32",
+     "radius": 11
+    },
+    {
+     "id": "hand",
+     "type": "shape",
+     "x": 1213,
+     "y": 201,
+     "w": 16,
+     "h": 245,
+     "color": "#ff6941",
+     "r": 30,
+     "radius": 8
+    },
+    {
+     "id": "pivot",
+     "type": "shape",
+     "x": 1135,
+     "y": 405,
+     "w": 50,
+     "h": 50,
+     "color": "#ff6941",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 80,
+     "y": 144,
+     "w": 712,
+     "h": 377,
+     "text": "FIVE\nMINUTES",
+     "color": "#abf1cf",
+     "size": 180,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 90,
+     "y": 606,
+     "w": 705,
+     "h": 55,
+     "text": "How long until the next customer?",
+     "color": "#fff2cf",
+     "size": 38,
+     "align": "left"
+    },
+    {
+     "id": "tag",
+     "type": "text",
+     "x": 90,
+     "y": 748,
+     "w": 744,
+     "h": 41,
+     "text": "PROBABILITY   /   A CAFÉ EXPERIMENT",
+     "color": "#abf1cf",
+     "size": 26,
+     "align": "left"
+    }
+   ],
+   "auto": 3
+  },
+  {
+   "bg": "#092e32",
+   "notes": "The café has a constant average rate and independent arrivals in this example. Twelve customers an hour works out to one every five minutes on average.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "face",
+     "type": "shape",
+     "x": 78,
+     "y": 165,
+     "w": 554,
+     "h": 554,
+     "color": "#abf1cf",
+     "shape": "circle"
+    },
+    {
+     "id": "minute0",
+     "type": "shape",
+     "x": 345,
+     "y": 199,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute1",
+     "type": "shape",
+     "x": 461,
+     "y": 230,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute2",
+     "type": "shape",
+     "x": 547,
+     "y": 316,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute3",
+     "type": "shape",
+     "x": 578,
+     "y": 432,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute4",
+     "type": "shape",
+     "x": 547,
+     "y": 548,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute5",
+     "type": "shape",
+     "x": 461,
+     "y": 634,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute6",
+     "type": "shape",
+     "x": 345,
+     "y": 665,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute7",
+     "type": "shape",
+     "x": 229,
+     "y": 634,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute8",
+     "type": "shape",
+     "x": 143,
+     "y": 548,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute9",
+     "type": "shape",
+     "x": 112,
+     "y": 432,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute10",
+     "type": "shape",
+     "x": 143,
+     "y": 316,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute11",
+     "type": "shape",
+     "x": 229,
+     "y": 230,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "hour",
+     "type": "shape",
+     "x": 344,
+     "y": 312,
+     "w": 22,
+     "h": 130,
+     "color": "#092e32",
+     "radius": 11
+    },
+    {
+     "id": "hand",
+     "type": "shape",
+     "x": 347,
+     "y": 248,
+     "w": 16,
+     "h": 194,
+     "color": "#ff6941",
+     "r": 0,
+     "radius": 8
+    },
+    {
+     "id": "pivot",
+     "type": "shape",
+     "x": 330,
+     "y": 417,
+     "w": 50,
+     "h": 50,
+     "color": "#ff6941",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 723,
+     "y": 268,
+     "w": 829,
+     "h": 132,
+     "text": "12 PER HOUR",
+     "color": "#fff2cf",
+     "size": 120,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 723,
+     "y": 450,
+     "w": 829,
+     "h": 97,
+     "text": "That’s one customer every five minutes\non average. The clock starts at noon.",
+     "color": "#fff2cf",
+     "size": 37,
+     "align": "left"
+    }
+   ],
+   "auto": 4.5
+  },
+  {
+   "bg": "#092e32",
+   "notes": "We model arrivals with a homogeneous Poisson process. The expected count is one in five minutes. Does this guarantee a customer?",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "face",
+     "type": "shape",
+     "x": 78,
+     "y": 165,
+     "w": 554,
+     "h": 554,
+     "color": "#abf1cf",
+     "shape": "circle"
+    },
+    {
+     "id": "minute0",
+     "type": "shape",
+     "x": 345,
+     "y": 199,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute1",
+     "type": "shape",
+     "x": 461,
+     "y": 230,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute2",
+     "type": "shape",
+     "x": 547,
+     "y": 316,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute3",
+     "type": "shape",
+     "x": 578,
+     "y": 432,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute4",
+     "type": "shape",
+     "x": 547,
+     "y": 548,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute5",
+     "type": "shape",
+     "x": 461,
+     "y": 634,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute6",
+     "type": "shape",
+     "x": 345,
+     "y": 665,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute7",
+     "type": "shape",
+     "x": 229,
+     "y": 634,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute8",
+     "type": "shape",
+     "x": 143,
+     "y": 548,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute9",
+     "type": "shape",
+     "x": 112,
+     "y": 432,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute10",
+     "type": "shape",
+     "x": 143,
+     "y": 316,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute11",
+     "type": "shape",
+     "x": 229,
+     "y": 230,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "hour",
+     "type": "shape",
+     "x": 344,
+     "y": 312,
+     "w": 22,
+     "h": 130,
+     "color": "#092e32",
+     "radius": 11
+    },
+    {
+     "id": "hand",
+     "type": "shape",
+     "x": 395,
+     "y": 261,
+     "w": 16,
+     "h": 194,
+     "color": "#ff6941",
+     "r": 30,
+     "radius": 8
+    },
+    {
+     "id": "pivot",
+     "type": "shape",
+     "x": 330,
+     "y": 417,
+     "w": 50,
+     "h": 50,
+     "color": "#ff6941",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 723,
+     "y": 230,
+     "w": 824,
+     "h": 155,
+     "text": "IT’S 12:05",
+     "color": "#abf1cf",
+     "size": 142,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 723,
+     "y": 434,
+     "w": 824,
+     "h": 97,
+     "text": "Nobody has arrived. What are the\nodds of five quiet minutes?",
+     "color": "#abf1cf",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#fff2cf",
+   "notes": "The timer sits on the café counter. Ask the class to connect the length of a wait with the number of arrivals.",
+   "transition": "pullout",
+   "layers": [
+    {
+     "id": "lens",
+     "type": "frame",
+     "x": 787,
+     "y": 213,
+     "w": 738,
+     "h": 458,
+     "frame": "window",
+     "shows": "previous"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 78,
+     "y": 167,
+     "w": 684,
+     "h": 279,
+     "text": "ZERO\nARRIVALS",
+     "color": "#092e32",
+     "size": 132,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 78,
+     "y": 493,
+     "w": 684,
+     "h": 97,
+     "text": "Waiting over five minutes means\nwe saw zero arrivals in that time.",
+     "color": "#092e32",
+     "size": 37,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#abf1cf",
+   "notes": "For a Poisson count with mean one, P(N = 0) equals exp(−1). The complementary chance of at least one arrival is 63.2%. Orange means the café is still waiting.",
+   "transition": {
+    "type": "dive",
+    "into": "lens"
+   },
+   "layers": [
+    {
+     "id": "base",
+     "type": "shape",
+     "x": 110,
+     "y": 554,
+     "w": 1370,
+     "h": 78,
+     "color": "#092e32",
+     "radius": 39
+    },
+    {
+     "id": "chance",
+     "type": "shape",
+     "x": 110,
+     "y": 554,
+     "w": 504,
+     "h": 78,
+     "color": "#ff6941",
+     "radius": 39
+    },
+    {
+     "id": "stat",
+     "type": "text",
+     "x": 88,
+     "y": 167,
+     "w": 788,
+     "h": 237,
+     "text": "36.8%",
+     "color": "#092e32",
+     "size": 223,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 860,
+     "y": 222,
+     "w": 682,
+     "h": 80,
+     "text": "AFTER 5 MINUTES",
+     "color": "#092e32",
+     "size": 69,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 866,
+     "y": 344,
+     "w": 645,
+     "h": 100,
+     "text": "Expected arrivals = 1\nChance of zero = exp(−1)",
+     "color": "#092e32",
+     "size": 38,
+     "align": "left"
+    },
+    {
+     "id": "legend",
+     "type": "text",
+     "x": 115,
+     "y": 678,
+     "w": 510,
+     "h": 50,
+     "text": "Still waiting",
+     "color": "#092e32",
+     "size": 34,
+     "align": "left"
+    },
+    {
+     "id": "arrived",
+     "type": "text",
+     "x": 1089,
+     "y": 678,
+     "w": 401,
+     "h": 50,
+     "text": "At least one arrival",
+     "color": "#092e32",
+     "size": 34,
+     "align": "left"
+    },
+    {
+     "id": "tag",
+     "type": "text",
+     "x": 105,
+     "y": 77,
+     "w": 1370,
+     "h": 43,
+     "text": "PROBABILITY FROM NOON   /   POISSON MODEL",
+     "color": "#092e32",
+     "size": 28,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#abf1cf",
+   "notes": "Measure from noon again. The ten-minute interval has mean two, so zero arrivals has probability exp(−2). This is an unconditional probability.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "base",
+     "type": "shape",
+     "x": 110,
+     "y": 554,
+     "w": 1370,
+     "h": 78,
+     "color": "#092e32",
+     "radius": 39
+    },
+    {
+     "id": "chance",
+     "type": "shape",
+     "x": 110,
+     "y": 554,
+     "w": 185,
+     "h": 78,
+     "color": "#ff6941",
+     "radius": 39
+    },
+    {
+     "id": "stat",
+     "type": "text",
+     "x": 88,
+     "y": 167,
+     "w": 788,
+     "h": 237,
+     "text": "13.5%",
+     "color": "#092e32",
+     "size": 223,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 860,
+     "y": 222,
+     "w": 682,
+     "h": 80,
+     "text": "AFTER 10 MINUTES",
+     "color": "#092e32",
+     "size": 69,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 866,
+     "y": 344,
+     "w": 645,
+     "h": 100,
+     "text": "Expected arrivals = 2\nChance of zero = exp(−2)",
+     "color": "#092e32",
+     "size": 38,
+     "align": "left"
+    },
+    {
+     "id": "legend",
+     "type": "text",
+     "x": 115,
+     "y": 678,
+     "w": 510,
+     "h": 50,
+     "text": "Still waiting",
+     "color": "#092e32",
+     "size": 34,
+     "align": "left"
+    },
+    {
+     "id": "arrived",
+     "type": "text",
+     "x": 1089,
+     "y": 678,
+     "w": 401,
+     "h": 50,
+     "text": "At least one arrival",
+     "color": "#092e32",
+     "size": 34,
+     "align": "left"
+    },
+    {
+     "id": "tag",
+     "type": "text",
+     "x": 105,
+     "y": 77,
+     "w": 1370,
+     "h": 43,
+     "text": "PROBABILITY FROM NOON   /   POISSON MODEL",
+     "color": "#092e32",
+     "size": 28,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#092e32",
+   "notes": "Given no arrivals by 12:05, the chance of waiting another five minutes is exp(−2) divided by exp(−1). This is the memoryless property. A real café may have changing rates or groups arriving together.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "face",
+     "type": "shape",
+     "x": 810,
+     "y": 80,
+     "w": 700,
+     "h": 700,
+     "color": "#abf1cf",
+     "shape": "circle"
+    },
+    {
+     "id": "minute0",
+     "type": "shape",
+     "x": 1150,
+     "y": 126,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute1",
+     "type": "shape",
+     "x": 1297,
+     "y": 165,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute2",
+     "type": "shape",
+     "x": 1405,
+     "y": 273,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute3",
+     "type": "shape",
+     "x": 1444,
+     "y": 420,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute4",
+     "type": "shape",
+     "x": 1405,
+     "y": 567,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute5",
+     "type": "shape",
+     "x": 1297,
+     "y": 675,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute6",
+     "type": "shape",
+     "x": 1150,
+     "y": 714,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute7",
+     "type": "shape",
+     "x": 1003,
+     "y": 675,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute8",
+     "type": "shape",
+     "x": 895,
+     "y": 567,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute9",
+     "type": "shape",
+     "x": 856,
+     "y": 420,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute10",
+     "type": "shape",
+     "x": 895,
+     "y": 273,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "minute11",
+     "type": "shape",
+     "x": 1003,
+     "y": 165,
+     "w": 20,
+     "h": 20,
+     "color": "#092e32",
+     "shape": "circle"
+    },
+    {
+     "id": "hour",
+     "type": "shape",
+     "x": 1149,
+     "y": 266,
+     "w": 22,
+     "h": 164,
+     "color": "#092e32",
+     "radius": 11
+    },
+    {
+     "id": "hand",
+     "type": "shape",
+     "x": 1258,
+     "y": 246,
+     "w": 16,
+     "h": 245,
+     "color": "#ff6941",
+     "r": 60,
+     "radius": 8
+    },
+    {
+     "id": "pivot",
+     "type": "shape",
+     "x": 1135,
+     "y": 405,
+     "w": 50,
+     "h": 50,
+     "color": "#ff6941",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 84,
+     "y": 108,
+     "w": 730,
+     "h": 263,
+     "text": "STILL QUIET\nAT 12:05?",
+     "color": "#abf1cf",
+     "size": 124,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 90,
+     "y": 425,
+     "w": 701,
+     "h": 107,
+     "text": "What’s the chance of waiting\nanother five minutes?",
+     "color": "#fff2cf",
+     "size": 41,
+     "align": "left"
+    },
+    {
+     "id": "stat",
+     "type": "text",
+     "x": 85,
+     "y": 572,
+     "w": 663,
+     "h": 165,
+     "text": "36.8%",
+     "color": "#ff6941",
+     "size": 152,
+     "align": "left",
+     "style": "head"
+    }
+   ]
+  }
+ ]
+}

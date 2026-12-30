@@ -48,6 +48,18 @@ Check before moving on:
 
 Layouts with working coordinates are in `templates/layout-gallery.json`.
 
+## Choose by what the audience needs to see
+
+| Audience task | Starting point | Visual sequence |
+|---|---|---|
+| Decide if a launch created value | templates/cherry-effect.json | Product silhouette becomes two bars on a fixed scale. Pull out to a billboard, dive into individual sales and carry the incremental units into the break-even decision. |
+| Understand what a product does | templates/ticket-42.json | Keep one record identifiable. Reframe the request inside an operator display, zoom into the process and move a marker along elapsed time. Return to the customer. |
+| Predict an outcome, then learn why | templates/five-minutes.json | Turn a clock hand or change a physical quantity. Pause for a guess. Compare two model results on a common scale and return to the original question. |
+| Follow a historical change | templates/history.json | Move from the setting to a broadcast, a printed source and a dated resolution. |
+| Evaluate an investment or review progress | templates/pitch.json or templates/project-report.json | Use the pitch's problem and economics or the review's milestones and decision. |
+
+For a new topic, preserve the logic of the movement while changing the object, palette, evidence and wording. Recalculate all data-driven coordinates including bar lengths, time positions and counts. If more than one model fits, choose the one that explains the hardest scene. For other topics use the wider templates index or design a new sequence. Review all landings together for repeated compositions and verify the actual motion between them.
+
 
 # Collage Morph engine
 
