@@ -1,0 +1,23 @@
+name: Engine and templates
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ['engine/**', 'templates/**', 'tools/**', 'workflow/**', 'guides/**', '.github/workflows/engine.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/make_prompt.py && git diff --exit-code PROMPT.md
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/kit"
+          "$RUNNER_TEMP/kit/bin/pip" install playwright==1.51.0
+          "$RUNNER_TEMP/kit/bin/playwright" install --with-deps chromium
+          "$RUNNER_TEMP/kit/bin/python" tools/test.py

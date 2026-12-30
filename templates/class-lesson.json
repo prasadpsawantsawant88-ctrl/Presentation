@@ -1,0 +1,498 @@
+{
+ "title": "The bullwhip effect",
+ "theme": {
+  "name": "boardroom"
+ },
+ "scenes": [
+  {
+   "bg": {
+    "type": "spot",
+    "colors": [
+     "#2a2f3d",
+     "$bg"
+    ],
+    "at": "70% 45%"
+   },
+   "notes": "A customer buys one extra pack. Somewhere upstream, a factory adds a shift.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 230,
+     "w": 1000,
+     "h": 360,
+     "text": "The bullwhip\neffect",
+     "size": 180,
+     "style": "head",
+     "enter": "letters",
+     "z": 0
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 108,
+     "y": 640,
+     "w": 950,
+     "h": 110,
+     "text": "Why small changes at the shelf become big swings at the factory",
+     "size": 38,
+     "color": "$muted",
+     "z": 1
+    },
+    {
+     "id": "t",
+     "type": "icon",
+     "x": 1130,
+     "y": 270,
+     "w": 360,
+     "h": 360,
+     "icon": "truck",
+     "z": 2
+    }
+   ],
+   "auto": 3.5
+  },
+  {
+   "bg": "$bg",
+   "notes": "Take a show of hands. Do not answer yet.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 90,
+     "w": 1400,
+     "h": 120,
+     "text": "Predict first",
+     "size": 100,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "q",
+     "type": "text",
+     "x": 200,
+     "y": 340,
+     "w": 1200,
+     "h": 170,
+     "text": "Shoppers buy 10% more this week.\nHow much more does the factory order?",
+     "size": 56,
+     "align": "center",
+     "z": 1
+    },
+    {
+     "id": "a",
+     "type": "text",
+     "x": 260,
+     "y": 620,
+     "w": 260,
+     "h": 90,
+     "text": "10%",
+     "size": 64,
+     "align": "center",
+     "box": "$accent",
+     "color": "#08131f",
+     "enter": "pop",
+     "z": 2
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "x": 670,
+     "y": 620,
+     "w": 260,
+     "h": 90,
+     "text": "20%",
+     "size": 64,
+     "align": "center",
+     "box": "$accent",
+     "color": "#08131f",
+     "enter": "pop",
+     "delay": 0.1,
+     "z": 3
+    },
+    {
+     "id": "c",
+     "type": "text",
+     "x": 1080,
+     "y": 620,
+     "w": 260,
+     "h": 90,
+     "text": "40%",
+     "size": 64,
+     "align": "center",
+     "box": "$accent",
+     "color": "#08131f",
+     "enter": "pop",
+     "delay": 0.2,
+     "z": 4
+    },
+    {
+     "id": "t",
+     "type": "icon",
+     "x": 40,
+     "y": 40,
+     "w": 140,
+     "h": 140,
+     "icon": "truck",
+     "z": 5
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "These numbers are illustrative. Each tier adds its own safety margin on top of the last one.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "Orders grow at every step",
+     "size": 90,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "chart",
+     "type": "chart",
+     "x": 150,
+     "y": 240,
+     "w": 1300,
+     "h": 540,
+     "values": [
+      10,
+      18,
+      26,
+      40
+     ],
+     "labels": [
+      "Shopper",
+      "Retailer",
+      "Distributor",
+      "Factory"
+     ],
+     "display": [
+      "+10%",
+      "+18%",
+      "+26%",
+      "+40%"
+     ],
+     "highlight": 3,
+     "z": 1
+    },
+    {
+     "id": "src",
+     "type": "text",
+     "x": 150,
+     "y": 810,
+     "w": 900,
+     "h": 40,
+     "text": "Illustrative numbers, not measured data",
+     "size": 26,
+     "color": "$muted",
+     "z": 2
+    },
+    {
+     "id": "t",
+     "type": "icon",
+     "x": 1380,
+     "y": 60,
+     "w": 140,
+     "h": 140,
+     "icon": "truck",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Lee, Padmanabhan and Whang described these four causes in Sloan Management Review in 1997.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "Four causes",
+     "size": 100,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 190,
+     "y": 280,
+     "w": 180,
+     "h": 180,
+     "icon": "chart",
+     "z": 1
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 560,
+     "y": 280,
+     "w": 180,
+     "h": 180,
+     "icon": "box",
+     "z": 2
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 930,
+     "y": 280,
+     "w": 180,
+     "h": 180,
+     "icon": "money",
+     "z": 3
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "x": 1300,
+     "y": 280,
+     "w": 180,
+     "h": 180,
+     "icon": "warning",
+     "z": 4
+    },
+    {
+     "id": "h1",
+     "type": "text",
+     "x": 110,
+     "y": 500,
+     "w": 340,
+     "h": 150,
+     "text": "Forecasting\nfrom orders",
+     "size": 52,
+     "style": "head",
+     "align": "center",
+     "z": 5
+    },
+    {
+     "id": "h2",
+     "type": "text",
+     "x": 480,
+     "y": 500,
+     "w": 340,
+     "h": 150,
+     "text": "Order\nbatching",
+     "size": 52,
+     "style": "head",
+     "align": "center",
+     "z": 6
+    },
+    {
+     "id": "h3",
+     "type": "text",
+     "x": 850,
+     "y": 500,
+     "w": 340,
+     "h": 150,
+     "text": "Price\npromotions",
+     "size": 52,
+     "style": "head",
+     "align": "center",
+     "z": 7
+    },
+    {
+     "id": "h4",
+     "type": "text",
+     "x": 1220,
+     "y": 500,
+     "w": 340,
+     "h": 150,
+     "text": "Shortage\ngaming",
+     "size": 52,
+     "style": "head",
+     "align": "center",
+     "z": 8
+    },
+    {
+     "id": "foot",
+     "type": "text",
+     "x": 100,
+     "y": 780,
+     "w": 1400,
+     "h": 40,
+     "text": "Lee, Padmanabhan and Whang, 1997",
+     "size": 28,
+     "align": "center",
+     "color": "$muted",
+     "z": 9
+    }
+   ],
+   "transition": {
+    "type": "wipe"
+   }
+  },
+  {
+   "bg": "#061423",
+   "notes": "Step back. Those four causes are what your planning screen is reacting to every Monday.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "Where it shows",
+     "size": 100,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "scr",
+     "type": "frame",
+     "x": 300,
+     "y": 240,
+     "w": 1000,
+     "h": 590,
+     "frame": "monitor",
+     "shows": "previous",
+     "z": 1
+    }
+   ],
+   "transition": "pullout"
+  },
+  {
+   "bg": "$bg",
+   "notes": "Each fix attacks one of the causes. Ask which one your own supply chain could try first.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 110,
+     "text": "What damps it",
+     "size": 100,
+     "style": "head",
+     "z": 0
+    },
+    {
+     "id": "c1",
+     "type": "icon",
+     "x": 110,
+     "y": 270,
+     "w": 90,
+     "h": 90,
+     "icon": "check",
+     "z": 1
+    },
+    {
+     "id": "c2",
+     "type": "icon",
+     "x": 110,
+     "y": 440,
+     "w": 90,
+     "h": 90,
+     "icon": "check",
+     "z": 2
+    },
+    {
+     "id": "c3",
+     "type": "icon",
+     "x": 110,
+     "y": 610,
+     "w": 90,
+     "h": 90,
+     "icon": "check",
+     "z": 3
+    },
+    {
+     "id": "t1",
+     "type": "text",
+     "x": 240,
+     "y": 285,
+     "w": 1200,
+     "h": 60,
+     "text": "Share point-of-sale data with every tier",
+     "size": 44,
+     "z": 4
+    },
+    {
+     "id": "t2",
+     "type": "text",
+     "x": 240,
+     "y": 455,
+     "w": 1200,
+     "h": 60,
+     "text": "Order smaller amounts more often",
+     "size": 44,
+     "z": 5
+    },
+    {
+     "id": "t3",
+     "type": "text",
+     "x": 240,
+     "y": 625,
+     "w": 1200,
+     "h": 60,
+     "text": "Keep prices steady",
+     "size": 44,
+     "z": 6
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Come back to the vote. There is no single multiplier; the structure of the chain sets it.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 120,
+     "w": 1400,
+     "h": 130,
+     "text": "The answer",
+     "size": 120,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "big",
+     "type": "text",
+     "x": 100,
+     "y": 330,
+     "w": 1400,
+     "h": 340,
+     "text": "It depends on\nhow many hands",
+     "size": 160,
+     "style": "head",
+     "align": "center",
+     "color": "$accent2",
+     "enter": "zoom",
+     "z": 1
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 200,
+     "y": 720,
+     "w": 1200,
+     "h": 60,
+     "text": "More tiers, longer lead times and less shared data mean a bigger swing.",
+     "size": 38,
+     "align": "center",
+     "z": 2
+    }
+   ]
+  }
+ ]
+}
