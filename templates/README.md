@@ -5,6 +5,7 @@ Borrow structure, coordinates and transitions. Replace all words, numbers and th
 
 | File | For |
 |---|---|
+| [freight.json](freight.json) | Layered movie poster and inventory case. Load cargo.webp and sea.webp alongside the JSON. |
 | [after-dark.json](after-dark.json) | Film workshop or editorial portfolio. Projector, city, watch and a recut timeline in the Reel palette. |
 | [honeycomb.json](honeycomb.json) | Six-part analysis. Each cell expands in turn before returning to the overview. |
 | [cherry-effect.json](cherry-effect.json) | MBA launch case. Two cherries become sales bars. Separate switching from incremental demand, then decide. |

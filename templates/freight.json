@@ -1,0 +1,727 @@
+{
+ "title": "Freight",
+ "theme": {
+  "name": "noir"
+ },
+ "cover": "book",
+ "scenes": [
+  {
+   "bg": "#07292d",
+   "notes": "A fictional retailer is waiting on a shipment. How much extra stock would protect it against a port delay? The ship and sea are original generated illustrations.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "water",
+     "type": "image",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "src": "sea.webp",
+     "alt": "Open sea at dusk",
+     "z": 0
+    },
+    {
+     "id": "strap",
+     "type": "text",
+     "x": 140,
+     "y": 49,
+     "w": 1320,
+     "h": 43,
+     "text": "A SUPPLY CHAIN CASE",
+     "color": "#fff5d6",
+     "size": 28,
+     "align": "center"
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "x": 55,
+     "y": 88,
+     "w": 1490,
+     "h": 420,
+     "text": "FREIGHT",
+     "color": "#ffdb57",
+     "size": 402,
+     "align": "center",
+     "style": "head",
+     "z": 3
+    },
+    {
+     "id": "vessel",
+     "type": "image",
+     "x": 271,
+     "y": 319,
+     "w": 1058,
+     "h": 529,
+     "src": "cargo.webp",
+     "alt": "Illustrated container ship",
+     "fit": "contain",
+     "z": 8
+    }
+   ],
+   "auto": 3
+  },
+  {
+   "bg": "#07292d",
+   "notes": "The shipment was due at the start of day four. The revised arrival is the start of day six. Ask what the store can sell before it arrives.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "water",
+     "type": "image",
+     "x": -182,
+     "y": -90,
+     "w": 1870,
+     "h": 1010,
+     "src": "sea.webp",
+     "alt": "Open sea at dusk",
+     "z": 0
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "x": 80,
+     "y": 119,
+     "w": 309,
+     "h": 94,
+     "text": "FREIGHT",
+     "color": "#ffdb57",
+     "size": 82,
+     "align": "center",
+     "style": "head",
+     "z": 3
+    },
+    {
+     "id": "vessel",
+     "type": "image",
+     "x": 715,
+     "y": 410,
+     "w": 850,
+     "h": 425,
+     "src": "cargo.webp",
+     "alt": "Illustrated container ship",
+     "fit": "contain",
+     "z": 8
+    },
+    {
+     "id": "heading",
+     "type": "text",
+     "x": 85,
+     "y": 245,
+     "w": 791,
+     "h": 300,
+     "text": "TWO DAYS\nLATE",
+     "color": "#fff5d6",
+     "size": 142,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 88,
+     "y": 617,
+     "w": 729,
+     "h": 54,
+     "text": "How long can the store keep selling?",
+     "color": "#fff5d6",
+     "size": 37,
+     "align": "left"
+    }
+   ],
+   "auto": 4.5
+  },
+  {
+   "bg": "#07292d",
+   "notes": "Imagine the alert on the logistics team’s dashboard. There are 400 units in stock and customers buy 100 units per day. Assume demand is constant.",
+   "transition": "pullout",
+   "layers": [
+    {
+     "id": "lens",
+     "type": "frame",
+     "x": 75,
+     "y": 207,
+     "w": 790,
+     "h": 525,
+     "frame": "monitor",
+     "shows": "previous"
+    },
+    {
+     "id": "heading",
+     "type": "text",
+     "x": 930,
+     "y": 181,
+     "w": 601,
+     "h": 236,
+     "text": "400 UNITS\nON HAND",
+     "color": "#ffdb57",
+     "size": 111,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 935,
+     "y": 502,
+     "w": 592,
+     "h": 93,
+     "text": "Customers buy 100 units a day.\nThe ship arrives on day six.",
+     "color": "#fff5d6",
+     "size": 35,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#07292d",
+   "notes": "Each block allocates a hundred units to one day. Sales exhaust stock by the end of day four. The store cannot meet demand on day five.",
+   "transition": {
+    "type": "dive",
+    "into": "lens"
+   },
+   "layers": [
+    {
+     "id": "day0",
+     "type": "shape",
+     "x": 100,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day1",
+     "type": "shape",
+     "x": 382,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day2",
+     "type": "shape",
+     "x": 664,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day3",
+     "type": "shape",
+     "x": 946,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day4",
+     "type": "shape",
+     "x": 1228,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#39585a",
+     "radius": 5
+    },
+    {
+     "id": "num0",
+     "type": "text",
+     "x": 100,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num1",
+     "type": "text",
+     "x": 382,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num2",
+     "type": "text",
+     "x": 664,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num3",
+     "type": "text",
+     "x": 946,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num4",
+     "type": "text",
+     "x": 1228,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "0",
+     "color": "#fff5d6",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "label0",
+     "type": "text",
+     "x": 100,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 1",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label1",
+     "type": "text",
+     "x": 382,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 2",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label2",
+     "type": "text",
+     "x": 664,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 3",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label3",
+     "type": "text",
+     "x": 946,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 4",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label4",
+     "type": "text",
+     "x": 1228,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 5",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "heading",
+     "type": "text",
+     "x": 94,
+     "y": 93,
+     "w": 1420,
+     "h": 125,
+     "text": "ONE DAY WITHOUT STOCK",
+     "color": "#fff5d6",
+     "size": 113,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 100,
+     "y": 735,
+     "w": 1405,
+     "h": 56,
+     "text": "On day five, the store is short 100 units.",
+     "color": "#fff5d6",
+     "size": 39,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "bg": "#07292d",
+   "notes": "In this scenario one hundred extra units cover the gap. This assumes the store can receive the buffer before it runs out.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "day0",
+     "type": "shape",
+     "x": 100,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day1",
+     "type": "shape",
+     "x": 382,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day2",
+     "type": "shape",
+     "x": 664,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day3",
+     "type": "shape",
+     "x": 946,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "day4",
+     "type": "shape",
+     "x": 1228,
+     "y": 356,
+     "w": 252,
+     "h": 199,
+     "color": "#ffdb57",
+     "radius": 5
+    },
+    {
+     "id": "num0",
+     "type": "text",
+     "x": 100,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num1",
+     "type": "text",
+     "x": 382,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num2",
+     "type": "text",
+     "x": 664,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num3",
+     "type": "text",
+     "x": 946,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "num4",
+     "type": "text",
+     "x": 1228,
+     "y": 404,
+     "w": 252,
+     "h": 107,
+     "text": "100",
+     "color": "#07292d",
+     "size": 95,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "label0",
+     "type": "text",
+     "x": 100,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 1",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label1",
+     "type": "text",
+     "x": 382,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 2",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label2",
+     "type": "text",
+     "x": 664,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 3",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label3",
+     "type": "text",
+     "x": 946,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 4",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "label4",
+     "type": "text",
+     "x": 1228,
+     "y": 586,
+     "w": 252,
+     "h": 52,
+     "text": "Day 5",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "heading",
+     "type": "text",
+     "x": 94,
+     "y": 93,
+     "w": 1420,
+     "h": 125,
+     "text": "ADD A DAY OF COVER",
+     "color": "#ffdb57",
+     "size": 113,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 100,
+     "y": 735,
+     "w": 1405,
+     "h": 56,
+     "text": "An extra 100 units keep the store supplied until the ship arrives.",
+     "color": "#fff5d6",
+     "size": 39,
+     "align": "left"
+    },
+    {
+     "id": "reserve",
+     "type": "shape",
+     "x": 1228,
+     "y": 315,
+     "w": 252,
+     "h": 18,
+     "color": "#ff946c"
+    }
+   ]
+  },
+  {
+   "bg": "#07292d",
+   "notes": "Assume a missed sale loses ₹30 in contribution and all 100 customers would leave. Carrying extra inventory has a cost too. For this confirmed delay, the incremental cost must be below the lost contribution.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "reserve",
+     "type": "shape",
+     "x": 87,
+     "y": 514,
+     "w": 695,
+     "h": 12,
+     "color": "#ff946c"
+    },
+    {
+     "id": "heading",
+     "type": "text",
+     "x": 73,
+     "y": 147,
+     "w": 947,
+     "h": 238,
+     "text": "₹3,000",
+     "color": "#ffdb57",
+     "size": 224,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 91,
+     "y": 587,
+     "w": 940,
+     "h": 56,
+     "text": "100 missed sales × ₹30 in lost contribution",
+     "color": "#fff5d6",
+     "size": 39,
+     "align": "left"
+    },
+    {
+     "id": "limit",
+     "type": "text",
+     "x": 1024,
+     "y": 238,
+     "w": 508,
+     "h": 145,
+     "text": "Would the extra stock\ncost less than the sales\nit protects?",
+     "color": "#fff5d6",
+     "size": 44,
+     "align": "left",
+     "style": "head"
+    }
+   ]
+  },
+  {
+   "bg": "#07292d",
+   "notes": "For a confirmed delay, compare the cost of getting 100 units in time with the ₹3,000 at risk. For an ongoing buffer policy we would also need the likelihood of future delays.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "water",
+     "type": "image",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "src": "sea.webp",
+     "alt": "Open sea at dusk",
+     "z": 0
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "x": 79,
+     "y": 92,
+     "w": 413,
+     "h": 117,
+     "text": "FREIGHT",
+     "color": "#ffdb57",
+     "size": 105,
+     "align": "center",
+     "style": "head",
+     "z": 3
+    },
+    {
+     "id": "vessel",
+     "type": "image",
+     "x": 704,
+     "y": 354,
+     "w": 882,
+     "h": 441,
+     "src": "cargo.webp",
+     "alt": "Illustrated container ship",
+     "fit": "contain",
+     "z": 8
+    },
+    {
+     "id": "decision",
+     "type": "text",
+     "x": 84,
+     "y": 258,
+     "w": 624,
+     "h": 283,
+     "text": "PROTECT\nDAY FIVE",
+     "color": "#fff5d6",
+     "size": 134,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 89,
+     "y": 610,
+     "w": 644,
+     "h": 95,
+     "text": "Source 100 units if they can arrive\nin time for less than ₹3,000 extra.",
+     "color": "#fff5d6",
+     "size": 36,
+     "align": "left"
+    }
+   ]
+  }
+ ]
+}

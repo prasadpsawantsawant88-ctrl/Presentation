@@ -79,5 +79,14 @@ Use templates/signed-chart.json as a working example. Each chart has an id for t
 - Different measures, entities, scales, kinds or unkeyed data require a new view. When reusing a layer box across different chart types its contents dissolve. Donuts require nonnegative parts with a positive sum.
 - The default heading face is embedded Oswald Bold. Other font overrides require matching fonts at presentation time.
 
+## Layered poster cover
+
+When a short title and a strong silhouette fit, try a foreground subject crossing large live type. Compare against an unobstructed composition. Preserve the preferred book-cover style for long or formal titles.
+
+1. Use three independent layers. In templates/freight.json the sea fills 1600 × 900 at z=0, the word FREIGHT sits at z=3, and a transparent WebP ship sits at z=8. Match light and perspective. Keep all lettering editable. Use fit=contain on the foreground without an outline. A photo with an opaque background will hide the type.
+2. Start by obscuring just the bottom 5–12% of a few letters. Prefer a mast, hairline, roofline or product edge. Keep the first and last letter identifiable and leave counters, crossbars, accents and distinguishing strokes clear. Never cover a number, unit or qualifier needed for accuracy.
+3. Inspect at 320 × 180 and in fullscreen with the actual font loaded. Read the whole title without context. If any letter is ambiguous, lower the subject or move the title. Use a clean split if necessary.
+4. Keep the title and subject IDs on the next shot. Move the foreground and the distant plane by different amounts while the title contracts into a small heading. Check halfway, reverse and reduced motion. Reuse the subject at the close when it carries meaning.
+
 ## Book cover
 Default to one professional book-jacket design filling the widescreen canvas directly. Use top-level `"cover":"book"`. The controls sit at bottom right, the first scene stays composed when Play is pressed, and `auto` sets its hold. Use large live title typography with intentional line breaks, one illustration or graphic idea and a short supporting line. No physical book or bookshelf. Carry a title word or visual into the next scene through the same layer id. In templates/signed-chart.json ZERO becomes the chart baseline label. See resources/Cover.md for other treatments.

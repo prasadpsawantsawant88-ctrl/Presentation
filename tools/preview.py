@@ -11,6 +11,8 @@ cards=[]
 for shot in shots:
     path=escape(shot.relative_to(folder).as_posix())
     cards.append(f'<a href="{path}"><img src="{path}">{escape(shot.parent.name)} · {shot.name[:2]}</a>')
+if (folder/"freight/00-b-settled.png").exists():
+    cards.insert(0, '<img style="grid-column:1/-1;width:100%" alt="Layered poster readability check" src="freight/00-b-settled.png">')
 index.write_text('<!doctype html><meta charset=utf-8><title>Template review</title><style>body{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;background:#191919}a{color:white;font:12px system-ui;text-decoration:none}img{width:100%;display:block}</style>'+''.join(cards),encoding='utf-8')
 with sync_playwright() as pw:
     browser=pw.chromium.launch()

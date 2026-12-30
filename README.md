@@ -8,6 +8,12 @@ Give an assistant a topic and optional source files. It chooses between a reusab
 
 The default cover takes its cue from a single business book. In **Crossing Zero**, the title word ZERO moves onto the chart axis as a loss becomes a gain. The live typography remains editable. Open **examples/Signed-Chart.html** in the extracted ZIP or load [the JSON](templates/signed-chart.json) in the engine.
 
+## Freight · layered poster cover
+
+Open **examples/Freight.html** in the ZIP. The ship passes in front of the editable title, then moves aside to reveal a supply chain case. The story and numbers are fictional. Both images are original AI-generated illustrations.
+
+Ask for a “layered poster cover” on any suitable topic. To edit this example, load [freight.json](templates/freight.json) together with [cargo.webp](templates/cargo.webp) and [sea.webp](templates/sea.webp) in the engine. See [cover directions](resources/Cover.md).
+
 ## Reel · a vintage cinema theme
 
 ![After Dark and Honeycomb in terracotta, charcoal and cream](examples/Reel-Preview.jpg)

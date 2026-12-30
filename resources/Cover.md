@@ -9,6 +9,15 @@ The default first frame is a flat, full-bleed 16:9 jacket design. Give the viewe
 5. Open directly on the finished composition. Carry a word or motif into the first meaningful exhibit. In templates/signed-chart.json, ZERO shrinks into the zero-axis label. The red emphasis passes to the branch that crosses it. Choose another motif for a different topic.
 6. In engine JSON use top-level "cover": "book" to keep the opening still and the controls at the lower right. Reserve space there. Use auto on the cover if the first transition should follow Play automatically. Place the same ID and identical text in the next frame for a moving title word.
 
+## Layered poster cover
+
+When a short title and a strong silhouette fit, try a foreground subject crossing large live type. Compare against an unobstructed composition. Preserve the preferred book-cover style for long or formal titles.
+
+1. Use three independent layers. In templates/freight.json the sea fills 1600 × 900 at z=0, the word FREIGHT sits at z=3, and a transparent WebP ship sits at z=8. Match light and perspective. Keep all lettering editable. Use fit=contain on the foreground without an outline. A photo with an opaque background will hide the type.
+2. Start by obscuring just the bottom 5–12% of a few letters. Prefer a mast, hairline, roofline or product edge. Keep the first and last letter identifiable and leave counters, crossbars, accents and distinguishing strokes clear. Never cover a number, unit or qualifier needed for accuracy.
+3. Inspect at 320 × 180 and in fullscreen with the actual font loaded. Read the whole title without context. If any letter is ambiguous, lower the subject or move the title. Use a clean split if necessary.
+4. Keep the title and subject IDs on the next shot. Move the foreground and the distant plane by different amounts while the title contracts into a small heading. Check halfway, reverse and reduced motion. Reuse the subject at the close when it carries meaning.
+
 The following film-poster techniques are optional variations when the topic or brief calls for them.
 
 # Art direction for a film-poster cover
