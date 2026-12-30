@@ -10,6 +10,8 @@ The default cover takes its cue from a single business book. In **Crossing Zero*
 
 ## Reel · a vintage cinema theme
 
+![After Dark and Honeycomb in terracotta, charcoal and cream](examples/Reel-Preview.jpg)
+
 Open **examples/After-Dark.html** for an eight-scene film workshop with a projector opening, monitor pull-out, watch close-up and an editable ten-second timeline. Open **examples/Honeycomb.html** for a nine-scene operations case with six expanding cells. Both are in the ZIP. The case data are fictional.
 
 Select the theme by asking for “Reel” or set `"theme":{"name":"reel"}`. Edit the [film sequence](templates/after-dark.json) or the [honeycomb](templates/honeycomb.json). Use the current engine for the projector beam and hexagons.
