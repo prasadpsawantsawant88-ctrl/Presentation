@@ -32,7 +32,7 @@ Layers. All take `id x y w h r` (degrees) `o` (opacity) `z` `enter delay shadow`
 | type | fields |
 |---|---|
 | text | `text` (use `\n` for line breaks), `size`, `color`, `style`: head or serif, `align`, `box` (label colour), `outline` |
-| shape | `shape`: rect, circle, star, triangle, slant, arrow. `color`, `radius` |
+| shape | `shape`: rect, circle, star, triangle, slant, arrow, hexagon (use h ≈ 0.866 × w), beam (projector cone). `color`, `radius` |
 | image | `src` (file name), `cutout` (white edge, for transparent PNGs), `mono`, `fit`, `focus` |
 | art | `art`: skyline, crowd, wall, rays, dots. `color`. Needs no image file |
 | frame | `frame`: tv, cover, spread, phone, monitor, polaroid, billboard, window, plain. `src` or `art` for its screen. `masthead`, `kicker` for cover. `caption` for polaroid |
@@ -42,7 +42,7 @@ Layers. All take `id x y w h r` (degrees) `o` (opacity) `z` `enter delay shadow`
 
 Text with `"count": true` counts its numbers up on arrival.
 
-Theme: `"theme": {"name": "noir|signal|ivory|boardroom|lab|forest|plum|blueprint", "colors": {}, "fonts": {"head": "", "body": ""}}`.
+Theme: `"theme": {"name": "noir|signal|ivory|boardroom|lab|forest|plum|blueprint|reel", "colors": {}, "fonts": {"head": "", "body": ""}}`.
 Write colours as `$bg $ink $accent $accent2 $muted $paper`. Default text colour is `$ink`.
 
 `enter`: rise, fade, zoom, pop, slide (with `from`: left, right, up, down), letters (title assembles).

@@ -73,6 +73,7 @@ function rng(seed){return()=>(seed=(seed*16807)%2147483647)/2147483647}
 
 /* ---------- themes: any colour may be written as $bg $ink $accent $accent2 $muted $paper ---------- */
 const THEMES={
+ reel:{bg:'#343334',ink:'#fff4df',paper:'#f1ddb5',accent:'#bc705b',accent2:'#e8b388',muted:'#d6c5b1'},
  noir:{bg:'#0d0f14',ink:'#f5f1e8',accent:'#e5a823',accent2:'#c8372d',muted:'#8b909c',paper:'#efe9dc'},
  signal:{bg:'#111111',ink:'#ffffff',accent:'#e02b1d',accent2:'#f5a800',muted:'#9a9a9a',paper:'#f7f1e3'},
  ivory:{bg:'#f4efe4',ink:'#191714',accent:'#a5291f',accent2:'#1f4e5f',muted:'#77705f',paper:'#fffaf0'},
@@ -117,7 +118,7 @@ function art(name,color='#111'){
   if(name==='dots'){for(let y=10;y<400;y+=26)for(let x=10;x<400;x+=26)s+=`<circle cx="${x}" cy="${y}" r="${5*(1-Math.hypot(x-200,y-200)/290)}" fill="${color}"/>`;return svg('0 0 400 400',s,'xMidYMid meet')}
   return'';
 }
-const SHAPES={star:'50,2 61,37 98,37 68,59 79,95 50,73 21,95 32,59 2,37 39,37',triangle:'50,2 98,98 2,98',slant:'18,0 100,0 82,100 0,100',arrow:'0,35 62,35 62,10 100,50 62,90 62,65 0,65'};
+const SHAPES={hexagon:'0,50 25,0 75,0 100,50 75,100 25,100',beam:'0,49 100,0 100,100 0,66',star:'50,2 61,37 98,37 68,59 79,95 50,73 21,95 32,59 2,37 39,37',triangle:'50,2 98,98 2,98',slant:'18,0 100,0 82,100 0,100',arrow:'0,35 62,35 62,10 100,50 62,90 62,65 0,65'};
 
 /* ---------- frames: objects that can hold a picture or the previous scene ---------- */
 const SCREEN={tv:[5,8,70,84],monitor:[2.5,3.5,95,81],phone:[5,3,90,94],polaroid:[6,5,88,75],cover:[5,5,90,90],spread:[3,4,94,92],billboard:[2,3,96,76],window:[1,9,98,90],plain:[0,0,100,100]};

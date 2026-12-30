@@ -55,6 +55,8 @@ Layouts with working coordinates are in `templates/layout-gallery.json`.
 | Decide if a launch created value | templates/cherry-effect.json | Product silhouette becomes two bars on a fixed scale. Pull out to a billboard, dive into individual sales and carry the incremental units into the break-even decision. |
 | Understand what a product does | templates/ticket-42.json | Keep one record identifiable. Reframe the request inside an operator display, zoom into the process and move a marker along elapsed time. Return to the customer. |
 | Predict an outcome, then learn why | templates/five-minutes.json | Turn a clock hand or change a physical quantity. Pause for a guess. Compare two model results on a common scale and return to the original question. |
+| Examine several parts of one system | templates/honeycomb.json | Use the Reel palette and a six-cell map. Enlarge one cell at a time for evidence, then restore the map for the decision. |
+| Tell a film, brand or portfolio story | templates/after-dark.json | Project an establishing shot, pull out to a monitor, zoom into a telling detail and bring back the opening motif. |
 | Follow a historical change | templates/history.json | Move from the setting to a broadcast, a printed source and a dated resolution. |
 | Evaluate an investment or review progress | templates/pitch.json or templates/project-report.json | Use the pitch's problem and economics or the review's milestones and decision. |
 
@@ -95,7 +97,7 @@ Layers. All take `id x y w h r` (degrees) `o` (opacity) `z` `enter delay shadow`
 | type | fields |
 |---|---|
 | text | `text` (use `\n` for line breaks), `size`, `color`, `style`: head or serif, `align`, `box` (label colour), `outline` |
-| shape | `shape`: rect, circle, star, triangle, slant, arrow. `color`, `radius` |
+| shape | `shape`: rect, circle, star, triangle, slant, arrow, hexagon (use h ≈ 0.866 × w), beam (projector cone). `color`, `radius` |
 | image | `src` (file name), `cutout` (white edge, for transparent PNGs), `mono`, `fit`, `focus` |
 | art | `art`: skyline, crowd, wall, rays, dots. `color`. Needs no image file |
 | frame | `frame`: tv, cover, spread, phone, monitor, polaroid, billboard, window, plain. `src` or `art` for its screen. `masthead`, `kicker` for cover. `caption` for polaroid |
@@ -105,7 +107,7 @@ Layers. All take `id x y w h r` (degrees) `o` (opacity) `z` `enter delay shadow`
 
 Text with `"count": true` counts its numbers up on arrival.
 
-Theme: `"theme": {"name": "noir|signal|ivory|boardroom|lab|forest|plum|blueprint", "colors": {}, "fonts": {"head": "", "body": ""}}`.
+Theme: `"theme": {"name": "noir|signal|ivory|boardroom|lab|forest|plum|blueprint|reel", "colors": {}, "fonts": {"head": "", "body": ""}}`.
 Write colours as `$bg $ink $accent $accent2 $muted $paper`. Default text colour is `$ink`.
 
 `enter`: rise, fade, zoom, pop, slide (with `from`: left, right, up, down), letters (title assembles).

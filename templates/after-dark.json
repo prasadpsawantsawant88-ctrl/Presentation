@@ -1,0 +1,1295 @@
+{
+ "title": "After Dark",
+ "theme": {
+  "name": "reel"
+ },
+ "cover": "book",
+ "scenes": [
+  {
+   "bg": "$accent",
+   "notes": "Imagine a city at dusk. We have ten seconds to tell the audience that someone has missed the last train. What should the camera show first?",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "projector",
+     "type": "shape",
+     "x": 132,
+     "y": 397,
+     "w": 379,
+     "h": 236,
+     "color": "$bg",
+     "radius": 34
+    },
+    {
+     "id": "lens",
+     "type": "shape",
+     "x": 502,
+     "y": 441,
+     "w": 79,
+     "h": 134,
+     "color": "$bg",
+     "radius": 10
+    },
+    {
+     "id": "beam",
+     "type": "shape",
+     "x": 554,
+     "y": 62,
+     "w": 1012,
+     "h": 774,
+     "color": "$bg",
+     "shape": "beam"
+    },
+    {
+     "id": "reel0",
+     "type": "shape",
+     "x": 138,
+     "y": 227,
+     "w": 184,
+     "h": 184,
+     "color": "$bg",
+     "shape": "circle"
+    },
+    {
+     "id": "pin0",
+     "type": "shape",
+     "x": 221,
+     "y": 310,
+     "w": 18,
+     "h": 18,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "hole00",
+     "type": "shape",
+     "x": 213,
+     "y": 247,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole01",
+     "type": "shape",
+     "x": 265,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole02",
+     "type": "shape",
+     "x": 245,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole03",
+     "type": "shape",
+     "x": 181,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole04",
+     "type": "shape",
+     "x": 161,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "reel1",
+     "type": "shape",
+     "x": 329,
+     "y": 227,
+     "w": 184,
+     "h": 184,
+     "color": "$bg",
+     "shape": "circle"
+    },
+    {
+     "id": "pin1",
+     "type": "shape",
+     "x": 412,
+     "y": 310,
+     "w": 18,
+     "h": 18,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "hole10",
+     "type": "shape",
+     "x": 404,
+     "y": 247,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole11",
+     "type": "shape",
+     "x": 456,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole12",
+     "type": "shape",
+     "x": 436,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole13",
+     "type": "shape",
+     "x": 372,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole14",
+     "type": "shape",
+     "x": 352,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 795,
+     "y": 334,
+     "w": 745,
+     "h": 143,
+     "text": "AFTER DARK",
+     "color": "$paper",
+     "size": 130,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 790,
+     "y": 526,
+     "w": 742,
+     "h": 52,
+     "text": "How to tell a story in three shots",
+     "color": "$ink",
+     "size": 36,
+     "align": "center"
+    },
+    {
+     "id": "tag",
+     "type": "text",
+     "x": 82,
+     "y": 82,
+     "w": 736,
+     "h": 43,
+     "text": "A FILM EDITING WORKSHOP",
+     "color": "#222122",
+     "size": 28,
+     "align": "left"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ],
+   "auto": 3
+  },
+  {
+   "bg": "$bg",
+   "notes": "Begin wide. Give the audience the city and the hour before introducing the commuter.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "beam",
+     "type": "shape",
+     "x": 30,
+     "y": 30,
+     "w": 1540,
+     "h": 840,
+     "color": "$accent"
+    },
+    {
+     "id": "reel1",
+     "type": "shape",
+     "x": 1050,
+     "y": 114,
+     "w": 348,
+     "h": 348,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "city",
+     "type": "art",
+     "x": 22,
+     "y": 379,
+     "w": 1556,
+     "h": 500,
+     "art": "skyline",
+     "color": "#222122"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 90,
+     "y": 122,
+     "w": 932,
+     "h": 131,
+     "text": "THE LAST TRAIN",
+     "color": "#222122",
+     "size": 119,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 95,
+     "y": 302,
+     "w": 815,
+     "h": 56,
+     "text": "A ten-second scene",
+     "color": "#222122",
+     "size": 39,
+     "align": "left"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ],
+   "auto": 4.5
+  },
+  {
+   "bg": "$bg",
+   "notes": "Hold this view for four seconds. The skyline establishes the setting. Now ask what we still need to know about the person.",
+   "transition": "pullout",
+   "layers": [
+    {
+     "id": "lens",
+     "type": "frame",
+     "x": 84,
+     "y": 189,
+     "w": 794,
+     "h": 524,
+     "frame": "monitor",
+     "shows": "previous"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 943,
+     "y": 260,
+     "w": 574,
+     "h": 109,
+     "text": "01   WIDE",
+     "color": "$paper",
+     "size": 97,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 943,
+     "y": 419,
+     "w": 574,
+     "h": 141,
+     "text": "Give the city four seconds.\nLet viewers find the city\nbefore you show the passenger.",
+     "color": "$paper",
+     "size": 37,
+     "align": "left"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Move from the city to one person. Hold for three seconds as the passenger watches the train leave.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "panel",
+     "type": "shape",
+     "x": 824,
+     "y": 22,
+     "w": 754,
+     "h": 856,
+     "color": "$accent"
+    },
+    {
+     "id": "reel1",
+     "type": "shape",
+     "x": 988,
+     "y": 149,
+     "w": 416,
+     "h": 416,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "city",
+     "type": "art",
+     "x": 824,
+     "y": 412,
+     "w": 754,
+     "h": 330,
+     "art": "skyline",
+     "color": "#222122"
+    },
+    {
+     "id": "ground",
+     "type": "shape",
+     "x": 824,
+     "y": 735,
+     "w": 754,
+     "h": 143,
+     "color": "#222122"
+    },
+    {
+     "id": "head",
+     "type": "shape",
+     "x": 1155,
+     "y": 367,
+     "w": 92,
+     "h": 92,
+     "color": "#222122",
+     "shape": "circle"
+    },
+    {
+     "id": "coat",
+     "type": "shape",
+     "x": 1112,
+     "y": 453,
+     "w": 179,
+     "h": 343,
+     "color": "#222122",
+     "radius": 83
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 95,
+     "y": 212,
+     "w": 684,
+     "h": 117,
+     "text": "02   MEDIUM",
+     "color": "$paper",
+     "size": 105,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 95,
+     "y": 379,
+     "w": 684,
+     "h": 141,
+     "text": "A passenger watches the train\npull away. Hold for three seconds.\nWhat did they miss?",
+     "color": "$paper",
+     "size": 37,
+     "align": "left"
+    },
+    {
+     "id": "watch",
+     "type": "shape",
+     "x": 1237,
+     "y": 559,
+     "w": 96,
+     "h": 96,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "clock",
+     "type": "icon",
+     "x": 1246,
+     "y": 568,
+     "w": 78,
+     "h": 78,
+     "icon": "clock",
+     "color": "#222122"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Cut to the watch. The train left at 23:59. The passenger was one minute late. Let the viewer work out the difference.",
+   "transition": {
+    "type": "dive",
+    "into": "watch"
+   },
+   "layers": [
+    {
+     "id": "watch",
+     "type": "shape",
+     "x": 94,
+     "y": 114,
+     "w": 653,
+     "h": 653,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "time",
+     "type": "text",
+     "x": 112,
+     "y": 335,
+     "w": 616,
+     "h": 182,
+     "text": "00:00",
+     "color": "#222122",
+     "size": 169,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 853,
+     "y": 228,
+     "w": 679,
+     "h": 124,
+     "text": "03   CLOSE",
+     "color": "$paper",
+     "size": 112,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "body",
+     "type": "text",
+     "x": 853,
+     "y": 402,
+     "w": 679,
+     "h": 141,
+     "text": "The last train left at 23:59.\nHold on the watch for the final\nthree seconds.",
+     "color": "$paper",
+     "size": 37,
+     "align": "left"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Together the three shots take ten seconds. Ask which moment should receive more time if we want the ending to feel lonelier.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "cut0",
+     "type": "shape",
+     "x": 96,
+     "y": 309,
+     "w": 551,
+     "h": 267,
+     "color": "$accent"
+    },
+    {
+     "id": "label0",
+     "type": "text",
+     "x": 96,
+     "y": 372,
+     "w": 551,
+     "h": 57,
+     "text": "CITY",
+     "color": "#222122",
+     "size": 46,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "seconds0",
+     "type": "text",
+     "x": 96,
+     "y": 455,
+     "w": 551,
+     "h": 61,
+     "text": "4 s",
+     "color": "#222122",
+     "size": 43,
+     "align": "center"
+    },
+    {
+     "id": "cut1",
+     "type": "shape",
+     "x": 656,
+     "y": 309,
+     "w": 411,
+     "h": 267,
+     "color": "$paper"
+    },
+    {
+     "id": "label1",
+     "type": "text",
+     "x": 656,
+     "y": 372,
+     "w": 411,
+     "h": 57,
+     "text": "PASSENGER",
+     "color": "#222122",
+     "size": 46,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "seconds1",
+     "type": "text",
+     "x": 656,
+     "y": 455,
+     "w": 411,
+     "h": 61,
+     "text": "3 s",
+     "color": "#222122",
+     "size": 43,
+     "align": "center"
+    },
+    {
+     "id": "cut2",
+     "type": "shape",
+     "x": 1076,
+     "y": 309,
+     "w": 411,
+     "h": 267,
+     "color": "#5a5957"
+    },
+    {
+     "id": "label2",
+     "type": "text",
+     "x": 1076,
+     "y": 372,
+     "w": 411,
+     "h": 57,
+     "text": "WATCH",
+     "color": "$paper",
+     "size": 46,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "seconds2",
+     "type": "text",
+     "x": 1076,
+     "y": 455,
+     "w": 411,
+     "h": 61,
+     "text": "3 s",
+     "color": "$paper",
+     "size": 43,
+     "align": "center"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 91,
+     "y": 81,
+     "w": 1412,
+     "h": 128,
+     "text": "THE FIRST CUT",
+     "color": "$paper",
+     "size": 116,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 96,
+     "y": 675,
+     "w": 1420,
+     "h": 52,
+     "text": "Four seconds for the city, then three each for the passenger and the watch.",
+     "color": "$ink",
+     "size": 36,
+     "align": "left"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Move two seconds from the city to the watch. The total stays ten seconds. Ask whether the longer pause makes the loss feel heavier.",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "cut0",
+     "type": "shape",
+     "x": 96,
+     "y": 309,
+     "w": 271,
+     "h": 267,
+     "color": "$accent"
+    },
+    {
+     "id": "label0",
+     "type": "text",
+     "x": 96,
+     "y": 372,
+     "w": 271,
+     "h": 57,
+     "text": "CITY",
+     "color": "#222122",
+     "size": 46,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "seconds0",
+     "type": "text",
+     "x": 96,
+     "y": 455,
+     "w": 271,
+     "h": 61,
+     "text": "2 s",
+     "color": "#222122",
+     "size": 43,
+     "align": "center"
+    },
+    {
+     "id": "cut1",
+     "type": "shape",
+     "x": 376,
+     "y": 309,
+     "w": 411,
+     "h": 267,
+     "color": "$paper"
+    },
+    {
+     "id": "label1",
+     "type": "text",
+     "x": 376,
+     "y": 372,
+     "w": 411,
+     "h": 57,
+     "text": "PASSENGER",
+     "color": "#222122",
+     "size": 46,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "seconds1",
+     "type": "text",
+     "x": 376,
+     "y": 455,
+     "w": 411,
+     "h": 61,
+     "text": "3 s",
+     "color": "#222122",
+     "size": 43,
+     "align": "center"
+    },
+    {
+     "id": "cut2",
+     "type": "shape",
+     "x": 796,
+     "y": 309,
+     "w": 691,
+     "h": 267,
+     "color": "#5a5957"
+    },
+    {
+     "id": "label2",
+     "type": "text",
+     "x": 796,
+     "y": 372,
+     "w": 691,
+     "h": 57,
+     "text": "WATCH",
+     "color": "$paper",
+     "size": 46,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "seconds2",
+     "type": "text",
+     "x": 796,
+     "y": 455,
+     "w": 691,
+     "h": 61,
+     "text": "5 s",
+     "color": "$paper",
+     "size": 43,
+     "align": "center"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 91,
+     "y": 81,
+     "w": 1412,
+     "h": 128,
+     "text": "A LONGER GOODBYE",
+     "color": "$paper",
+     "size": 116,
+     "align": "left",
+     "style": "head"
+    },
+    {
+     "id": "caption",
+     "type": "text",
+     "x": 96,
+     "y": 675,
+     "w": 1420,
+     "h": 52,
+     "text": "Take two seconds from the city and give them to the watch.",
+     "color": "$ink",
+     "size": 36,
+     "align": "left"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ]
+  },
+  {
+   "bg": "$accent",
+   "notes": "Invite the audience to describe a different ending using the same three shots. Which frame would they put first?",
+   "transition": "morph",
+   "layers": [
+    {
+     "id": "projector",
+     "type": "shape",
+     "x": 132,
+     "y": 397,
+     "w": 379,
+     "h": 236,
+     "color": "$bg",
+     "radius": 34
+    },
+    {
+     "id": "lens",
+     "type": "shape",
+     "x": 502,
+     "y": 441,
+     "w": 79,
+     "h": 134,
+     "color": "$bg",
+     "radius": 10
+    },
+    {
+     "id": "beam",
+     "type": "shape",
+     "x": 554,
+     "y": 62,
+     "w": 1012,
+     "h": 774,
+     "color": "$bg",
+     "shape": "beam"
+    },
+    {
+     "id": "reel0",
+     "type": "shape",
+     "x": 138,
+     "y": 227,
+     "w": 184,
+     "h": 184,
+     "color": "$bg",
+     "shape": "circle"
+    },
+    {
+     "id": "pin0",
+     "type": "shape",
+     "x": 221,
+     "y": 310,
+     "w": 18,
+     "h": 18,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "hole00",
+     "type": "shape",
+     "x": 213,
+     "y": 247,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole01",
+     "type": "shape",
+     "x": 265,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole02",
+     "type": "shape",
+     "x": 245,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole03",
+     "type": "shape",
+     "x": 181,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole04",
+     "type": "shape",
+     "x": 161,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "reel1",
+     "type": "shape",
+     "x": 329,
+     "y": 227,
+     "w": 184,
+     "h": 184,
+     "color": "$bg",
+     "shape": "circle"
+    },
+    {
+     "id": "pin1",
+     "type": "shape",
+     "x": 412,
+     "y": 310,
+     "w": 18,
+     "h": 18,
+     "color": "$paper",
+     "shape": "circle"
+    },
+    {
+     "id": "hole10",
+     "type": "shape",
+     "x": 404,
+     "y": 247,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole11",
+     "type": "shape",
+     "x": 456,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole12",
+     "type": "shape",
+     "x": 436,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole13",
+     "type": "shape",
+     "x": 372,
+     "y": 346,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "hole14",
+     "type": "shape",
+     "x": 352,
+     "y": 285,
+     "w": 34,
+     "h": 34,
+     "color": "$accent",
+     "shape": "circle"
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 786,
+     "y": 310,
+     "w": 741,
+     "h": 142,
+     "text": "YOUR CUT",
+     "color": "$paper",
+     "size": 129,
+     "align": "center",
+     "style": "head"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 846,
+     "y": 504,
+     "w": 646,
+     "h": 100,
+     "text": "What changes if we see\nthe watch first?",
+     "color": "$ink",
+     "size": 38,
+     "align": "center"
+    },
+    {
+     "id": "cut2",
+     "type": "shape",
+     "x": 150,
+     "y": 703,
+     "w": 349,
+     "h": 10,
+     "color": "$bg"
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "bottom",
+     "type": "shape",
+     "x": 18,
+     "y": 878,
+     "w": 1564,
+     "h": 4,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "left",
+     "type": "shape",
+     "x": 18,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    },
+    {
+     "id": "right",
+     "type": "shape",
+     "x": 1578,
+     "y": 18,
+     "w": 4,
+     "h": 860,
+     "color": "$paper",
+     "z": 90
+    }
+   ]
+  }
+ ]
+}

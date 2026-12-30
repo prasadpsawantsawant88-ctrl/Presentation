@@ -5,6 +5,8 @@ Borrow structure, coordinates and transitions. Replace all words, numbers and th
 
 | File | For |
 |---|---|
+| [after-dark.json](after-dark.json) | Film workshop or editorial portfolio. Projector, city, watch and a recut timeline in the Reel palette. |
+| [honeycomb.json](honeycomb.json) | Six-part analysis. Each cell expands in turn before returning to the overview. |
 | [cherry-effect.json](cherry-effect.json) | MBA launch case. Two cherries become sales bars. Separate switching from incremental demand, then decide. |
 | [ticket-42.json](ticket-42.json) | App journey. Follow a pickup ticket into a kitchen display, then move along a timed workflow. |
 | [five-minutes.json](five-minutes.json) | Quantitative lesson. Move a clock, pull out to a window, then zoom into a probability comparison. |

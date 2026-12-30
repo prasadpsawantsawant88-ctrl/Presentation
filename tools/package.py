@@ -12,7 +12,8 @@ target=root/'Cinematic-HTML-Kit-v8.zip'
 with TemporaryDirectory() as temp:
     examples = {}
     for name, slug in [('Signed-Chart','signed-chart'), ('The-Cherry-Effect','cherry-effect'),
-                       ('Ticket-42','ticket-42'), ('Five-Minutes','five-minutes')]:
+                       ('Ticket-42','ticket-42'), ('Five-Minutes','five-minutes'),
+                       ('After-Dark','after-dark'), ('Honeycomb','honeycomb')]:
         sample=Path(temp)/(name+'.html')
         subprocess.run([sys.executable,str(root/'engine/build.py'),str(root/'templates'/(slug+'.json')),str(sample)],check=True)
         examples['examples/'+sample.name]=sample

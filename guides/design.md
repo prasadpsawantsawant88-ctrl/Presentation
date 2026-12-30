@@ -12,6 +12,7 @@ Set `"theme": {"name": "..."}` and write colours as `$bg $ink $accent $accent2 $
 | lab | white, blue, orange | research, data, bright rooms |
 | forest | deep green, lime | sustainability, agriculture |
 | plum | aubergine, coral, yellow | culture, marketing |
+| reel | terracotta, charcoal, warm cream | cinematic essays, portfolios, case documentaries, honeycomb diagrams |
 | blueprint | blue, cyan | engineering, operations |
 
 Brand colours: `"theme": {"colors": {"accent": "#e4002b"}}`. Take them from the user's files.
@@ -39,3 +40,9 @@ Break lines yourself with `\n` so phrases stay together. Two families at most.
 ## The collage look
 Huge type, a cut-out subject in front of it, flat colour bands, one textured background
 (wood, cork, paper). Put the title at `z: 0` and the cut-out above it.
+
+## Reel
+
+Use the warm cinema palette for storytelling. Start on charcoal #343334 with cream #f1ddb5 titles and off-white #fff4df copy. Use terracotta #bc705b for the artwork or one large panel. Use near-black lettering on the terracotta. Reserve muted sand #d6c5b1 for secondary information on charcoal. Keep the fine cream border clear of text. Pair condensed live headings with short captions and monochrome photographs or silhouette art. Alternate a full composition, a split frame and a single focal detail. Keep colour and shape consistent for evidence.
+
+In a honeycomb, choose one clear question at the centre and up to six equally important categories around it. Carry each polygon and its label by ID as it enlarges. The area of a selected cell indicates focus only. Use a chart for quantitative comparison. Replace the example counts and check the sum if the categories partition a total.

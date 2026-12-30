@@ -8,7 +8,13 @@ Give an assistant a topic and optional source files. It chooses between a reusab
 
 The default cover takes its cue from a single business book. In **Crossing Zero**, the title word ZERO moves onto the chart axis as a loss becomes a gain. The live typography remains editable. Open **examples/Signed-Chart.html** in the extracted ZIP or load [the JSON](templates/signed-chart.json) in the engine.
 
-## Three cinematic examples
+## Reel · a vintage cinema theme
+
+Open **examples/After-Dark.html** for an eight-scene film workshop with a projector opening, monitor pull-out, watch close-up and an editable ten-second timeline. Open **examples/Honeycomb.html** for a nine-scene operations case with six expanding cells. Both are in the ZIP. The case data are fictional.
+
+Select the theme by asking for “Reel” or set `"theme":{"name":"reel"}`. Edit the [film sequence](templates/after-dark.json) or the [honeycomb](templates/honeycomb.json). Use the current engine for the projector beam and hexagons.
+
+## Three more cinematic examples
 
 ![Selected scenes from The Cherry Effect, Ticket 42 and Five Minutes](examples/Cinematic-Preview.jpg)
 
