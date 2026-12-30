@@ -33,6 +33,8 @@ with sync_playwright() as p:
       const check=(ok,msg)=>{if(!ok)throw Error(msg)};
       check([...document.fonts].some(f=>f.family==='KitOswald'),'Missing embedded face');
       await document.fonts.load('900 50px KitOswald');
+      deck={theme:{name:'ivory'},scenes:[]};
+      check(background(undefined)===theme().bg,'Missing background must follow theme');
       const layer=(kind,values,labels)=>({id:'sales',type:'chart',kind,values,labels});
       const use=(a,b)=>{deck=validate({scenes:[a,b].map(item=>({layers:[item]}))});};
       for(const kind of ['bar','hbar','line']){

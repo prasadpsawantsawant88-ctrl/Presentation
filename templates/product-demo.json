@@ -115,10 +115,10 @@
      "type": "text",
      "x": 100,
      "y": 90,
-     "w": 900,
+     "w": 750,
      "h": 120,
      "text": "1. Ask in plain words",
-     "size": 86,
+     "size": 72,
      "style": "head",
      "z": 0
     },

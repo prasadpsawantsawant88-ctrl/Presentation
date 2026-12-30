@@ -76,7 +76,8 @@
      "color": "#17140f",
      "z": 5
     }
-   ]
+   ],
+   "bg": "$bg"
   },
   {
    "notes": "All data are fictional. Each measure is monthly contribution in thousands of rupees. Follow North from a loss of ₹20,000.",
@@ -140,7 +141,8 @@
      "color": "#bb260c",
      "z": 5
     }
-   ]
+   ],
+   "bg": "$bg"
   },
   {
    "notes": "North now earns ₹25,000. This is a comparison of two monthly snapshots. The animation between them does not represent daily observations.",
@@ -204,7 +206,8 @@
      "color": "#bb260c",
      "z": 5
     }
-   ]
+   ],
+   "bg": "$bg"
   },
   {
    "notes": "Now rank the same branches without changing the values. North is second. What changed at North, and what evidence would help us investigate?",
@@ -268,7 +271,8 @@
      "color": "#bb260c",
      "z": 5
     }
-   ]
+   ],
+   "bg": "$bg"
   }
  ],
  "cover": "book"

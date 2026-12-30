@@ -95,7 +95,7 @@ const ICONS={user:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21c0-4 4-6 8-6s8 2 8 6'
 /* ---------- backgrounds ---------- */
 function background(b){
   b=paint(b);
-  if(!b)return'#0b0d12';
+  if(!b)return theme().bg||'#0b0d12';
   if(typeof b==='string')return b;
   if(Array.isArray(b))return`radial-gradient(ellipse at 50% 40%,${b[0]},${b[1]||b[0]} 100%)`;
   const c=b.colors||[];
