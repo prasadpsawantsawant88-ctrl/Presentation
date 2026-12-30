@@ -25,6 +25,10 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:"Libre Frankli
 #gate{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;gap:12px;padding:0 0 9vh;background:linear-gradient(#0000 50%,#000c)}
 button{font:600 14px/1 inherit;letter-spacing:.04em;color:#fff;background:#ffffff14;border:1px solid #fff5;border-radius:40px;padding:12px 20px;cursor:pointer;backdrop-filter:blur(8px)}
 button:hover,button:focus-visible{background:#fff;color:#000}
+body.book #gate{background:none;justify-content:flex-end;gap:6px;padding:0 2vw 2vh 0}
+body.book #gate button{background:#17120deb;font:600 clamp(10px,1vw,15px) system-ui;padding:.6em .86em}
+body.book #gate button:hover,body.book #gate button:focus-visible{background:#fff2dc;color:#211609}
+body.book #vig{display:none}
 #bar{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;z-index:50;color:#fff;font-size:13px;opacity:0;transition:opacity .3s;white-space:nowrap}
 #bar button{padding:8px 12px;font-size:12px;background:#000a}
 body.ui #bar,#bar:focus-within{opacity:1}
@@ -427,6 +431,7 @@ function start(withSound){
   t0talk=Date.now();
   sound=withSound;$('#gate').style.display='none';stopIntro();intro=!reduce;
   if(withSound)actx??=new AudioContext(),actx.resume();
+  if(deck.cover==='book'){settle(0);if(intro)schedule();return}
   // opening move: scene 1 builds itself from nothing
   const T=morph(-1,0);T.set(0);world.replaceChildren(T.root);const job=running={to:0,T};let t0=null;
   if(sound)whoosh(2,'open');
@@ -489,7 +494,7 @@ addEventListener('beforeprint',buildPrint);
 const ACT={pdf:()=>{buildPrint();print()},prev:()=>{stopIntro();go((running?running.to:cur)-1)},next:()=>{stopIntro();go((running?running.to:cur)+1)},
   notes:()=>{const n=$('#notes');n.style.display=n.style.display?'':'block';fit()},full:()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen(),
   replay:()=>start(sound),load:()=>{stopIntro();$('#json').value=JSON.stringify(deck,null,1);$('#dlg').showModal()},save};
-function syncSkip(){$('#skip').style.display=deck.scenes.some(s=>s.auto!=null)?'':'none'}
+function syncSkip(){document.body.classList.toggle('book',deck.cover==='book');$('#skip').style.display=deck.scenes.some(s=>s.auto!=null)?'':'none'}
 function fit(){const nh=$('#notes').style.display?$('#notes').offsetHeight:0,h=innerHeight-nh,s=Math.min(innerWidth/W,h/H);$('#stage').style.transform=`translate(-50%,-50%) translateY(${-nh/2}px) scale(${s})`}
 $('#bar').onclick=e=>{const a=e.target.dataset.a;a&&ACT[a]();e.target.blur?.()};
 $('#play').onclick=()=>start(true);$('#silent').onclick=()=>start(false);$('#skip').onclick=skipIntro;$('#load').onclick=ACT.load;$('#build').onclick=build;$('#close').onclick=()=>$('#dlg').close();

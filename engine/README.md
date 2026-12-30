@@ -78,3 +78,6 @@ Use templates/signed-chart.json as a working example. Each chart has an id for t
 - The scale covers the whole compatible series. Give every state the same explicit min and max to fix it yourself. Include all values, plus zero for bars. Separate a value change from a sort. The motion shows two snapshots, never measured intermediate values.
 - Different measures, entities, scales, kinds or unkeyed data require a new view. When reusing a layer box across different chart types its contents dissolve. Donuts require nonnegative parts with a positive sum.
 - The default heading face is embedded Oswald Bold. Other font overrides require matching fonts at presentation time.
+
+## Book cover
+Default to one professional book-jacket design filling the widescreen canvas directly. Use top-level `"cover":"book"`. The controls sit at bottom right, the first scene stays composed when Play is pressed, and `auto` sets its hold. Use large live title typography with intentional line breaks, one illustration or graphic idea and a short supporting line. No physical book or bookshelf. Carry a title word or visual into the next scene through the same layer id. In templates/signed-chart.json ZERO becomes the chart baseline label. See resources/Cover.md for other treatments.

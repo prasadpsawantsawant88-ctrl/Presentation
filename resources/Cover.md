@@ -1,3 +1,16 @@
+# A single book cover in widescreen
+
+The default first frame is a flat, full-bleed 16:9 jacket design. Give the viewer a clear reading order at thumbnail scale. Do not depict books, spines, shelves, bestseller badges, reviews or invented author credits. Use a supplied author or team line only when relevant. Let brand requirements and explicit creative requests override these defaults.
+
+1. Find the shortest honest title. Keep an exact required title intact. Break it where a spoken phrase ends. Emphasise one word by scale, weight or ink colour.
+2. Choose a memorable visual idea from this talk. A compositional decision can express the idea even without artwork. Keep the illustration and headline visually interdependent. The subject must remain recognisable without an explanatory paragraph.
+3. On 1600 × 900, try a left margin near 80, a compact series line, one or two dominant lines of type, then a short supporting phrase in a complementary face. Match the actual optical widths. A second option is centred stacked type with a single symbol interrupting the rhythm. Do not force short-word proportions onto long academic titles.
+4. Limit the palette to paper, ink and a purposeful accent. Change materials and colours for each topic. Keep text live. Use art without baked-in words, preserving clean space behind the headline. Check the actual glyphs after fonts load.
+5. Open directly on the finished composition. Carry a word or motif into the first meaningful exhibit. In templates/signed-chart.json, ZERO shrinks into the zero-axis label. The red emphasis passes to the branch that crosses it. Choose another motif for a different topic.
+6. In engine JSON use top-level "cover": "book" to keep the opening still and the controls at the lower right. Reserve space there. Use auto on the cover if the first transition should follow Play automatically. Place the same ID and identical text in the next frame for a moving title word.
+
+The following film-poster techniques are optional variations when the topic or brief calls for them.
+
 # Art direction for a film-poster cover
 
 Start with a single line about the subject. A price cut threatens margin. A user must find one exception among thousands. A decision made long ago still shapes a city. Choose the visual that expresses that line with the least explanation.

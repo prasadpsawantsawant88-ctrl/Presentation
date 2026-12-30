@@ -4,7 +4,9 @@ Give an assistant a topic and optional source files. It chooses between a reusab
 
 **[Download the V8 upload ZIP](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/Cinematic-HTML-Kit-v8.zip)**
 
-[![Price War animated cover](examples/Price-War.webp)](examples/Price-War.html)
+![Crossing Zero · widescreen book cover](examples/Crossing-Zero.jpg)
+
+The default cover takes its cue from a single business book. In **Crossing Zero**, the title word ZERO moves onto the chart axis as a loss becomes a gain. The live typography remains editable. Open **examples/Signed-Chart.html** in the extracted ZIP or load [the JSON](templates/signed-chart.json) in the engine.
 
 ## Start a talk
 

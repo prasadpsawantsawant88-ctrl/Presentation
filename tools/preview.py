@@ -16,5 +16,5 @@ with sync_playwright() as pw:
     browser=pw.chromium.launch()
     page=browser.new_page(viewport={"width":1600,"height":900},offline=True)
     page.goto(index.as_uri())
-    page.screenshot(path=folder/"preview.jpg",full_page=True,quality=86)
+    page.screenshot(path=folder/"preview.jpg",full_page=True,type='jpeg',quality=86)
     browser.close()
