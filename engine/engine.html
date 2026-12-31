@@ -48,7 +48,7 @@ dialog p{font-size:14px;line-height:1.5;margin-bottom:8px}
 <nav id="bar"><button data-a="prev" aria-label="Previous">←</button><span id="count"></span><button data-a="next" aria-label="Next">→</button><button data-a="notes">Notes (N)</button><button data-a="full">Fullscreen (F)</button><button data-a="replay">Replay (R)</button><button data-a="load">Load deck</button><button data-a="save">Save HTML</button><button data-a="pdf">PDF (P)</button></nav>
 <aside id="notes"><span id="timer"></span><div id="ntext"></div></aside>
 <div id="print"></div>
-<dialog id="dlg"><p>Paste the deck JSON from your AI assistant. To use pictures, select them too: a layer with <code>"src":"kohl.png"</code> picks up the file of that name.</p><p><input type="file" id="files" multiple accept="image/*,.json"></p><textarea id="json" spellcheck="false"></textarea><div id="err"></div><button id="build">Build deck</button> <button id="close">Close</button></dialog>
+<dialog id="dlg"><p>Paste the deck JSON from your AI assistant. To use pictures, select them too: a layer with <code>"src":"kohl.png"</code> picks up the file of that name.</p><p><input type="file" id="files" multiple accept="image/*,video/*,.json"></p><textarea id="json" spellcheck="false"></textarea><div id="err"></div><button id="build">Build deck</button> <button id="close">Close</button></dialog>
 <script type="application/json" id="deck">
 {"title":"Cinematic deck","scenes":[{"bg":["#1a1f2e","#05070b"],"layers":[{"id":"t","type":"text","text":"Load a deck","x":200,"y":340,"w":1200,"h":180,"size":150,"style":"head","align":"center","enter":"letters"},{"id":"s","type":"text","text":"Press “Load a deck” and paste the JSON from your AI assistant","x":300,"y":540,"w":1000,"h":50,"size":30,"align":"center","color":"#aab"}]}]}
 </script>
@@ -229,10 +229,55 @@ function chartMotion(d,A,B){
 }
 /* entrance animation inside a layer: bars grow, lines draw, numbers count up */
 function inner(d,L,p){
+  if(L.type==='tree')d.querySelectorAll('.twig').forEach(g=>g.style.opacity=clamp(p*3-g.dataset.depth*.8));
   if(L.type==='chart'){const q=out(p);d.querySelectorAll('.gy').forEach(e=>e.style.transform=`scaleY(${q})`);d.querySelectorAll('.gx').forEach(e=>e.style.transform=`scaleX(${q})`);
     d.querySelectorAll('.draw').forEach(e=>{e.style.strokeDasharray=1;e.style.strokeDashoffset=1-q});d.querySelectorAll('.dot').forEach((e,k,a)=>e.style.opacity=clamp((q*1.1-k/a.length)*4));
     d.querySelectorAll('.arc').forEach(e=>e.style.strokeDasharray=`${e.dataset.f*q} 1`)}
   if(L.type==='text'&&L.count&&L.enter!=='letters')d.firstChild.textContent=String(L.text).replace(/\d[\d,]*(\.\d+)?/g,m=>{const dp=(m.split('.')[1]||'').length,n=+m.replace(/,/g,'')*out(p);return m.includes(',')?n.toLocaleString(L.locale||'en-IN',{minimumFractionDigits:dp,maximumFractionDigits:dp}):n.toFixed(dp)});
+}
+
+/* ---------- Shorts techniques: masks, cut-through lettering, video, hierarchy, corner pinning ---------- */
+const hexagon=(x,y,w,h)=>`M${x},${y+h/2}L${x+w/4},${y}H${x+w*.75}L${x+w},${y+h/2}L${x+w*.75},${y+h}H${x+w/4}Z`;
+function maskURL(name){
+  const id='kit-mask-'+name;
+  if(!document.getElementById(id)){
+    let d='';
+    if(name==='honeycomb'){const w=.31,h=.25;[[1,0],[2,.5],[3,0],[0,.5],[1,1],[2,1.5],[3,1],[0,1.5],[1,2],[2,2.5],[3,2],[0,2.5],[1,3],[3,3]].forEach(([c,r])=>d+=hexagon(c*w*.745,r*h,w*.96,h*.96))}
+    else if(name==='hexagon')d=hexagon(0,0,1,1);
+    else if(name==='circle')d='M0,.5a.5,.5 0 1 0 1,0a.5,.5 0 1 0-1,0Z';
+    else if(name==='wave')d='M0,.3C.17,.02 .33,.02 .5,.3S.83,.58 1,.3V.7C.83,.98 .67,.98 .5,.7S.17,.42 0,.7Z';
+    else return'';
+    const h=document.createElement('div');h.innerHTML=`<svg width="0" height="0" style="position:absolute" data-kit-mask><clipPath id="${id}" clipPathUnits="objectBoundingBox"><path d="${d}"/></clipPath></svg>`;document.body.append(h.firstChild);
+  }
+  return`url(#${id})`;
+}
+let koCount=0;
+function knockout(L){           // drawn in a fixed 1600x900 space, so enlarging the layer zooms through the letters
+  const id='kit-ko-'+(++koCount),lines=String(L.text||'').split('\n'),size=L.size,x=L.tx??800,y=L.ty??450;
+  const panel=L.points?`<polygon points="${L.points}" fill="${L.color}"/>`:`<rect width="1600" height="900" fill="${L.color}"/>`;
+  return svg('0 0 1600 900',`<mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900"><rect width="1600" height="900" fill="#fff"/>${lines.map((l,i)=>`<text x="${x}" y="${y+(i-(lines.length-1)/2)*size*.98+size*.36}" text-anchor="middle" font-family="KitOswald,Anton,Impact,sans-serif" font-weight="900" font-size="${size}" fill="#000">${esc(l)}</text>`).join('')}</mask><g mask="url(#${id})">${panel}</g>`);
+}
+const videos=new Map();
+function video(L){
+  const key=L.id+'|'+L.src;let v=videos.get(key);
+  if(!v){v=document.createElement('video');v.className='fill';Object.assign(v,{muted:true,loop:true,playsInline:true,autoplay:!reduce,preload:'auto'});v.src=src(L.src);videos.set(key,v)}
+  v.style.objectFit=L.fit||'cover';return v;
+}
+const playVideos=()=>{if(!reduce)document.querySelectorAll('#world video').forEach(v=>v.play().catch(()=>{}))};
+function tree(L){              // items: ["Head","  Child","    Grandchild"]: two spaces per level
+  const nodes=[],stack=[],roots=[];
+  (L.items||[]).forEach(raw=>{const depth=Math.floor(raw.match(/^ */)[0].length/2),n={label:raw.trim(),depth,kids:[]};stack.length=Math.min(depth,stack.length);const up=stack[stack.length-1];(up?up.kids:roots).push(n);n.depth=stack.length;n.up=up;stack.push(n);nodes.push(n)});
+  let leaf=0;const spread=n=>{n.x=n.kids.length?n.kids.map(spread).reduce((a,b)=>a+b,0)/n.kids.length:leaf++;return n.x};roots.forEach(spread);
+  const cw=1600/Math.max(1,leaf),deep=Math.max(0,...nodes.map(n=>n.depth))+1,ch=600/deep,bw=Math.min(cw*.9,340),bh=Math.min(ch*.55,100),px=n=>(n.x+.5)*cw,py=n=>n.depth*ch+(ch-bh)/2;
+  const t=theme();
+  return svg('0 0 1600 600',nodes.map(n=>`<g class="twig" data-depth="${n.depth}">${n.up?`<path d="M${px(n.up)} ${py(n.up)+bh}V${py(n)-(ch-bh)/2}H${px(n)}V${py(n)}" fill="none" stroke="${L.line||t.muted}" stroke-width="3"/>`:''}<rect x="${px(n)-bw/2}" y="${py(n)}" width="${bw}" height="${bh}" rx="8" fill="${n.depth?L.color||t.paper:L.accent||t.accent}"/><text x="${px(n)}" y="${py(n)+bh/2+11}" text-anchor="middle" font-size="${Math.min(34,bw/Math.max(6,n.label.length)*1.7)}" font-weight="700" fill="${L.ink||'#111'}">${esc(n.label)}</text></g>`).join(''),'xMidYMid meet');
+}
+/* corner pin: four [x%,y%] points (top-left, top-right, bottom-right, bottom-left) */
+function pin(w,h,c){
+  const[p0,p1,p2,p3]=c.map(([x,y])=>[x*w/100,y*h/100]);
+  const dx1=p1[0]-p2[0],dx2=p3[0]-p2[0],dx3=p0[0]-p1[0]+p2[0]-p3[0],dy1=p1[1]-p2[1],dy2=p3[1]-p2[1],dy3=p0[1]-p1[1]+p2[1]-p3[1],det=dx1*dy2-dx2*dy1;
+  const g=(dx3*dy2-dx2*dy3)/det,k=(dx1*dy3-dx3*dy1)/det;
+  return`matrix3d(${(p1[0]-p0[0]+g*p1[0])/w},${(p1[1]-p0[1]+g*p1[1])/w},0,${g/w},${(p3[0]-p0[0]+k*p3[0])/h},${(p3[1]-p0[1]+k*p3[1])/h},0,${k/h},0,0,1,0,${p0[0]},${p0[1]},0,1)`;
 }
 
 /* ---------- layers ---------- */
@@ -246,12 +291,20 @@ function node(L,i,depth){
     if(L.enter==='letters'){String(L.text).split(/(\s+)/).forEach(word=>{if(!word.trim())return t.append(word);const w=t.appendChild(document.createElement('span'));w.style.whiteSpace='nowrap';
       [...word].forEach(c=>{const s=w.appendChild(document.createElement('span'));s.className='ch';s.textContent=c})})}
     else t.textContent=L.text;
+    if(L.src||L.gradient){t.style.backgroundImage=L.src?`url("${src(L.src)}")`:`linear-gradient(100deg,${L.gradient})`;t.style.backgroundSize='cover';t.style.backgroundPosition='center';t.style.webkitBackgroundClip=t.style.backgroundClip='text';t.style.webkitTextFillColor='transparent'}
     if(L.box){t.style.background=L.box;t.style.padding='.12em .3em'}
     if(L.outline)t.style.cssText+=`;-webkit-text-stroke:2px ${L.outline};color:transparent!important`;
   }else if(L.type==='shape'){
     const k=L.shape||'rect';
-    if(SHAPES[k])d.innerHTML=svg('0 0 100 100',`<polygon points="${SHAPES[k]}"/>`);
+    if(k==='path')d.innerHTML=svg('0 0 100 100',`<path d="${esc(L.d)}" fill="${L.color||'#fff'}"/>`);
+    else if(SHAPES[k])d.innerHTML=svg('0 0 100 100',`<polygon points="${SHAPES[k]}"/>`);
     else el('fill',k==='circle'?'border-radius:50%':`border-radius:${L.radius||0}px`,d);
+  }else if(L.type==='knockout'){
+    d.innerHTML=knockout(L);
+  }else if(L.type==='video'){
+    d.append(video(L));
+  }else if(L.type==='tree'){
+    d.innerHTML=tree(L);
   }else if(L.type==='art'){
     d.innerHTML=art(L.art,L.color);
   }else if(L.type==='image'){
@@ -280,15 +333,24 @@ function node(L,i,depth){
   }
   return d;
 }
+/* masks apply to whatever picture the layer holds */
+const masked=(d,L)=>{if(L.mask&&d.firstChild)d.firstChild.style.clipPath=maskURL(L.mask)};
 /* place a node for a state. Text is laid out at its target size and scaled, so it never re-wraps mid-flight. */
 function place(d,L,s){
   d.style.transform=`translate(${s.x}px,${s.y}px) translate(${s.w/2}px,${s.h/2}px) rotate(${s.r}deg) scale(${s.k??1}) translate(${-s.w/2}px,${-s.h/2}px)`;
   d.style.width=s.w+'px';d.style.height=s.h+'px';d.style.opacity=s.o;d.style.filter=s.blur>.3?`blur(${s.blur}px)`:'';
+  d.style.clipPath=s.clip&&s.clip.some(v=>v)?`inset(${s.clip.map(v=>v+'%').join(' ')})`:'';
+  if(L.corners&&d.firstChild){d.firstChild.style.transformOrigin='0 0';d.firstChild.style.transform=pin(s.w,s.h,L.corners)}
+  masked(d,L);
+  if(L.type==='knockout'){   // zoom toward `at`; past 8x the panel fades, because browsers cannot draw very large letters
+    const z=s.zoom||1,k=Math.min(z,10),[ax,ay]=L.at||[800,450],px=(ax-80)/.9,py=(ay-45)/.9,v=d.firstChild;
+    v.setAttribute('viewBox',`${px-px/k} ${py-py/k} ${1600/k} ${900/k}`);v.style.opacity=clamp((10-z)/3);
+  }
   if(L.type==='text'){const t=d.firstChild,k=s.size/L.size;t.style.width=L.w+'px';t.style.fontSize=L.size+'px';t.style.transform=`scale(${k})`;if(!L.outline)t.style.color=s.color}
-  if(L.type==='shape'){const f=d.querySelector('polygon')||d.firstChild;f.style[f.tagName==='polygon'?'fill':'background']=s.color||'#fff';if(f.tagName!=='polygon')f.style.borderRadius=s.radius+'px'}
+  if(L.type==='shape'&&L.shape!=='path'){const f=d.querySelector('polygon')||d.firstChild;f.style[f.tagName==='polygon'?'fill':'background']=s.color||'#fff';if(f.tagName!=='polygon')f.style.borderRadius=s.radius+'px'}
 }
 const corner=L=>L.type!=='shape'?0:L.shape==='circle'?Math.min(L.w,L.h)/2:L.radius||0;
-const state=L=>({radius:corner(L),x:L.x,y:L.y,w:L.w,h:L.h,r:L.r,o:L.o,size:L.size,color:L.color});
+const state=L=>({zoom:L.zoom||1,clip:L.clip||[0,0,0,0],radius:corner(L),x:L.x,y:L.y,w:L.w,h:L.h,r:L.r,o:L.o,size:L.size,color:L.color});
 
 /* ---------- auto-fit: text that would spill out of its box is made smaller when the deck loads ---------- */
 function fitText(){
@@ -332,7 +394,7 @@ function morph(A,B){
   const a=new Map(layers(A).map(L=>[L.id,L])),b=new Map(layers(B).map(L=>[L.id,L])),parts=[];
   let ni=0,no=0;
   const form=x=>x==='circle'||x==='rect'||!x?'box':x;
-  const same=(x,y)=>x.type==='chart'?compatible(x,y)&&chartKind(x)!=='donut':x.icon===y.icon&&JSON.stringify(x.rows)===JSON.stringify(y.rows)&&x.type===y.type&&x.text===y.text&&x.src===y.src&&x.art===y.art&&form(x.shape)===form(y.shape)&&x.style===y.style&&x.frame===y.frame&&x.shows===y.shows;
+  const same=(x,y)=>x.type==='chart'?compatible(x,y)&&chartKind(x)!=='donut':x.icon===y.icon&&JSON.stringify(x.rows)===JSON.stringify(y.rows)&&x.type===y.type&&x.text===y.text&&x.src===y.src&&x.art===y.art&&form(x.shape)===form(y.shape)&&x.style===y.style&&x.frame===y.frame&&x.shows===y.shows&&x.mask===y.mask&&x.points===y.points&&x.d===y.d&&JSON.stringify([x.items,x.corners,x.gradient])===JSON.stringify([y.items,y.corners,y.gradient]);
   for(const[id,L]of a){
     const M=b.get(id);
     if(M&&same(L,M)){                                   // matched: one object travels
@@ -340,7 +402,7 @@ function morph(A,B){
       const update=marks?chartMotion(d,L,M):null;root.append(d);
       const sa=state(L),sb=state(M),turn=((sb.r-sa.r)%360+540)%360-180;
       parts.push(t=>{const q=ease(seg(t,.06,.94)),s={};for(const k of['x','y','w','h','o','size','radius'])s[k]=lerp(sa[k],sb[k],q);
-        s.r=sa.r+turn*q;s.y-=Math.sin(Math.PI*q)*(M.arc??0);s.color=sa.color&&sb.color?mix(sa.color,sb.color,q):sb.color;d.style.zIndex=q<.5?L.z:M.z;place(d,M,s);if(update)update(q)});
+        s.r=sa.r+turn*q;s.zoom=sa.zoom*Math.pow(sb.zoom/sa.zoom,q);s.clip=sa.clip.map((v,i)=>lerp(v,sb.clip[i],q));s.y-=Math.sin(Math.PI*q)*(M.arc??0);s.color=sa.color&&sb.color?mix(sa.color,sb.color,q):sb.color;d.style.zIndex=q<.5?L.z:M.z;place(d,M,s);if(update)update(q)});
     }else if(M){                                        // same id, new content: the box morphs while the insides cross-dissolve
       const d1=node(L,A,0),d2=node(M,B,0);root.append(d1,d2);
       parts.push(t=>{const q=ease(seg(t,.08,.92)),s={};for(const k of['x','y','w','h','r','size','radius'])s[k]=lerp(state(L)[k],state(M)[k],q);
@@ -393,11 +455,18 @@ function wipe(A,B){
     a.style.transform=`translate(${-ease(seg(t,0,.5))*120}px,0)`;b.style.transform=`translate(${(1-out(seg(t,.5,1)))*120}px,0)`;
     [...$('#bands').children].forEach((n,i)=>{const p=ease(seg(t,i*.07,.86+i*.07));n.style.transform=`translateX(${lerp(-2700,2100,p)}px) skewX(-14deg)`})}};
 }
-const KINDS={morph,pullout,dive,wipe,cut:(A,B)=>({root:sceneWrap(B),dur:1,set(){}})};
+/* push: the next slide shoves the current one out */
+function push(A,B){
+  const root=el('cam'),a=sceneEl(A),b=sceneEl(B);root.append(a,b);
+  const v=VEC[deck.scenes[B].transition?.from]||[0,1];
+  return{root,dur:1100,set:t=>{const q=ease(t);a.style.transform=`translate(${-v[0]*W*q}px,${-v[1]*H*q}px)`;b.style.transform=`translate(${v[0]*W*(1-q)}px,${v[1]*H*(1-q)}px)`}};
+}
+const KINDS={push,morph,pullout,dive,wipe,cut:(A,B)=>({root:sceneWrap(B),dur:1,set(){}})};
 const sceneWrap=i=>{const r=el('cam');r.append(sceneEl(i));return r};
 
 /* ---------- player ---------- */
 const world=$('#world');
+new MutationObserver(playVideos).observe(world,{childList:true});
 function settle(i){
   cur=i;running=null;$('#bands').innerHTML='';world.replaceChildren(sceneWrap(i));
   $('#count').textContent=`${i+1} / ${deck.scenes.length}`;$('#ntext').textContent=deck.scenes[i].notes||'No notes for this slide.';
@@ -453,7 +522,7 @@ function whoosh(sec,type){
 function validate(D){
   if(!D||!Array.isArray(D.scenes)||!D.scenes.length)throw Error('The deck needs a non-empty "scenes" list.');
   D.scenes.forEach((s,i)=>{const seen=new Set;(s.layers||[]).forEach(L=>{const w=`Scene ${i+1}, layer "${L.id||'?'}": `;
-    if(!['text','shape','image','frame','art','chart','table','icon'].includes(L.type))throw Error(w+'unknown type '+L.type);
+    if(!['text','shape','image','frame','art','chart','table','icon','knockout','video','tree'].includes(L.type))throw Error(w+'unknown type '+L.type);
     if(L.type==='chart'){
       const v=L.values;
       if(!Array.isArray(v)||!v.length||!v.every(Number.isFinite))throw Error(w+'provide finite numeric values');
@@ -484,7 +553,7 @@ function save(){
   const doc=document.documentElement.cloneNode(true);
   doc.querySelector('#deck').textContent=safe(deck);doc.querySelector('#assets').textContent=safe(assets);
   for(const s of['#world','#bands','#count','#ntext','#timer','#print','#json','#err'])doc.querySelector(s).textContent='';
-  doc.querySelector('#gate').removeAttribute('style');doc.querySelector('#load').style.display='none';doc.querySelector('#notes').removeAttribute('style');
+  doc.querySelectorAll('[data-kit-mask]').forEach(n=>n.remove());doc.querySelector('#gate').removeAttribute('style');doc.querySelector('#load').style.display='none';doc.querySelector('#notes').removeAttribute('style');
   doc.querySelector('dialog').removeAttribute('open');doc.querySelector('body').removeAttribute('class');doc.querySelector('title').textContent=deck.title||'Cinematic deck';
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>\n'+doc.outerHTML],{type:'text/html'}));
   a.download=(deck.title||'presentation').replace(/[^\p{L}\p{N}]+/gu,'-')+'.html';a.click();
@@ -513,7 +582,7 @@ addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.a
 let idle;addEventListener('mousemove',()=>{document.body.classList.add('ui');clearTimeout(idle);idle=setTimeout(()=>document.body.classList.remove('ui'),2200)});
 addEventListener('resize',fit);
 document.title=deck.title||'Cinematic deck';fit();settle(0);
-document.fonts?.ready.then(()=>{fitText();running||settle(cur)});
+document.fonts?.load('900 100px KitOswald').then(()=>{fitText();running||settle(cur)});
 syncSkip();
 if(deck.title!=='Cinematic deck')$('#load').style.display='none';
 /* hooks for tools/check.py */

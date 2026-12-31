@@ -28,6 +28,7 @@
 - [guides/images.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/images.md)
 - [guides/delivery.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/delivery.md)
 - [guides/troubleshooting.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/troubleshooting.md)
+- [guides/techniques.md](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/guides/techniques.md)
 
 ## Templates
 - [templates/business-case.json](https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/Presentation/main/templates/business-case.json)

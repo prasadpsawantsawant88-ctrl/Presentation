@@ -1,5 +1,8 @@
 # Templates
 
+`techniques.json` shows effects from short videos: honeycomb, cut-through lettering, video headline,
+split card, hierarchy, tilted screen and reveal quiz. See [the guide](../guides/techniques.md).
+
 Each is a complete, working deck. Content is fictional or illustrative except `history.json`.
 Borrow structure, coordinates and transitions. Replace all words, numbers and theme choices.
 
