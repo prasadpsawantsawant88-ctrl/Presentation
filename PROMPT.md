@@ -156,6 +156,21 @@ When a short title and a strong silhouette fit, try a foreground subject crossin
 ## Book cover
 Default to one professional book-jacket design filling the widescreen canvas directly. Use top-level `"cover":"book"`. The controls sit at bottom right, the first scene stays composed when Play is pressed, and `auto` sets its hold. Use large live title typography with intentional line breaks, one illustration or graphic idea and a short supporting line. No physical book or bookshelf. Carry a title word or visual into the next scene through the same layer id. In templates/signed-chart.json ZERO becomes the chart baseline label. See resources/Cover.md for other treatments.
 
+## Extra layers and effects
+Recipes and source videos: `../guides/techniques.md`. Working scenes: `../templates/techniques.json`.
+
+| feature | fields |
+|---|---|
+| `knockout` layer | letters cut out of a panel: `text`, `size`, `color`, `tx`, `ty` (text centre on 1600x900), `points` (panel polygon), `zoom` (1 to 12; morphs) and `at` (point the zoom heads for) |
+| `video` layer | `src`: a short muted loop, .webm or .mp4, a few MB at most. `fit` |
+| `tree` layer | `items`: list of labels, two leading spaces per level. `color`, `accent`, `line`, `ink` |
+| `mask` | on image, art or video: honeycomb, hexagon, circle, wave |
+| `clip` | `[top, right, bottom, left]` percent hidden; morphs |
+| `corners` | four `[x%, y%]` points, clockwise from top-left, to fit a picture onto a tilted screen |
+| picture or gradient lettering | on text: `src` (image) or `gradient` (list of colours) |
+| `"shape": "path"` | `d`: SVG path on a 100 x 100 box, with `color` |
+| transition push | `{"type": "push", "from": "down"}` (also left, right, up) |
+
 
 # Story structures
 
@@ -225,6 +240,40 @@ scenes honestly, wipe or cut. The engine honours the system's reduced-motion set
 
 ## Charts
 For repeated bar, hbar and line marks, follow the chart identity rules in engine/README.md. Preserve the plot box for a fair comparison. Use negatives as numbers. Never reverse their signs to make lengths positive. A motion between unlike measures must not imply a data match. Prefer a deliberate cut or reveal. Choose custom HTML when a task needs a different representation, such as a bar dividing into tracked purchases.
+
+
+# Techniques from short videos
+
+Ideas collected from PowerPoint short videos, rebuilt for this engine. Each recipe is a scene or two
+in [`templates/techniques.json`](../templates/techniques.json). Copy the structure, not the words or
+pictures. Use one or two in a talk, where the technique explains something.
+
+| Ask for | Source | Recipe |
+|---|---|---|
+| Honeycomb opening, then push | [short](https://www.youtube.com/shorts/cHB7hPuMbPk) | `image` with `"mask": "honeycomb"`; next scene `"transition": {"type": "push", "from": "down"}` |
+| Poll or quiz | [short](https://www.youtube.com/shorts/PZFHUf_EZ6g) | question scene, then a copy with the answer raised and the others at `"o": 0.3`. Voting is by hands |
+| Video behind a cut-out headline | [short](https://www.youtube.com/shorts/AUK9W3FyCA0) | `video` layer, then a `knockout` above it with `points` for a slanted panel |
+| Zoom through lettering | [short](https://www.youtube.com/shorts/6XCrMQea2Y0) | `image`, then `knockout`; next scene the same ids with `"zoom": 12, "at": [x, y]` inside a letter |
+| Split card that opens | [short](https://www.youtube.com/shorts/YDTi0JPJ2zc) | one image twice with `"clip": [0,50,0,0]` and `[0,0,0,50]`; next scene move the halves apart and fade in a card |
+| Zoomable contents page | [playlist](https://www.youtube.com/playlist?list=PLoyECfvEFOjZdvjCllWktrNhfM1Hjehub) | one `frame` per chapter; `{"type": "dive", "into": "chapter-2"}` |
+| Plain Morph | [1](https://www.youtube.com/shorts/4sWubfXVr-E), [2](https://www.youtube.com/shorts/XTImevgo-is) | same `id` on two scenes, new position or size |
+| Cinematic storytelling | [short](https://www.youtube.com/shorts/Q9WJOxTMrfQ) | see [motion.md](motion.md) and `templates/history.json` |
+| Skyline that travels | [short](https://www.youtube.com/shorts/h0omCD3e9o0) | `art: "skyline"` wider than the canvas, same id, moved left on each scene |
+| Hierarchy from bullets | [short](https://www.youtube.com/shorts/M3bLVquHhpM) | `tree` layer with indented `items` |
+| Picture on a tilted screen | same | `image` with `corners` |
+| Picture-filled lettering and waves | same | `text` with `src`; `image` with `"mask": "wave"` |
+| Custom curved shapes | [short](https://www.youtube.com/shorts/_WbZDg971gA) | `shape` with `"shape": "path"` and `d` |
+| Themed event slide | [short](https://www.youtube.com/shorts/2imfRbhcptk) | theme colours plus art and icons chosen for the occasion |
+
+## Not reproduced
+- Live polls with a QR code need an online form service. Ask the user for their form's QR image if wanted.
+- Rotating 3D models. Use two or three photos of the object from different angles under one id.
+- Live camera inside a slide, PowerPoint Designer and Microsoft's stock library.
+- One link ([G0WKlt8BY8U](https://www.youtube.com/shorts/G0WKlt8BY8U)) had no description of the trick.
+- [bc7_KJqxZSM](https://www.youtube.com/shorts/bc7_KJqxZSM) advertises a conference and shows no technique.
+
+Recipes were written from text descriptions of the videos, not from watching them. They may differ
+in look from the originals.
 
 
 # Words

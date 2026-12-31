@@ -2,8 +2,8 @@
 """Usage: python engine/validate.py deck.json
 Checks a deck without a browser. Errors must be fixed; warnings deserve a look."""
 import json, math, pathlib, sys
-TYPES = {"text", "shape", "image", "frame", "art", "chart", "table", "icon"}
-TRANSITIONS = {"morph", "pullout", "dive", "wipe", "cut"}
+TYPES = {"text", "shape", "image", "frame", "art", "chart", "table", "icon", "knockout", "video", "tree"}
+TRANSITIONS = {"push", "morph", "pullout", "dive", "wipe", "cut"}
 def check(deck, folder):
     errors, warnings, previous = [], [], []
     scenes = deck.get("scenes")
@@ -17,7 +17,7 @@ def check(deck, folder):
             if kind not in TYPES: errors.append(f"{where} unknown type {kind!r}")
             if L.get("id") in ids: errors.append(f"{where} id used twice")
             ids.add(L.get("id"))
-            for key in ("x", "y", "w", "h", "r", "o", "size"):
+            for key in ("x", "y", "w", "h", "r", "o", "size", "zoom"):
                 v = L.get(key, 0)
                 if not isinstance(v, (int, float)) or not math.isfinite(v): errors.append(f"{where} {key} must be a number")
             if any(msg.startswith(where) for msg in errors): continue
@@ -32,6 +32,11 @@ def check(deck, folder):
                 if len(lines) * size * (0.96 if L.get("style") == "head" else 1.08) > h * 1.1: warnings.append(f"{where} {len(lines)} line(s) at size {size} do not fit height {h}")
                 if size < 24: warnings.append(f"{where} size {size} is too small for a projector")
                 if x < 0 or x + w > 1601 or y < 0 or y + h > 901: warnings.append(f"{where} text box leaves the canvas")
+            if kind == "knockout" and not L.get("text"): errors.append(f"{where} knockout needs text")
+            if kind == "tree" and not L.get("items"): errors.append(f"{where} tree needs items")
+            if "mask" in L and L["mask"] not in ("honeycomb", "hexagon", "circle", "wave"): errors.append(f"{where} unknown mask")
+            for key, size in (("clip", 4), ("corners", 4)):
+                if key in L and (not isinstance(L[key], list) or len(L[key]) != size): errors.append(f"{where} {key} needs {size} entries")
             if kind == "chart":
                 v = L.get("values", [])
                 def finite(x):
@@ -52,7 +57,7 @@ def check(deck, folder):
                 if (not finite(lo) or not finite(hi) or lo>min(v) or hi<max(v)
                     or ("min" in L and "max" in L and lo>=hi) or (chart in ("bar","hbar") and not lo<=0<=hi)):
                     errors.append(f"{where} invalid chart scale")
-            if kind == "image" or L.get("src"):
+            if kind in ("image", "video") or L.get("src"):
                 src = L.get("src", "")
                 if not src: errors.append(f"{where} image has no src")
                 elif src.startswith("http"): errors.append(f"{where} use a local file, not a web address")

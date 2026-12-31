@@ -14,6 +14,9 @@ For a short title with a strong visual subject, try the layered poster compositi
 
 Before choosing a route, consult templates/README.md and inspect the closest example. Use the mapping in workflow/4-storyboard.md. Borrow the visual rhythm even for custom HTML. Keep the user's design instructions first. For a similar case default to the working template when it fits. Explain the choice briefly and proceed without asking for a template name.
 
+If the user names an effect (honeycomb, text mask, video headline, split card, hierarchy) or shares a
+short video, check guides/techniques.md.
+
 ## Select the route automatically
 
 Respect the user's choice first. Otherwise identify the hardest motion in the storyboard. Decide whether a template can faithfully express it. Tell the user the choice in one sentence and keep working. Never ask them to select a framework.

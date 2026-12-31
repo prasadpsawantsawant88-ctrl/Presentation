@@ -7,7 +7,7 @@ root=Path(__file__).resolve().parents[1]
 entry=['00-START-HERE.md','AGENTS.md','CLAUDE.md','SKILL.md','Master-Prompt.txt','PROMPT.md','README.md','llms.txt','Studio.html','CONTRIBUTING.md']
 paths=[root/p for p in entry]
 for folder in ['engine','tools','workflow','guides','templates','resources','examples']:
-    paths.extend(p for p in sorted((root/folder).glob('*')) if p.is_file() and p.suffix in {'.html','.jpg','.webp','.md','.txt','.py','.js','.cjs','.json'})
+    paths.extend(p for p in sorted((root/folder).glob('*')) if p.is_file() and p.suffix in {'.html','.jpg','.webp','.webm','.md','.txt','.py','.js','.cjs','.json'})
 target=root/'Cinematic-HTML-Kit-v8.zip'
 with TemporaryDirectory() as temp:
     examples = {}

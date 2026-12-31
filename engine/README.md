@@ -90,3 +90,18 @@ When a short title and a strong silhouette fit, try a foreground subject crossin
 
 ## Book cover
 Default to one professional book-jacket design filling the widescreen canvas directly. Use top-level `"cover":"book"`. The controls sit at bottom right, the first scene stays composed when Play is pressed, and `auto` sets its hold. Use large live title typography with intentional line breaks, one illustration or graphic idea and a short supporting line. No physical book or bookshelf. Carry a title word or visual into the next scene through the same layer id. In templates/signed-chart.json ZERO becomes the chart baseline label. See resources/Cover.md for other treatments.
+
+## Extra layers and effects
+Recipes and source videos: `../guides/techniques.md`. Working scenes: `../templates/techniques.json`.
+
+| feature | fields |
+|---|---|
+| `knockout` layer | letters cut out of a panel: `text`, `size`, `color`, `tx`, `ty` (text centre on 1600x900), `points` (panel polygon), `zoom` (1 to 12; morphs) and `at` (point the zoom heads for) |
+| `video` layer | `src`: a short muted loop, .webm or .mp4, a few MB at most. `fit` |
+| `tree` layer | `items`: list of labels, two leading spaces per level. `color`, `accent`, `line`, `ink` |
+| `mask` | on image, art or video: honeycomb, hexagon, circle, wave |
+| `clip` | `[top, right, bottom, left]` percent hidden; morphs |
+| `corners` | four `[x%, y%]` points, clockwise from top-left, to fit a picture onto a tilted screen |
+| picture or gradient lettering | on text: `src` (image) or `gradient` (list of colours) |
+| `"shape": "path"` | `d`: SVG path on a 100 x 100 box, with `color` |
+| transition push | `{"type": "push", "from": "down"}` (also left, right, up) |

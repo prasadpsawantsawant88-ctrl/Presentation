@@ -1,0 +1,690 @@
+{
+ "title": "Techniques from short videos",
+ "theme": {
+  "name": "noir"
+ },
+ "scenes": [
+  {
+   "bg": {
+    "type": "linear",
+    "colors": [
+     "#ffc93c",
+     "#f76b1c"
+    ]
+   },
+   "notes": "Honeycomb opening. Short 1.",
+   "layers": [
+    {
+     "id": "comb",
+     "type": "image",
+     "x": 690,
+     "y": 60,
+     "w": 880,
+     "h": 780,
+     "src": "sea.webp",
+     "mask": "honeycomb",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 90,
+     "y": 250,
+     "w": 620,
+     "h": 330,
+     "text": "Honeycomb\nopening",
+     "size": 140,
+     "style": "head",
+     "color": "#111111",
+     "z": 1
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Push to the chapter slide.",
+   "layers": [
+    {
+     "id": "band",
+     "type": "image",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 330,
+     "src": "sea.webp",
+     "mask": "wave",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 400,
+     "w": 1400,
+     "h": 160,
+     "text": "Chapter one",
+     "size": 140,
+     "style": "head",
+     "align": "center",
+     "z": 1
+    },
+    {
+     "id": "h1",
+     "type": "shape",
+     "x": 200,
+     "y": 640,
+     "w": 200,
+     "h": 170,
+     "shape": "hexagon",
+     "color": "$accent",
+     "z": 2
+    },
+    {
+     "id": "h2",
+     "type": "shape",
+     "x": 700,
+     "y": 680,
+     "w": 160,
+     "h": 136,
+     "shape": "hexagon",
+     "color": "$muted",
+     "z": 3
+    },
+    {
+     "id": "h3",
+     "type": "shape",
+     "x": 1200,
+     "y": 620,
+     "w": 230,
+     "h": 196,
+     "shape": "hexagon",
+     "color": "$accent2",
+     "z": 4
+    }
+   ],
+   "transition": {
+    "type": "push",
+    "from": "down"
+   }
+  },
+  {
+   "bg": "$bg",
+   "notes": "Text mask. Short 4.",
+   "layers": [
+    {
+     "id": "view",
+     "type": "image",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "src": "sea.webp",
+     "z": 0
+    },
+    {
+     "id": "ko",
+     "type": "knockout",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "text": "OCEAN",
+     "size": 520,
+     "color": "#ffffff",
+     "tx": 800,
+     "ty": 420,
+     "z": 1
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 300,
+     "y": 740,
+     "w": 1000,
+     "h": 60,
+     "text": "The photograph shows through the letters",
+     "size": 40,
+     "align": "center",
+     "color": "#111111",
+     "z": 2
+    }
+   ],
+   "transition": "wipe"
+  },
+  {
+   "bg": "$bg",
+   "notes": "Morph: enlarge the panel until the picture takes over.",
+   "layers": [
+    {
+     "id": "view",
+     "type": "image",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "src": "sea.webp",
+     "z": 0
+    },
+    {
+     "id": "ko",
+     "type": "knockout",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "zoom": 12,
+     "at": [
+      169,
+      420
+     ],
+     "text": "OCEAN",
+     "size": 520,
+     "color": "#ffffff",
+     "tx": 800,
+     "ty": 420,
+     "z": 1
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 640,
+     "w": 900,
+     "h": 150,
+     "text": "Look closer",
+     "size": 120,
+     "style": "head",
+     "color": "#ffffff",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Video cut-out title. Short 3.",
+   "layers": [
+    {
+     "id": "clip",
+     "type": "video",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "src": "loop.webm",
+     "z": 0
+    },
+    {
+     "id": "panel",
+     "type": "knockout",
+     "x": 0,
+     "y": 0,
+     "w": 1600,
+     "h": 900,
+     "text": "MOTION",
+     "size": 290,
+     "color": "#ffffff",
+     "points": "0,0 1150,0 900,900 0,900",
+     "tx": 530,
+     "ty": 380,
+     "z": 1
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "x": 90,
+     "y": 620,
+     "w": 760,
+     "h": 60,
+     "text": "A moving picture inside the headline",
+     "size": 36,
+     "color": "#111111",
+     "z": 2
+    },
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 90,
+     "y": 720,
+     "w": 70,
+     "h": 70,
+     "icon": "globe",
+     "color": "#111111",
+     "z": 3
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 190,
+     "y": 720,
+     "w": 70,
+     "h": 70,
+     "icon": "clock",
+     "color": "#111111",
+     "z": 4
+    }
+   ],
+   "transition": "wipe"
+  },
+  {
+   "bg": "$bg",
+   "notes": "Split card, closed. Short 5.",
+   "layers": [
+    {
+     "id": "left",
+     "type": "image",
+     "x": 500,
+     "y": 150,
+     "w": 600,
+     "h": 600,
+     "src": "sea.webp",
+     "mask": "circle",
+     "clip": [
+      0,
+      50,
+      0,
+      0
+     ],
+     "z": 0
+    },
+    {
+     "id": "right",
+     "type": "image",
+     "x": 500,
+     "y": 150,
+     "w": 600,
+     "h": 600,
+     "src": "sea.webp",
+     "mask": "circle",
+     "clip": [
+      0,
+      0,
+      0,
+      50
+     ],
+     "z": 1
+    },
+    {
+     "id": "hole",
+     "type": "shape",
+     "x": 650,
+     "y": 300,
+     "w": 300,
+     "h": 300,
+     "shape": "circle",
+     "color": "$bg",
+     "o": 1,
+     "z": 2
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "x": 300,
+     "y": 770,
+     "w": 1000,
+     "h": 100,
+     "text": "The product",
+     "size": 80,
+     "style": "head",
+     "align": "center",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "The halves part and the details come forward.",
+   "layers": [
+    {
+     "id": "left",
+     "type": "image",
+     "x": -120,
+     "y": 150,
+     "w": 600,
+     "h": 600,
+     "src": "sea.webp",
+     "mask": "circle",
+     "clip": [
+      0,
+      50,
+      0,
+      0
+     ],
+     "z": 0
+    },
+    {
+     "id": "right",
+     "type": "image",
+     "x": 1120,
+     "y": 150,
+     "w": 600,
+     "h": 600,
+     "src": "sea.webp",
+     "mask": "circle",
+     "clip": [
+      0,
+      0,
+      0,
+      50
+     ],
+     "z": 1
+    },
+    {
+     "id": "hole",
+     "type": "shape",
+     "x": 650,
+     "y": 300,
+     "w": 300,
+     "h": 300,
+     "shape": "circle",
+     "color": "$bg",
+     "o": 0,
+     "z": 2
+    },
+    {
+     "id": "card",
+     "type": "shape",
+     "x": 460,
+     "y": 210,
+     "w": 680,
+     "h": 480,
+     "color": "$paper",
+     "radius": 20,
+     "z": 3
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "x": 500,
+     "y": 250,
+     "w": 600,
+     "h": 110,
+     "text": "The product",
+     "size": 90,
+     "style": "head",
+     "align": "center",
+     "color": "#111111",
+     "z": 4
+    },
+    {
+     "id": "desc",
+     "type": "text",
+     "x": 520,
+     "y": 420,
+     "w": 560,
+     "h": 150,
+     "text": "One line on what it does.\nOne line on who it is for.",
+     "size": 38,
+     "align": "center",
+     "color": "#222222",
+     "z": 5
+    },
+    {
+     "id": "top",
+     "type": "shape",
+     "x": 460,
+     "y": 150,
+     "w": 680,
+     "h": 60,
+     "color": "$accent",
+     "z": 6
+    },
+    {
+     "id": "foot",
+     "type": "shape",
+     "x": 460,
+     "y": 690,
+     "w": 680,
+     "h": 60,
+     "color": "$accent",
+     "z": 7
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Hierarchy from an indented list. Short 12.",
+   "layers": [
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 60,
+     "w": 1400,
+     "h": 120,
+     "text": "Who reports to whom",
+     "size": 90,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "org",
+     "type": "tree",
+     "x": 100,
+     "y": 220,
+     "w": 1400,
+     "h": 600,
+     "items": [
+      "Director",
+      "  Operations",
+      "    Stores",
+      "    Transport",
+      "  Finance",
+      "    Accounts"
+     ],
+     "z": 1
+    }
+   ],
+   "transition": "wipe"
+  },
+  {
+   "bg": "$bg",
+   "notes": "Picture pinned to a tilted screen. Short 12.",
+   "layers": [
+    {
+     "id": "board",
+     "type": "shape",
+     "x": 430,
+     "y": 170,
+     "w": 860,
+     "h": 620,
+     "shape": "path",
+     "d": "M0 8L100 0L96 100L4 90Z",
+     "color": "#05060a",
+     "z": 0
+    },
+    {
+     "id": "pinned",
+     "type": "image",
+     "x": 430,
+     "y": 170,
+     "w": 860,
+     "h": 620,
+     "src": "sea.webp",
+     "corners": [
+      [
+       3,
+       11
+      ],
+      [
+       97,
+       3
+      ],
+      [
+       93,
+       96
+      ],
+      [
+       7,
+       87
+      ]
+     ],
+     "z": 1
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 40,
+     "w": 900,
+     "h": 110,
+     "text": "On any screen",
+     "size": 86,
+     "style": "head",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Picture-filled words and a custom curve. Shorts 12 and 13.",
+   "layers": [
+    {
+     "id": "curve",
+     "type": "shape",
+     "x": 0,
+     "y": 560,
+     "w": 1600,
+     "h": 340,
+     "shape": "path",
+     "d": "M0 40C25 0 45 80 70 45S95 10 100 30V100H0Z",
+     "color": "$accent",
+     "z": 0
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "x": 100,
+     "y": 80,
+     "w": 1400,
+     "h": 470,
+     "text": "WAVES",
+     "size": 420,
+     "style": "head",
+     "align": "center",
+     "src": "sea.webp",
+     "z": 1
+    }
+   ]
+  },
+  {
+   "bg": "$bg",
+   "notes": "Ask and wait for hands. Short 2, without a live poll.",
+   "layers": [
+    {
+     "id": "q",
+     "type": "text",
+     "x": 100,
+     "y": 100,
+     "w": 1400,
+     "h": 130,
+     "text": "Which cost changes with volume?",
+     "size": 86,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "a",
+     "type": "text",
+     "x": 300,
+     "y": 330,
+     "w": 1000,
+     "h": 80,
+     "text": "A.  Rent",
+     "size": 52,
+     "box": "$paper",
+     "color": "#111111",
+     "z": 1
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "x": 300,
+     "y": 480,
+     "w": 1000,
+     "h": 80,
+     "text": "B.  Packaging",
+     "size": 52,
+     "box": "$paper",
+     "color": "#111111",
+     "z": 2
+    },
+    {
+     "id": "c",
+     "type": "text",
+     "x": 300,
+     "y": 630,
+     "w": 1000,
+     "h": 80,
+     "text": "C.  Insurance",
+     "size": 52,
+     "box": "$paper",
+     "color": "#111111",
+     "z": 3
+    }
+   ],
+   "transition": "wipe"
+  },
+  {
+   "bg": "$bg",
+   "notes": "Reveal.",
+   "layers": [
+    {
+     "id": "q",
+     "type": "text",
+     "x": 100,
+     "y": 100,
+     "w": 1400,
+     "h": 130,
+     "text": "Which cost changes with volume?",
+     "size": 86,
+     "style": "head",
+     "align": "center",
+     "z": 0
+    },
+    {
+     "id": "a",
+     "type": "text",
+     "x": 300,
+     "y": 330,
+     "w": 1000,
+     "h": 80,
+     "text": "A.  Rent",
+     "size": 52,
+     "box": "$paper",
+     "color": "#111111",
+     "o": 0.3,
+     "z": 1
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "x": 360,
+     "y": 480,
+     "w": 1000,
+     "h": 80,
+     "text": "B.  Packaging",
+     "size": 52,
+     "box": "#7bd88f",
+     "color": "#111111",
+     "z": 2
+    },
+    {
+     "id": "c",
+     "type": "text",
+     "x": 300,
+     "y": 630,
+     "w": 1000,
+     "h": 80,
+     "text": "C.  Insurance",
+     "size": 52,
+     "box": "$paper",
+     "color": "#111111",
+     "o": 0.3,
+     "z": 3
+    }
+   ]
+  }
+ ]
+}
